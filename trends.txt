@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 「統一」は止められないと中国政府、台湾選挙の結果受け - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qb2ZNdGFZYkhIOVlGT1RzTm9ld2FCUnJ4Z1VIMk8zdENFalZDWnhFaGR2RDZJX2NlX2NVa05HZXpoUXcwbGNRdmduOEtfcWwx?oc=5
+- 内閣不支持率が支持率を逆転 毎日 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wNF9YemxPNDJvVExlQy1vd3NqY2g4ZXpzTXNvN3NqdEtOVkVXRXRSVkd0ZU1OU1NYaDJ1SUZFaHNZSTdlVE1oRWgxUnQ3QXcy?oc=5
 
-- イラン、米軍への報復作戦に「スターリンク」利用か…市民の端末を押収し軍事転用した可能性 - 読売新聞
-  https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWQnNDd0pKekV3dVhRVVFIRDh2bGJuZndkdVlrTy1GZS01Z2NhN1JnY3NLaHVwaXdrMXhQOWN0WVVkQ3BXX2hKY21OeVJRTi1jOTczdEtDbFNJeXBiRXN1U25B?oc=5
+- 三軒茶屋駅の男性死亡 逃走の男が出頭、逮捕「亡くなったとニュースで知り交番に来た」 - 産経ニュース
+  https://news.google.com/rss/articles/CBMidkFVX3lxTE1XcmxrSjNRNzI5RnBwLVBiS092cHRJX0tmaU56dk9YcWhkLV95S244NUY1OE5vSTgzSFk5NG85R1JreTd3MkxZTUF0LXhrTFF3QnJxdXV6clFGZTVoZ0NkUV9sZ25TVjU5ZTVjWHA0SktRZmE1YVE?oc=5
 
-- イスラエル・ネタニヤフ首相 野党党首に連立政権を提案 “首相交代制”案も - TBS NEWS DIG
-  https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rRXVhMG90Tk9Fb3BSQzR5RENWOUItdndCVFJIajh4UzYxM2tjUTRPTGpaWlBNSUlJTU9tVnFsMXJVY0U3YlJEOXVsNVNTVmJXTDJkNFFtdw?oc=5
+- 組閣難航で窮地のネタニヤフ氏、首相輪番制を提案 - CNN.co.jp
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTE9weTl2UTNwaUlnNWNVR3RlU1B0enkxYTBwdkhNdmM0bXJIV1lka0JLZXk2b3dEaFlFRTU1Z2Z2b0NCOVliNnhZY2diM2hTc203d0hB?oc=5
 
-- 宮城で発見の2遺体、一部が白骨化 女子高校生誘拐容疑で男逮捕 若い女性の出入りも目撃 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ya3IzN2pPOUpPTFRPUVhzV2dnQVQwMDhLU0xhYlBXSzdjSGtOTEVNLXRiVmNrZkVKaGtxdS10MUZfYkdJX1NRUlVULUpNSkRrZE9PVG9jV05nd0JvcFIxSHVTd0Zadmc5MlNEZzljSHNxcmRNeE9xRTEyMEgzNHc?oc=5
+- 朝日新聞「スピーチの専門家が見た高市首相の解散表明」記事を公開停止…首相の政治団体が専門家側に１２００万円以上支出判明 - 読売新聞
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FdEQwWnZ4Z3Fqc2xUX0h0b3FlV0dBNk1URGN3cnhRQUJfVy16Q19lTVMtOWc1OU1TSk1hcGNOS3VJUkloVWhaV0hSODFTZDlXZ0VYeXhiOW1RZmI3dVA2blE0VnAzZw?oc=5
 
-- 防衛費50兆円台なら保守層「高市離反」も、関文科相「問責否決」とブーメラン 岩田明子 - 産経ニュース
-  https://news.google.com/rss/articles/CBMinAFBVV95cUxOeVBZQklfTTdZVVRfakUxRVQwOWt0X1dDMUFmMGgzcFdEQzhuMFd1ZzFwOWZoT2JhUEdvMk1uRU10bFoyTGdobENQcWc0ekdzUkRtY3Y3NTNxcEk4dzRtdGtNRXlDd0pzdnFfMWJET2h1QThXY1VIRkxicUo2TXQtSUhiRE1Cbmh4UDdxV2ctWmcwUUgxdXhSaEtIXzA?oc=5
+- 台湾の統一地方選 与党、全体得票率で逆転「上げ潮」 野党は総統選候補選び混沌 - 産経ニュース
+  https://news.google.com/rss/articles/CBMijAFBVV95cUxONFZUMEdEVEQwYnBQNy1IQUFlSHcxNGg2V1V4dHBZaFlLRzdEOXlzZzIxMmlGUjlYRndxRFM0cF9nSWFyM2FtUjY3b0xLbUJ4WEdCekdPZnExUjNPOUpuSzlUQmo2MVNtSmRuajBaclpnU3V1aVVuOFhqMWFiUG1NWDUwOVRVUWpFNFdhSg?oc=5
 
-- 65歳からの「仰天死」こうして防ぐ 6000体以上を解剖した法医学者が警鐘 - 毎日新聞
-  https://news.google.com/rss/articles/CBMickFVX3lxTE9EcDJhcW5VWkdKY2ZGbkkxM0d0c19Rc1hvelRWM0w0WEczTFNfQ3F0VjNRWDg5RUFJMW13MklyQVFxdDV1OWFkaTBlSGpIVG9KN3gyRDdua296bV81SlVJN0d0N2xVQ0VnRWVxcnZvSzZOUQ?oc=5
+- 宮城山中2人遺体 女子高校生を地理詳しい千葉県に呼び出しか - NHKニュース
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BSEs1SzlicE9Sa2Nta0RwbU1QTGdLYXFTRXV6VFV2NWxjWExncU9RMEcyNEtqS0cwUFdnRHJ0WnVGTnlVQzZRLVBXUGhGeFY1OWhiTDlna19kNHRUYU9r?oc=5
 
-- 三軒茶屋駅の連絡通路で５６歳の男性会社員が男に殴られ死亡、肩がぶつかりトラブルか - 読売新聞
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhbWJLaVRkRUxnVzhqOU5BN1VoS2tQTWVZSGw1WmVfME5MajBtUU42MGxOMGt5aUJqQXNzS1dzOG1pcHpFT3p1bTJkQnBBWUFVZ2dqVnF5SmdtSHF1bC1HNFFxdVZSdw?oc=5
+- 辺野古転覆事故、乗船生徒の保護者に同志社が説明会…武石知華さんの父「引き続き説明求めていきたい」 - 読売新聞
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pUTJZbUdSZ3Q4QXVpNzNZRVE0STd3bG12X1AtcldZeVROQlQyeWx4MEZOeF9YZkZ2QUp4TzBiOFFuQ240UDk2QVZoMnVqTnlMMm9lMmpFZ2E0a0M1SlI5Y2dSLU5nZw?oc=5
 
-- 車約5台絡む多重事故 横転した車に乗っていた20代女性2人死亡 現場は片側2車線の直線道路の上り坂 警察 事故原因調べる 千葉東金道路（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE1CcS1NeHc1eEJCOUJ3ZmVlUXMyVmVQaVExbW1ENlFVRkpHYWh5SFhNcGtMZHNOMklkOUhRX21aNjhHY2ttV1BXY2gzWWlhNDN5WVc0cjJrMmtBaXNMOVNLMWtfa0VQejZjTG1OZ214ZU9VMWF4ZUNuTTJxUmdhekk?oc=5
+- 【地震情報】鹿児島 長島町で震度3 津波の心配なし - NHKニュース
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MYklLNEpnVl9yZzhDckhGSmNFQklCckZnZ0VGSGtObjFfalZmRDA2bm0yeHlWdVlSakxqRGVfVXpfZUJDSHl2VzBaamN5OUFHVExWdllvWEZyc3IyYmlZ?oc=5
 
-- 【地震情報】沖縄 座間味村で震度3 津波の心配なし - NHKニュース
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xYjVDVnFMT3FVYTE2UTlGbUFycXoxM0NGQ0U4Z1BwSkNaeTd3ckIxYVBWUFBBR2lrZVRTX3hjUUdhNXJSZnBrYnpoYndQYXpMczM1b25nT2JhanhoVjdj?oc=5
+- 車が横転し、女性2人が死亡 千葉の千葉東金道路で5台絡む多重事故 [千葉県] - 朝日新聞
+  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tOFFhdU9KbFppT1M3Yk5IbldnbzBBTmtsb2s4OGlOeTlaVnhOQ2xKRDRweXhJQ1dIX1pmNmtvVXh4S0cySDZXTzhiMlBKc1RxRkZvZDhGTzZmdVhDeWdtaTJZT3o2bVE?oc=5
 
-- 「日本は時間との戦い」 全国知事会での意見表明 危機の本質「地方こそ理解を」 小池知事会見抄録 - 産経ニュース
-  https://news.google.com/rss/articles/CBMijAFBVV95cUxNZDF0QS1YUDdmcTBpN3c0Rzcxdk95OGhHRUtHRzNaSVptX2psOFNDdjZNcmRyZ3JjcEMya3JLejZEWWFOaDhRV2VOeXZHdVZMYmsxS21sUng2VFY3blpjTTh5R1FEUmI5dl9Hbzg1c2lKb3NvWDM0YUxDSkVJamVncUhSQ0JYY2ROV1liWA?oc=5
+- 板柳町議会が解散／住民投票「賛成」が多数｜速報｜Web東奥 - 東奥日報社
+  https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DMlE0cjNNRGpyVDd2SEQ2RG0wZUFpSXljcjNMY1E2SFNBbmJyUlk3UHc1VVJaTGV5Y1AtSWFQSnh6VmY3VFFyT0lZdkVHSlF0UWs5ckdRY1E?oc=5
