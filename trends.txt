@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 米大統領 スペイン政権敗北を歓迎 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoNE9uOHJPNTVQOC1LX0ZLbUJfV29ncE03N01XVVRoUkwtUFFmOVQyajZQdDdlclJMUDhWNDdkbm5lc3RIOTlKdmdiSmlDYWlJ?oc=5
+- 馬喰町駅でホームから女性転落、死亡 突き落としたか、男性逮捕 - 毎日新聞
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wYzFuLUU2RzBaZFZUb0RIcUlfTEM2aDNrWlNrUTJKMGR1R0hNVDVNdnozbVpDVmFPanZIU2tHb01uenY5MTlmWWlxYkV3cXlBZkVWcXdDTTNqOVd2TEV3TzNOZEVvUUtF?oc=5
 
-- 関文科相が代表の政党支部、25年に政治資金パーティー13件 収入5810万円、官僚の参加は不明|社会 - 神戸新聞
-  https://news.google.com/rss/articles/CBMib0FVX3lxTE5IZzMwZnlYdVZPYjBmUllaVVVSNXBfVVR4YnE0NFVURDdkVkkxQkdDZGZaUTJZWC1faEpGOTJwT1YwTXNPRm9jSUkxNXR4N3NIU1NRemZ3MWt5MUFSdVVWenV4NEtheEdPMHVKTmZvaw?oc=5
+- 「第3子以降に1千万円」に苦言 党本部の少子化対策に萩生田氏 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PZktjNXo4S3ktcnN3X1h3QVhmV2Y3SVl4bVVzb0ZjcFRvOXVTc1ZTWS10dVJlSXZ0R1R5ZDhDV3VyZmFvelA5R1pCUlhtWFdj?oc=5
 
-- 金正恩氏の訪中、中国が発表…習近平氏の招待による国賓訪問・対米方針を擦り合わせる狙いか - 読売新聞
-  https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mX1R0Nnp4T0U5QjZ1d2J3MWlCdHE3MnhaTjVEY0U3WHd3QVJGWmNHX1ZLekJqdktZODdtb1lpdU02TnE5VlJ6QU00OV9SZVlScGJkTkRIMndINGxHNC1IX3JB?oc=5
+- 愛子さま25歳の誕生日 新たに子犬の保護犬も迎えられる 皇族として社会人として活動の幅広がる - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1yZ0tpRjJtTDEzTnRmTms2WVhlU0t2OU5UcjJVMFJQTXhNTUZyOHdKY1l6VWVKalNtcll4T1BaMVlEVkwwOFZYbWpNeGhONUMyVEdpTFBibm4wMVFDSUR0M1FPeUVWMTV3VGR1RTVfVXAwbks5bzhBRTlmTzd0TlU?oc=5
 
-- サーロー節子さん、日本不在に怒り 核禁条約再検討会議控え：時事ドットコム - 時事ドットコム
-  https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2TFp1cFp0UWZtT1lROW14ZWg0eDlaVWNIZko2ejJvZWhsRGFncTJkOW03YXc2YjZuWnVmVy1DVzd2SDZTVVNsclAyWktURWhlal8wUmI1OW95VUthclpDM2FCZw?oc=5
+- 【速報】 関（せき）文科相は２０２５年開催の政治資金パーティーに経産、厚労、防衛３省の関係者を招いたことを明らかにした - 時事ドットコム
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWMmNqSWNlclp3VVZwX182ZmhveGxDYUdaTk40d2pmOWFXQ09GT2VwWVFvZzhCMmRVV3JMVmI1VThYem9Pelg4ZGVralM3Sko5cGprQ3hVeVBLdmt2eUtrdzBwN2JfZw?oc=5
 
-- ベビーカー押す女性 事故で重体か - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tZGVySEdQY0wyVjdPRTRRQXotSVFGS1AtUHpLVVB1Y0dFRW5jcHRQenA1RnBab3NRWjdiM0ZGUldfSm5pNXcwc085cnVkOVlk?oc=5
+- 長崎の「被爆マリア像」、１６年ぶり米ニューヨークで披露…「目の穴の暗さに悲しみが込みあげる」 - 読売新聞
+  https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FdkJOUVhJYjJtS0poRWY0SkR2dUFKNWFWVDlmUFh2cUlGa0w2Ql9UYlZWU1Vxcm9XZ0xkcWNMSnBURFhScWZMdEFzUHQzN3dBbFEyVmdWLTVNUlhKRjZNY0tR?oc=5
 
-- 宮城 山中2人遺体事件 容疑者から横浜の女子高校生SNSに接触か - NHKニュース
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IWG5MUGVfTkFJdnZLenJDUU5veUlLdmhHYWRNdE1PNGlCc3F5UkpyczZrdkhJbENOc01mSTJaTEY2b2ZZUDBzLWxuSkxLT25zMFRJWkVUQVhGZk91X2Vv?oc=5
+- 宮城2人遺体…一部“白骨化”も 誘拐容疑で逮捕の男、女子高校生との接点はSNSか 男の足取りは？ - 日テレNEWS NNN
+  https://news.google.com/rss/articles/CBMifEFVX3lxTE5wamtIc2VxMDhVNkNteTg1MkZxVDk2UW05eGotVTlHVGZBSC1NYmVzOERFX0o3YzVYUFlhN3VRYWJ6Vkk4cW9McFZDc21fRDVEX20tMV9MQ05RdUpENWNyeXRjaktxVjUyRVhDLUF6YU9oTzd6WHNzbXFsbTM?oc=5
 
-- 【画像まとめ】交番に出頭の32歳男を逮捕 三軒茶屋駅近くで男性殴られ死亡 「口論になり手が出た」 - テレ朝NEWS
-  https://news.google.com/rss/articles/CBMiugFBVV95cUxPSjNWb0JUVkw1S05oSG9ZN0p0SlJuN1Y5UTV1dTB3M3JKZlFTbVRJTFY3R1c1RDk2T2FDdlAwSHE2anZBQ3h4Q1lYZTBmbFZjYnI3SlQ1My05QTdkNzlXblFKMjROd0psMkllZ3ZxQmFjN3RFa2pTQXhLWWQ1UEFrX0JIQ1g0MEhxWkFkWHpBS3pCaTF4Z1VoSmthemljS2JLSjZjR2hEWVBhQjBRQTBUXzBuVjE0UGVoZnc?oc=5
+- 衆院・比例定数31削減法案、特別委で可決 成立は見通せず - 毎日新聞
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTE51MUpIMGhVbFptci1ZMmdJLW43VDgySnVVcG9iMFR2bUd2Uy1UejFlNWhndmpkNW9MX24wemoyVnJ2TkM4YWlTVmRSZy1ONWlQTG05MVNET3Z1UjhQN1g0dnhyX1haaG45?oc=5
 
-- アリューシャン列島でM7.5の地震 日本では津波被害の心配なし - ウェザーニュース
-  https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0ZlN0UVFXUFkxbFVDVVkwbnVPZzJ5MDNBWlZXMnBPUkxlamp6aEdyMnl4Vi1KWGVQQlZ1bFhqX0ZYOU1YMGVSc0lHS1dtOWlMTXNFZQ?oc=5
+- 住宅街出没のクマ、排水路内で発見 前橋市、設置したカメラで [群馬県] [相次ぐクマ被害] - 朝日新聞
+  https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPWjVfVmRwdDZ1MGdYQklBRU93LUx1ODF0bWU4eldWT3U4LXBoc1JIUm5xQ3pDbzNGNHhCRDdDU3pqeVJ5VDdGZ2daeVBLN0lQMWFWVjgyUFRCN25tdTBoczlPTFlPbVk?oc=5
 
-- 【速報】愛知県豊橋市で鳥インフルエンザ2例目か（東愛知新聞） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE9aSXVOdnROVTRISXd5ZGFLNzJnaGhKTzR3U2pmM1JtWnBpWlZuQUI5STVlX01JaGNnb0xEVmlhT2I4MHNNOVhqb2djWENsWWFON1dabmQyc01nWThhYkhRaGUxbExjcFRpNm5vQU9ORlAzQy0wSWJqUFN3OFItSkE?oc=5
+- ベビーカー押す女性にトラック衝突、意識不明 静岡、子供にけがなし 45歳の運転手逮捕 - 産経ニュース
+  https://news.google.com/rss/articles/CBMidkFVX3lxTE4wYjJ1UjJkZ2hab1g4SXZiUWxFNVhYN0RNVC1qSXJ2VG10TWNHVmxaZmpoa0N1N2Vva3laX1RXazY3Y0JvajQyeUdDVkJxWWhIM1pjOFd2NmwyZHVyYXpTdjR6NWRXM1lJVnFvall3UFNuUGN1MUE?oc=5
 
-- 今日11月30日(月)の天気予報 朝は強い冷え込み 11月最終日は関東以西で晴れ - ウェザーニュース
-  https://news.google.com/rss/articles/CBMiVEFVX3lxTE04d25JMTltYWg4VFVneUFvazdLbENrbVRQdG1IQzhXLWpjOHBydUxjb0xZVnZHUnBiMWczd1J1LTdycFBhRl9uLUtZWU1DcnZ0ZEhUZw?oc=5
+- 再選挙の福岡市長選 立候補した西脇寛樹氏が「無効」訴え異議申し出 「無効になれば没収された供託金240万円の返還を請求」 申し出は4件目（TNCテレビ西日本） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE04Z3BHUDZRdUcwSERvSTN0a2x0Z001NkRwOFJDXzhiZXIxZ29PMWFObTNYbTc1RHdnb2o0T0FzVVl1UTRkYUd5MXBXUTdGQnVGbHBFTDI1bWFYc2RpLW96d3QzTnN1THlGQjZqQjZHRG1CNjlldjU4eU9Mb3YwUzQ?oc=5
