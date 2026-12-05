@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 「普段は自費」高市総理 メイク費100万円超は総裁選用だった - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE83UjAwUGQyZG5nUzlDYVBkVVlGYkQyUmoyRHotb0tqb3pnb05FSncwNU5DbE44TEwtd2JrSUU2SUZ5a2dCTEF0cFRoN2NQNW0w?oc=5
+- 総裁選で「化粧が下手」と指摘、首相が資金管理団体からメイク費用など５７６万円支出と説明 - 読売新聞
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1UmRUaUcxLUt4X2dNTXRYR1NraTBDQnJ0cURvcGdjdTBVVHZ3bXJ6aUt5NEZXSnpQU1VRMmdCdUtTdHRSZkE5VXhSeXBSdEUzZHBOYVd1anQwOGhhSG4wY2NnREpPdw?oc=5
 
-- ホルムズ海峡周辺で米軍のＦ１６戦闘機が墜落…パイロットは救出、撃墜された可能性も - 読売新聞
-  https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wN19lVzhtQ19KWnVEMnBlX2tFSXgwRTk1R1dsQ3g4XzNMS0tMTjJRVjBZWHFHbXNKSmRiZ1kxZ0cwZHY4RS16MkRZVHB2RTREa3FkbHdGanFCSGhZeXNWUDJ3?oc=5
+- ドクさん 胎児性水俣病患者と対談 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE44OS1lNlZCQ3pQazlfTi1QRkVteXktNXZMVVh4VDNzN2Z1a3JReHo4SG1tNGRTazdhVmVSN28xbkJBTW5OY0RKdVZSTEp3V0hj?oc=5
 
-- 中国福建省のトンネル内でトレーラーから出火、運転手は避難…後続のバス乗客ら２６人死亡 - 読売新聞
-  https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuVjMya09vQnpiZUczX3hCYXczbnVILWl5T0xDaEtsel8wemNXWHRFWmV1Y3hmdWVJSkZmTms1NGdVMXBQY2VhNkQ3UmZXcjNCczZUdlJzTTJKanRSMlBFb2pn?oc=5
+- 米戦闘機がオマーン沖で撃墜か イラン軍は「米軍の誤射」と主張 - 産経ニュース
+  https://news.google.com/rss/articles/CBMijAFBVV95cUxNd3FaRTFUQlVXRFB6UmgxSW0yT3plNGZPNDAyS3RJckkxWU9ZY21lX0g1ZU9DTEFxV3Z4Q25RS0Z0ZGJKdURqWTRiaFAwbTdJM0I5X3hXN0U4b0ZVYk5NLTBSM3I0eG5qRFJXM3BRUEJ0U3ZXX0dueVRiNXFGcTJEdHFDQVRsZUdpb3pIZQ?oc=5
 
-- 秋雨のような大雨のおそれ 都心の年間降水量は記録更新か - NHKニュース
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mZ1drNHpQeUJQS2pyUTZIbWR2cnZLTmdWcjhwVUZmLWo4bnhIdnFWbVhvYlJoRkx0M2RYSUxUQzFyZE5GSldOQjZKYVY3Q3ktVGY1WFIwY3o4MmhxNFo4?oc=5
+- 【警報級大雨おそれ】まるで梅雨 平年の3倍超も 12月に異例の大雨【3時間ごと雨シミュレーション10日（木）まで／発雷確率】気象庁「解説情報」福岡・佐賀・長崎・大分・熊本・宮崎・鹿児島 - TBS NEWS DIG
+  https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KRnMwSVV4cER6RTVBUERKb05hc2lNUkNqX2tSN2VFLVFldEhWVXhEU3FJMDRjNm9jT2FMU3NaaUJVVHlfakRFWmpaYmhuVjREQXVVLWthUQ?oc=5
+
+- 裏金議員 パーティー再開が相次ぐ - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZbVhNeS1IOTBFUzZLTkFQaHhHOHM3VV8yelVQanpSakdDaEVEaGNqOTMxMVBjY2g3bWJRSGEtYjFvOHB0SzdaRUN0RUdXbHlR?oc=5
+
+- 【速報】ロシア兵の死亡は60万人超と英長官 - 47NEWS
+  https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCdmF6LVFKMjR3SU9TX2l4bndBWG50RWFrN24yNllsZWY1UzJQc3FZRkkwMjNCSEpyZDdWeTFwYnFaT3RuYl91X3FsOA?oc=5
+
+- 前橋市のクマ捕獲へ わな設置 “りんご・ハチミツ”で誘い込み - テレ朝NEWS
+  https://news.google.com/rss/articles/CBMickFVX3lxTE1kTWVPc2tIOTNsYjVZRi0tNmVMS2FZbVZGeHFxMGR5LVJqVzhFajJtTGNuVXBaajRJbnNmdU1KZEF0a2xmeG5ocGZqbHRnR0Z5NEp4cG1nc21TeWs1Nno3cGNrVUpQQkVVNWFEMXloVHJodw?oc=5
+
+- クロマグロ漁獲枠めぐる国際会議 来年から2年間の日本の大型魚の漁獲枠25%増える案 正式採択 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTFAwRlZtVTZTQUw2TXdXS2xvcm9lemlDbXowNTJfQXBYNE4zVWlyZk5xQ2RzamNxMDB2NVhzRGxHRlFUcVgxNktyU0lVX05HLUR0aWhZM2t0aEFwYW1Id25ROVdlWEhjbWxJd0xBX0hocFU1cm45N3dSYmR5OUpoN3M?oc=5
+
+- 「気球から人が落ちた」と目撃者から１１９番、男性が病院に搬送され意識不明の重体…クリスマスイベントのスタッフか - 読売新聞
+  https://news.google.com/rss/articles/CBMickFVX3lxTE5peERVdHhkTEl6LWFHeERBY3lxVERDUnFTWjlaYnpwTFRNNUlQYjZQUnZSS1I3ZGJxWElsSzNSU3BxVGdTOTFlVFFhajhpRk5JcEtCemlwNXBnaDV4MWZfelVLOFkwVnpyblV2T3hiRFUyQQ?oc=5
 
 - 「寝坊した」妻が行方不明の日に遅刻し同僚に説明 セメント工場に遺体遺棄の疑いで55歳の夫逮捕 12時間の間に死亡か 三重・いなべ市（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース
   https://news.google.com/rss/articles/CBMif0FVX3lxTFB4UEhGRkE4TEpGeGp3Ym5wZ2o0TVFKNnhNMU1UMjdTVmgzOVlpQW5yMVBoekJmSFNaTHU1QU5oYjZzZ0VCLUJuZ3M0eWVwck9kSzV6RTNBbGJEVFpOTjNwRHdhVUtfLV84YTBzeFNnQk5zZHQ3YzdybzVXLTJqYnM?oc=5
-
-- 大阪・藤井寺の長屋火災、ほぼ消し止められる けが人の情報なし [大阪府] - 朝日新聞
-  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82RVFJNlVWcHZyRHd4MTZlSE5JdDNmZWtObkZLSk4tMG8zZE9BOF9pN1FDY0tPdEt2R1NGS09lbEYycEl3UU0xSTRJU2sxWjZnQnZxUVkyWnRXQTNuOGJPOXBzVEozc1U?oc=5
-
-- 「ホームドアの前に犯罪」「かの国は朝から晩まで抗日映画」 突き落とし事件で小池都知事 - 産経ニュース
-  https://news.google.com/rss/articles/CBMidkFVX3lxTFA0TUlZZHRLT2NoOTdmdG1qSlhBcVpnSGhaUkNJdUtHX3ZzWnNFbzFrMG1WbDNUU01RV3lGejRPSXVqNUlPV3RQS1dxRjVqZy1UdlJuLXZidjk5N1BlRXZfUzZCMlA5S25WUE5wU2dvR3dlS3hHMGc?oc=5
-
-- 福岡市の高島宗一郎市長が退任、アントニオ猪木さんが引退試合で読んだ詩とテーマ曲で別れ - 読売新聞
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zME9nbFpLMExyNVhsRU1oSlQ5ODB2OHdRQjk5dDl2OGdXbWtiWW43YUxCaTRZNTNmbEk5NTM2amdUUnduelAwNUQ1YkNHbnJZTmwwd2ZlY3hNOTFlazVkZ1QtOTBVZw?oc=5
-
-- 「わかっていても変えられず」福岡県議会の海外視察、不正認めた幹部 [福岡県] - 朝日新聞
-  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RVVBaSmN3Z0NJWlo2M0NKX2lRZHhnS1dzakhQcFV4OGU3Z0plRmhBazVtMEYwNmEtaFNmV3h1UVlsOURPZkZZU21PeFFBNV9neTVHTHBfR25oUnhoRGhQMW55blM5V3c?oc=5
-
-- 「核兵器の指揮系統にＡＩ」に警鐘、廃絶まで人間の管理求める…初の再検討会議が閉幕 - 読売新聞
-  https://news.google.com/rss/articles/CBMiYkFVX3lxTE14RGl3Vms5NkZ2cmx1clQzdlQ5UHcwc2xScTN0aXVaa0dnQk8tMEU5Tm5FZXpoazNucWxpclo0d2Mzdk1FSk5vUE9QRzVhcmk1eE1iOHM5UU00T2EySHMwTGZR?oc=5
