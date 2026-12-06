@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- クマ被害 前橋市長「深くおわび」 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE05dXU2cmFNTkZ4UWFKZEZWc2g1NHlJTUxNN3ZVdnFhNW43bGwycEpqVjM0NU4yd0NudVVWQ2hmbUd3UXc0ZFVieWMzMHdCTTc1?oc=5
+- 母グマか、緊急銃猟で駆除 前橋市住宅街、２人襲われけが - 時事ドットコム
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yU3JOV0lSdFJYVVBubk5hdDZ6bE1XLV9NLUtWZ2tBY0NDR3NUcHRLY2JPOEE1Z05sRUNfSUVEYkNKaFBOYkh4QTdVN0lVUkkzejVzckRuM19KUl8zWEdkSEo0WQ?oc=5
 
-- 米軍、基地襲撃の死刑囚に銃殺刑を執行　 - BBC
-  https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sRDR0alY2dmlHaU9SUWpaYW9TU25pQTVIdW1vUmNPOXBNckktVTBWVkRYSXFMZ1BKQUFtWHUtdHYxZnJiZUNIRU1pWXhra05GeFR6aGd2TEdWYnBYeF9SQtIBZkFVX3lxTE9TRnlOWnI5aUZpYWZVUENwdDNGSy1oQy1CaG9jdXlqWDRZQmFCajZWNHlFZGl2SVBOcTR0d3JmaG5nNlJHNmZYZ3AxNzI0UjRwek9UMTRmUlhjSnJkeVdBMS1PRVBBQQ?oc=5
+- 米陸軍が８１年ぶり銃殺刑、当初ライブ配信計画も中止…空砲を撃つ９人含む１４人が執行 - 読売新聞
+  https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQR1hmc0dpT2JPNGx1MzNnLWVKWEtwblU4WS1Ha1B6c0Q3b1RwSHR6SU5LcTZKUWpSQldqU0tKTGZhUGJrZEhiYTZpMzA3blBmZ3VpU0kwZTV1Q0pMdk1BeGln?oc=5
 
-- 九州北部は過去の記録を大きく上回る大雨 24時間雨量が200mm近い所も - ウェザーニュース
-  https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mQjlGOG1NUHpWVkVod1hmNHI2Z25ldlNIYjZyem85NzFCRWRPTGZQcUxTLTVQN3Frc09GbXoyMmNfbTRCQUxRVmRseFViQndWN094ag?oc=5
+- ネタニヤフ暫定首相「ハマス軍事部門トップ殺害」、今回で５人目…政権交代の動きけん制か - 読売新聞
+  https://news.google.com/rss/articles/CBMiYkFVX3lxTE12NWZFM3NiOVBKLTJCbUpuTnlteVJkWVFaWUhLeFBVUGxzMWlOdm4tNjB1Mk9oa2syMU8wWDk2ZnFUM0M0dGQzLVBPamRIS0I0b0JBZFY3V0pXVFFyenVCNGpn?oc=5
 
-- ハイテク機器の密輸統括と名指しされ出国したロシア軍将校、日本に戻り活動か…英国が制裁対象に指定 - 読売新聞
-  https://news.google.com/rss/articles/CBMiYkFVX3lxTE94TUdfMFZPaTlGcXV0SEJ6ek9XMkFxTnFqZTJOaHF4X2hDbHByV0k5dWdzUzh0bVA4T2RwdFRXTVB4Wk9YZHgzYnpPcHU5NTRvM3Q3S2pIM2RyQlZ4X2I2eGN3?oc=5
+- 熊本県・大分県で線状降水帯が発生のおそれ 大雨に厳重警戒 - ウェザーニュース
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTE44YlQ3ejV1S3FkTzg2SGhUVmlqZl9kQ09CSE1jMjZvUlR4OTVlVXVzRFJEVF9TUFFrbk4zTEhXSGRud2RSUTkyRkY1aGV4R1NtdDlQNw?oc=5
 
-- 朝日の「スピーチ専門家」記事おわびは身内向け？ そもそもメディアの「専門家」は中立か メディアウオッチ 皆川豪志 - 産経ニュース
-  https://news.google.com/rss/articles/CBMidkFVX3lxTE9PVlZQT0RaYVRUS21oM0ZaQXNpTEYyeGRwRUlPTUxVaFNRREEzMDRRNC1sNzF0cDY0WWtyZnRtNDZZTGxiTi1TS2t6VElnMWNUNVNWVzhmMzZaMUhnTzRpR3RnSnhYc1VnT0RGc1RId3dMRVRJVHc?oc=5
+- ノーベル博物館訪れた硤合憲三さん、椅子の裏にサイン「実際に人座ると聞き驚いた」…日本人補習学校も訪問 - 読売新聞
+  https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nS1lfQnlpM3dsaFlwRlppc3V1cVVSV0V0SGlRbzU5STZrTGFzNTRWdVdiajN1R080ZjZZNjdJS05nb3R5anRFc1FISmNDRXBPRjY4VXdqOWwyenNDMnpRWS1rcUE?oc=5
 
-- 米軍Ｆ１６戦闘機の墜落、イラン軍報道官「別のＦ１６による誤射」と発表…情報が錯綜 - 読売新聞
-  https://news.google.com/rss/articles/CBMiYkFVX3lxTE91bUY1blgydlEyVl9wRzVRS01DXy1ucXVrQmgxOG1LYWJ6TU9UQWR2Z1VlWV9kdnFBZjJoX0lPbWlJMjNFb1VualVieWNHUDJwdDN2UlhLVDNNZUE5VzJ2b0p3?oc=5
+- 【独自】米、日本の防衛費規模に不満伝達 11月非公開会合で - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzODdoQUZiQzZhY1lTbGFuWExCVG03LWp0M2piSTltNkJqN3BzR3ViVUJQWlBqZEdYSHN2Tng3OGZHUWpPMWZjZnlaekJadkVS?oc=5
 
-- ヘグセス米国防長官「日本が責任を果たすこと期待」「それは防衛費の増額」…同盟国にＧＤＰ比３・５％の国防費要求 - 読売新聞
-  https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zUm5ncV8zQVdOZ25lUnUza05ScGFvYkFpUXlDdzB2dE9jWWdPekNWOTJDSUhzOXdFS2djMzh5UjBJbXktSzVtVDdETFFmVmMycXVPcGZpUURYVUpiQ0tsWWt3?oc=5
+- 馬喰町駅突き落とし殺人、7日で発生1週間 反省の弁ない中国人容疑者一転、調べに応ぜず - 産経ニュース
+  https://news.google.com/rss/articles/CBMidkFVX3lxTFBEUHRHbEUwN0JHak9fN204MWpTYnQ4Y1FoVUpxcWVmUnB3cl9iMHR4eGNLWVBFZGF3cWVyX1pFZnVEYkJtUU91UmpNZ3h4VFJyTmwxN3hZbE5ydkZQSlpWQ2dqUC1PUktWZTlEdHlBc3JWbXd5dXc?oc=5
 
-- 女性標的「最もひどい」と友人 馬喰町駅突き落とし事件1週間（共同通信） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE1RLW9FM1owT2tJV2otNGN1XzdJRkZKdVpyODg3ZVh0LTRWNHhVUk5kcGwtcG9GY2h1WjlKNFgycGtEbDRsRzVJRnB5UV80SktwVGdORFphRmZyLXlVa2NXMHdSaDZQcFlrWW50dWN0bE9ZbXp2aWU1TkpGVVl0S0k?oc=5
+- 市道交差点で男性はねられ死亡 ひき逃げ事件として捜査 神戸・須磨 |交通事故 - 神戸新聞
+  https://news.google.com/rss/articles/CBMifEFVX3lxTE9wMWsxUXVTT2hldlVySUJ5U29xTVp4VmdpZ3hDd2NlWVpZLTRTN202ZWJpSFI5ZzdWZXZ4anFhSHFRYWEwN1JtT1NPWDlZVHZXeEQ2aGR0azc2VXdZUUJFZTRxaVktMUtDT3V6eVZwdC1lMWs2SUVFT2RFMnc?oc=5
 
-- 「気球から人が落ちた」、宮ケ瀬でスタッフ男性死亡 イルミイベント開催中 - カナロコ
-  https://news.google.com/rss/articles/CBMibkFVX3lxTE4wajBiOXU2S2NUMFJqUmNJR3ZuTXJHNy1BRFVFTUkxUU9hRWxzVFRDOUs3a1ZERDBmMGVIeWVuRkpFbkxZYnBHclhhNXhKU3VTMlVUWHhnTjhFRVBrX3gxYkw4Rzd1QmJwelBCVWlB?oc=5
+- 与野党幹部が「選挙サンデー」の茨城で応酬 自民・西村氏、国民・玉木氏、共産・小池氏（産経新聞） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTFBRT0lfS0haTUJQZWNsU0JxSGJVTmtkeC1jMG1uckU0ZEhXalMyWDZrRTFZY2hmVEdIVS1EUnBmdHExaHU5QmFjT0ljT2pMcWNNRXJrM3RWVVBDSDhJVTQ2WG4wNDJvTzlZcHoxUm9CZzd1QktrNnQ4WWhUcEZGMUk?oc=5
 
 - 宮崎県日向で29.7℃ 九州の12月の最高気温を更新 国内では歴代2位タイ(気象予報士 日直主任) - tenki.jp
   https://news.google.com/rss/articles/CBMiakFVX3lxTE5QTVEtNnAySjRMQjVJTW8ybHFhUUxUYzdDS2tKV3dxaERfNHhaRkhpek1xMF9nZTdFdnB1V1IwcDJoOWozdG1UQk45VTNEN3o1RHI2M01QcjVJQW1WRUxJMGpUdTFTcnlCcmc?oc=5
