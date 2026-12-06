@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 前橋市の住宅街でクマによる被害2件相次ぐ 地下排水路の捕獲用のわなが突き破られクマが外に 前橋市「不要不急の外出控えて安全確保を」 - TBS NEWS DIG
-  https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kMHVqbXZndm9reVl2S1Y1RUpSR2pLSUJtclVubkZlMlBMMVB3Slp3ODc5THpHU2kwMGEtVEVweDJ5WjE0MHVmWEg2Mkl4OVJfNFhONlRCZw?oc=5
+- クマ被害 前橋市長「深くおわび」 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE05dXU2cmFNTkZ4UWFKZEZWc2g1NHlJTUxNN3ZVdnFhNW43bGwycEpqVjM0NU4yd0NudVVWQ2hmbUd3UXc0ZFVieWMzMHdCTTc1?oc=5
 
-- 米国防長官 日本の防衛費増額期待 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yVEdzX0tkdDJwYlVsTVRoQ2ZVYmVBWklIOWk4aDFfOU9GdGtsbVBjSnl5d19WRVc1QXdlZ1Zmck5RYmUyXzYxZFhDUUprVGVo?oc=5
+- 米軍、基地襲撃の死刑囚に銃殺刑を執行　 - BBC
+  https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sRDR0alY2dmlHaU9SUWpaYW9TU25pQTVIdW1vUmNPOXBNckktVTBWVkRYSXFMZ1BKQUFtWHUtdHYxZnJiZUNIRU1pWXhra05GeFR6aGd2TEdWYnBYeF9SQtIBZkFVX3lxTE9TRnlOWnI5aUZpYWZVUENwdDNGSy1oQy1CaG9jdXlqWDRZQmFCajZWNHlFZGl2SVBOcTR0d3JmaG5nNlJHNmZYZ3AxNzI0UjRwek9UMTRmUlhjSnJkeVdBMS1PRVBBQQ?oc=5
+
+- 九州北部は過去の記録を大きく上回る大雨 24時間雨量が200mm近い所も - ウェザーニュース
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mQjlGOG1NUHpWVkVod1hmNHI2Z25ldlNIYjZyem85NzFCRWRPTGZQcUxTLTVQN3Frc09GbXoyMmNfbTRCQUxRVmRseFViQndWN094ag?oc=5
+
+- ハイテク機器の密輸統括と名指しされ出国したロシア軍将校、日本に戻り活動か…英国が制裁対象に指定 - 読売新聞
+  https://news.google.com/rss/articles/CBMiYkFVX3lxTE94TUdfMFZPaTlGcXV0SEJ6ek9XMkFxTnFqZTJOaHF4X2hDbHByV0k5dWdzUzh0bVA4T2RwdFRXTVB4Wk9YZHgzYnpPcHU5NTRvM3Q3S2pIM2RyQlZ4X2I2eGN3?oc=5
+
+- 朝日の「スピーチ専門家」記事おわびは身内向け？ そもそもメディアの「専門家」は中立か メディアウオッチ 皆川豪志 - 産経ニュース
+  https://news.google.com/rss/articles/CBMidkFVX3lxTE9PVlZQT0RaYVRUS21oM0ZaQXNpTEYyeGRwRUlPTUxVaFNRREEzMDRRNC1sNzF0cDY0WWtyZnRtNDZZTGxiTi1TS2t6VElnMWNUNVNWVzhmMzZaMUhnTzRpR3RnSnhYc1VnT0RGc1RId3dMRVRJVHc?oc=5
 
 - 米軍Ｆ１６戦闘機の墜落、イラン軍報道官「別のＦ１６による誤射」と発表…情報が錯綜 - 読売新聞
   https://news.google.com/rss/articles/CBMiYkFVX3lxTE91bUY1blgydlEyVl9wRzVRS01DXy1ucXVrQmgxOG1LYWJ6TU9UQWR2Z1VlWV9kdnFBZjJoX0lPbWlJMjNFb1VualVieWNHUDJwdDN2UlhLVDNNZUE5VzJ2b0p3?oc=5
 
-- 福岡 大分 佐賀に「線状降水帯直前予測」発表 気象庁 - NHKニュース
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5TTJUMlRBaUh2NW01cUJ1eVdkay01RmpBcUxzZWg3RHR3Z244SVBNUFFDd2hWckhKcFJmNWhUaUtCX1JFMEgyN2xuMk1Qdkk5TlhSRWpYZzFFcHhFMU1Z?oc=5
+- ヘグセス米国防長官「日本が責任を果たすこと期待」「それは防衛費の増額」…同盟国にＧＤＰ比３・５％の国防費要求 - 読売新聞
+  https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zUm5ncV8zQVdOZ25lUnUza05ScGFvYkFpUXlDdzB2dE9jWWdPekNWOTJDSUhzOXdFS2djMzh5UjBJbXktSzVtVDdETFFmVmMycXVPcGZpUURYVUpiQ0tsWWt3?oc=5
 
-- 高市氏「総裁選のみ」と釈明 収支報告書にメーク代など187万円 - 毎日新聞
-  https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BOWJ5WTY5XzBON2hMYVQyZzRwaUJQeEk0ZlFrX0JYNnI2UTBUSVk3Mm9tb3IzYjIyMXcwSXhPcHVRSV9tSEItNDdlRjNKNlpMemowNFJZR0QxRWR2dF9QbVZtNmJSOUNL?oc=5
+- 女性標的「最もひどい」と友人 馬喰町駅突き落とし事件1週間（共同通信） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1RLW9FM1owT2tJV2otNGN1XzdJRkZKdVpyODg3ZVh0LTRWNHhVUk5kcGwtcG9GY2h1WjlKNFgycGtEbDRsRzVJRnB5UV80SktwVGdORFphRmZyLXlVa2NXMHdSaDZQcFlrWW50dWN0bE9ZbXp2aWU1TkpGVVl0S0k?oc=5
 
-- 米最高裁、米軍基地乱射の死刑囚の刑執行を差し止めない判断 - BBC
-  https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aOG5rMF9CNTlhd25wTUNGckYwa0JVWVI5cmp3ci1odGo5SW1oQksxMGx3LUpzR3pRZDFIcHVCTVJGR1dNbEw3Z1o3WXhsMkVhQzIzQTI1bDdJbVo2WEtOdNIBZkFVX3lxTE1QYlNrSjBzaE5pd1NfOS1iX01ROHdZaGVjellIX2o5Y21JQXk4cjBReWRaU1BrTjBXMHppMnAzMC1SOGVWWFBWbTVaZUN1RlM2OGFlTmhkWHRXeG1IeG9PVUpRdGQ3QQ?oc=5
+- 「気球から人が落ちた」、宮ケ瀬でスタッフ男性死亡 イルミイベント開催中 - カナロコ
+  https://news.google.com/rss/articles/CBMibkFVX3lxTE4wajBiOXU2S2NUMFJqUmNJR3ZuTXJHNy1BRFVFTUkxUU9hRWxzVFRDOUs3a1ZERDBmMGVIeWVuRkpFbkxZYnBHclhhNXhKU3VTMlVUWHhnTjhFRVBrX3gxYkw4Rzd1QmJwelBCVWlB?oc=5
 
-- 福岡県議会、海外視察１週間前に旅行業者への委託費増額…当初契約の最大１０倍・内訳示さず - 読売新聞
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sdjNvNTE4cmFMcFdkcmtSSGZsRkxianp5WHB3U1FtQ3VFSEFsQ09RUC03SU40cVR3R19rTFd6dXp4RElwZXdfWHVSZjZpRFZzS2hNYW9OMXRmcVhmNWx0YWJMcVFjZw?oc=5
-
-- 「別人のような感じ」硤合憲三さんが燕尾服を試着 ノーベル賞授賞式に向け ストックホルムの老舗テーラーで - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE56VXYzdjBlQURxLUEwUVFJb2ZFNmFBY2ZjaFJjOHgwVzROaV9RSHFMN3JFS0ZUWGZrNU52aENLY0VQazRtWndVRHNieXlXbzlTY2FpaC0zbnRhblBTZTBBeGRVWGYwbUhRVE9Ma0RQTkVWbUJCTXRPSVR6TzlYNXc?oc=5
-
-- 水俣病胎児性患者の坂本しのぶさんと対談したグエン・ドクさん「一緒に次世代へ教訓伝えたい」 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE44OS1lNlZCQ3pQazlfTi1QRkVteXktNXZMVVh4VDNzN2Z1a3JReHo4SG1tNGRTazdhVmVSN28xbkJBTW5OY0RKdVZSTEp3V0hj?oc=5
-
-- 西成の病院で看護師一斉退職 真相 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WWUhnbEk4NmhpdGp4NkxZR09vY2FBREZweUJHVzc4UXBpRWhDVlFCTEt5aXVSdEtGRmZvdjc5VklaVFdTVWREZEhoSjJpSTdn?oc=5
+- 宮崎県日向で29.7℃ 九州の12月の最高気温を更新 国内では歴代2位タイ(気象予報士 日直主任) - tenki.jp
+  https://news.google.com/rss/articles/CBMiakFVX3lxTE5QTVEtNnAySjRMQjVJTW8ybHFhUUxUYzdDS2tKV3dxaERfNHhaRkhpek1xMF9nZTdFdnB1V1IwcDJoOWozdG1UQk45VTNEN3o1RHI2M01QcjVJQW1WRUxJMGpUdTFTcnlCcmc?oc=5
