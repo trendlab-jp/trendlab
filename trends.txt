@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 総裁選で「化粧が下手」と指摘、首相が資金管理団体からメイク費用など５７６万円支出と説明 - 読売新聞
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1UmRUaUcxLUt4X2dNTXRYR1NraTBDQnJ0cURvcGdjdTBVVHZ3bXJ6aUt5NEZXSnpQU1VRMmdCdUtTdHRSZkE5VXhSeXBSdEUzZHBOYVd1anQwOGhhSG4wY2NnREpPdw?oc=5
+- 前橋市の住宅街でクマによる被害2件相次ぐ 地下排水路の捕獲用のわなが突き破られクマが外に 前橋市「不要不急の外出控えて安全確保を」 - TBS NEWS DIG
+  https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kMHVqbXZndm9reVl2S1Y1RUpSR2pLSUJtclVubkZlMlBMMVB3Slp3ODc5THpHU2kwMGEtVEVweDJ5WjE0MHVmWEg2Mkl4OVJfNFhONlRCZw?oc=5
 
-- ドクさん 胎児性水俣病患者と対談 - Yahoo!ニュース
+- 米国防長官 日本の防衛費増額期待 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yVEdzX0tkdDJwYlVsTVRoQ2ZVYmVBWklIOWk4aDFfOU9GdGtsbVBjSnl5d19WRVc1QXdlZ1Zmck5RYmUyXzYxZFhDUUprVGVo?oc=5
+
+- 米軍Ｆ１６戦闘機の墜落、イラン軍報道官「別のＦ１６による誤射」と発表…情報が錯綜 - 読売新聞
+  https://news.google.com/rss/articles/CBMiYkFVX3lxTE91bUY1blgydlEyVl9wRzVRS01DXy1ucXVrQmgxOG1LYWJ6TU9UQWR2Z1VlWV9kdnFBZjJoX0lPbWlJMjNFb1VualVieWNHUDJwdDN2UlhLVDNNZUE5VzJ2b0p3?oc=5
+
+- 福岡 大分 佐賀に「線状降水帯直前予測」発表 気象庁 - NHKニュース
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5TTJUMlRBaUh2NW01cUJ1eVdkay01RmpBcUxzZWg3RHR3Z244SVBNUFFDd2hWckhKcFJmNWhUaUtCX1JFMEgyN2xuMk1Qdkk5TlhSRWpYZzFFcHhFMU1Z?oc=5
+
+- 高市氏「総裁選のみ」と釈明 収支報告書にメーク代など187万円 - 毎日新聞
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BOWJ5WTY5XzBON2hMYVQyZzRwaUJQeEk0ZlFrX0JYNnI2UTBUSVk3Mm9tb3IzYjIyMXcwSXhPcHVRSV9tSEItNDdlRjNKNlpMemowNFJZR0QxRWR2dF9QbVZtNmJSOUNL?oc=5
+
+- 米最高裁、米軍基地乱射の死刑囚の刑執行を差し止めない判断 - BBC
+  https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aOG5rMF9CNTlhd25wTUNGckYwa0JVWVI5cmp3ci1odGo5SW1oQksxMGx3LUpzR3pRZDFIcHVCTVJGR1dNbEw3Z1o3WXhsMkVhQzIzQTI1bDdJbVo2WEtOdNIBZkFVX3lxTE1QYlNrSjBzaE5pd1NfOS1iX01ROHdZaGVjellIX2o5Y21JQXk4cjBReWRaU1BrTjBXMHppMnAzMC1SOGVWWFBWbTVaZUN1RlM2OGFlTmhkWHRXeG1IeG9PVUpRdGQ3QQ?oc=5
+
+- 福岡県議会、海外視察１週間前に旅行業者への委託費増額…当初契約の最大１０倍・内訳示さず - 読売新聞
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sdjNvNTE4cmFMcFdkcmtSSGZsRkxianp5WHB3U1FtQ3VFSEFsQ09RUC03SU40cVR3R19rTFd6dXp4RElwZXdfWHVSZjZpRFZzS2hNYW9OMXRmcVhmNWx0YWJMcVFjZw?oc=5
+
+- 「別人のような感じ」硤合憲三さんが燕尾服を試着 ノーベル賞授賞式に向け ストックホルムの老舗テーラーで - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE56VXYzdjBlQURxLUEwUVFJb2ZFNmFBY2ZjaFJjOHgwVzROaV9RSHFMN3JFS0ZUWGZrNU52aENLY0VQazRtWndVRHNieXlXbzlTY2FpaC0zbnRhblBTZTBBeGRVWGYwbUhRVE9Ma0RQTkVWbUJCTXRPSVR6TzlYNXc?oc=5
+
+- 水俣病胎児性患者の坂本しのぶさんと対談したグエン・ドクさん「一緒に次世代へ教訓伝えたい」 - Yahoo!ニュース
   https://news.google.com/rss/articles/CBMiUEFVX3lxTE44OS1lNlZCQ3pQazlfTi1QRkVteXktNXZMVVh4VDNzN2Z1a3JReHo4SG1tNGRTazdhVmVSN28xbkJBTW5OY0RKdVZSTEp3V0hj?oc=5
 
-- 米戦闘機がオマーン沖で撃墜か イラン軍は「米軍の誤射」と主張 - 産経ニュース
-  https://news.google.com/rss/articles/CBMijAFBVV95cUxNd3FaRTFUQlVXRFB6UmgxSW0yT3plNGZPNDAyS3RJckkxWU9ZY21lX0g1ZU9DTEFxV3Z4Q25RS0Z0ZGJKdURqWTRiaFAwbTdJM0I5X3hXN0U4b0ZVYk5NLTBSM3I0eG5qRFJXM3BRUEJ0U3ZXX0dueVRiNXFGcTJEdHFDQVRsZUdpb3pIZQ?oc=5
-
-- 【警報級大雨おそれ】まるで梅雨 平年の3倍超も 12月に異例の大雨【3時間ごと雨シミュレーション10日（木）まで／発雷確率】気象庁「解説情報」福岡・佐賀・長崎・大分・熊本・宮崎・鹿児島 - TBS NEWS DIG
-  https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KRnMwSVV4cER6RTVBUERKb05hc2lNUkNqX2tSN2VFLVFldEhWVXhEU3FJMDRjNm9jT2FMU3NaaUJVVHlfakRFWmpaYmhuVjREQXVVLWthUQ?oc=5
-
-- 裏金議員 パーティー再開が相次ぐ - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZbVhNeS1IOTBFUzZLTkFQaHhHOHM3VV8yelVQanpSakdDaEVEaGNqOTMxMVBjY2g3bWJRSGEtYjFvOHB0SzdaRUN0RUdXbHlR?oc=5
-
-- 【速報】ロシア兵の死亡は60万人超と英長官 - 47NEWS
-  https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCdmF6LVFKMjR3SU9TX2l4bndBWG50RWFrN24yNllsZWY1UzJQc3FZRkkwMjNCSEpyZDdWeTFwYnFaT3RuYl91X3FsOA?oc=5
-
-- 前橋市のクマ捕獲へ わな設置 “りんご・ハチミツ”で誘い込み - テレ朝NEWS
-  https://news.google.com/rss/articles/CBMickFVX3lxTE1kTWVPc2tIOTNsYjVZRi0tNmVMS2FZbVZGeHFxMGR5LVJqVzhFajJtTGNuVXBaajRJbnNmdU1KZEF0a2xmeG5ocGZqbHRnR0Z5NEp4cG1nc21TeWs1Nno3cGNrVUpQQkVVNWFEMXloVHJodw?oc=5
-
-- クロマグロ漁獲枠めぐる国際会議 来年から2年間の日本の大型魚の漁獲枠25%増える案 正式採択 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTFAwRlZtVTZTQUw2TXdXS2xvcm9lemlDbXowNTJfQXBYNE4zVWlyZk5xQ2RzamNxMDB2NVhzRGxHRlFUcVgxNktyU0lVX05HLUR0aWhZM2t0aEFwYW1Id25ROVdlWEhjbWxJd0xBX0hocFU1cm45N3dSYmR5OUpoN3M?oc=5
-
-- 「気球から人が落ちた」と目撃者から１１９番、男性が病院に搬送され意識不明の重体…クリスマスイベントのスタッフか - 読売新聞
-  https://news.google.com/rss/articles/CBMickFVX3lxTE5peERVdHhkTEl6LWFHeERBY3lxVERDUnFTWjlaYnpwTFRNNUlQYjZQUnZSS1I3ZGJxWElsSzNSU3BxVGdTOTFlVFFhajhpRk5JcEtCemlwNXBnaDV4MWZfelVLOFkwVnpyblV2T3hiRFUyQQ?oc=5
-
-- 「寝坊した」妻が行方不明の日に遅刻し同僚に説明 セメント工場に遺体遺棄の疑いで55歳の夫逮捕 12時間の間に死亡か 三重・いなべ市（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTFB4UEhGRkE4TEpGeGp3Ym5wZ2o0TVFKNnhNMU1UMjdTVmgzOVlpQW5yMVBoekJmSFNaTHU1QU5oYjZzZ0VCLUJuZ3M0eWVwck9kSzV6RTNBbGJEVFpOTjNwRHdhVUtfLV84YTBzeFNnQk5zZHQ3YzdybzVXLTJqYnM?oc=5
+- 西成の病院で看護師一斉退職 真相 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WWUhnbEk4NmhpdGp4NkxZR09vY2FBREZweUJHVzc4UXBpRWhDVlFCTEt5aXVSdEtGRmZvdjc5VklaVFdTVWREZEhoSjJpSTdn?oc=5
