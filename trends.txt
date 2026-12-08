@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 「私的訓練」隊員死亡 防衛相言及 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE84bE0yN2lBZHBCS01hLUZ5SmlPQmNfdnk4VkNqRkg4Y1FqOVYzc29ZSGEyeE9WNy1FbUJneXZETzhoM0VLeVdPLTA1UnlPTzdj?oc=5
+- 自衛隊員「私的訓練」で死亡、陸自トップ「鞭や竹刀使う訓練考えにくい」…事件内容は「答え控える」繰り返す - 読売新聞
+  https://news.google.com/rss/articles/CBMickFVX3lxTE9RZVRhSWNCLVdtaDVDQVBxdUxsWU9YWjdHSDZJUmN5OGRHMkJRUVE0MmQ3R0s1QmQ0ZzBGcjZxMXhudjVQVnctYmJKUGU5a3Qta0dEeWo5VWowbEY1VXJ2NE5ocVF6RExiaTllbVBiY2JoUQ?oc=5
 
-- トランプ大統領 政府閉鎖で「米軍を世界から撤退」と主張 野党・民主党への圧力を強める（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE8zX0NMcFJwZk56NmVFT2wtSHExMUhrNHUtaVNlOGFWQWNZZWhncFJPNWYxTUZHUF9lVldxZFQxcGpUUDAtazMzdjZnWTMySDk1elMySGN4NEZjOVlhQXZmWURlZ2tYUW5KbUUtMzZqUE9sVGFlSXBDUnZxMzJVY2c?oc=5
+- 米国防長官、政府閉鎖なら欧州から部隊撤退と　トランプ氏はアジアからの移動も警告 - BBC
+  https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJMTFWMTg4cnBmS0xRZHpZMzk3WEIxUHlLeURJVmN5MU1YcGJhRlI4QmZEb3N5cl8yMkxNVWRXZE1CZkZIZTd0N3VvcFZVWTdpXzlmVU1GTFotNmZWclZtdtIBZkFVX3lxTE85TjRDSDVlQUhJS0FTYTBaT2VITnc2eGROcURiVU93WjYtV3g5MmQzT2xJOHNETzBINTVFVkFLOVVaLXFxZTRBdXR0TUR6azA1S0dOazI1Tzl1dzU2U2dmT0Zjdzd1Zw?oc=5
 
-- 富士山救助ヘリ「飛行５分につき１万１８００円」、閉山期の遭難防止策として静岡県が徴収へ - 読売新聞
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ubWQ1U2UwanQwVlh6M1k0eWR1bzRJd1BiSGVwQ3ZmekFKbTZBam54amttT1RneG5JVlNINnZ4U25XM3hKNkkyS2s3VUVnbVVuaXFDbFRsZU9fb0R2cFVLQ19YNVZBUQ?oc=5
+- 関文科相側 寄付金巡り記載不一致 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FTzAtRGY5YlRiR0FXZDJIM25DODVnQzBkOVZlTzNCZXd6QU9VRkMwSkFyaGIxSFUxYTM5YkhWbzJRSEJnamlHd2F1VzBKcTdG?oc=5
 
-- 蔵内氏、獣医師会行事で公費訪中 議会事務局幹部は反対 - 西日本新聞me
-  https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyMGp3WjBxcURLby1FTkdpRHZQOC04NHZIcjM1cUVnYmNzYTBTSnRXLW85cmpXSlBxaGtUbnFMQWZGb0ZHbEdtRlREekhEQ2t3cVJ1ZHlR?oc=5
+- 戦後初、ドイツに「極右の州首相」誕生 東部の州議会が投票で選出 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pal8zYlQ1dDQtSWFpS2h5RTJoU2pJT0FOOXd1Vko3SFptaGRoc0NBbGJGRG8yUThUX1dyUWpnTG9ROHgwNVVkWjJfbE9CTTUz?oc=5
 
-- 高市氏、世界一「パワフルな女性」 「歴史作った」と評価―米経済誌 - 時事ドットコム
-  https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hNXJiVlV5RTg0amFFMHh0TjVfRDZFR0tETWpCU1ZfVGw5aVdrSU9jMnA4RklmUnctNXFDZEg5SkYtaHdud1pyanNSQUtBaXZDTlpWeGtpV085R2NCSm01eHp3UQ?oc=5
+- 消費税「本会議議決」図る 自民幹部：時事ドットコム - 時事ドットコム
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FR0QxQ1JpWkdJWXpnczZmUzlqdnZPRV9fdl85TlRQaC1aSHNnX204X3l6ZGV3MU9oekVfM2pPRkx0TGVibjJEbFM3c05iMmRRQVh1TkhRemhDdm1DZ2NvbExGZw?oc=5
 
-- 真珠湾攻撃「残虐な攻撃」「決して忘れない」 トランプ米大統領、85年で表明 - 産経ニュース
-  https://news.google.com/rss/articles/CBMidkFVX3lxTE5obVVCd2pRVnFORU1jNWZFbWkwOGU0dWVwZWdPQTY1ZUtLc25vVTAwc2loVHcwU0RqWk5zR2hqZ0tQelpuQ3h5aDBLTkpJaE5YWkF6UTdVZHVLYUdKMGVLUmFzNy1ySHdIeVh4dWdXMXd6d1JxS0E?oc=5
+- 高齢者の定義見直し検討 厚労省作業チームが初会合 - NHKニュース
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oMzVYRkVUTl9uQ1FIT3k1VDdBaFFBTUF6LTAyVV82ekpKX3ZpeFBIUUhVbkFjZ1FjRWVvRm1OdkxURnpJRjg3ZjVHd25VY29lNVdjb3YtLWxvTTVrNHJr?oc=5
 
-- 宮城2遺体 1人遺棄疑いで男再逮捕 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE14UXpWYzI5S09lT09xVWRmUFlwSFYzc2Z0VlAwdzUtc3dXbUxsZEtlZmItR3k5aUp6am13bFR1N3hwTlUyanMtT3ZTR3E4OHdV?oc=5
+- 露で拘束の記者 モニター越しに姿 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xMHVQekIwTE5TNlpTSVE5LVJrZ0dQLWtHeDBRMFJiQXo1ZmlyMVd3MlFtYkhQMzBDLWVnS21Yajg1MkNoUkM5Njg2d2xvd2h3?oc=5
 
-- 福岡の駐輪場刺殺、被害者に５０か所以上の刺し傷や切り傷…強盗殺人容疑で再逮捕の男「記憶がない」 - 読売新聞
-  https://news.google.com/rss/articles/CBMickFVX3lxTE1VZlFMeVpQZUhoYzRyVVU4TVBNRFlncVZ6THlDckcyOUcwczVPNGY4LV9SOEJvUDRfWVBIUWtQMmU0dW5TR29FYUJPc2NXUHNkNFBOd3dmOWt2Y2wwUW8zRGZDQV9rVk9ac2dJSmNLRGxldw?oc=5
+- 元自衛官に死刑判決 強盗殺人罪適用、責任能力も―交番襲撃差し戻し審・富山地裁 - 時事ドットコム
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zdHBvbGJtNXNkbEc0RGNuMlZFYXlDbGo5dDFPbjhlRTBMRlBvUjRFaWVKRlhIYVVYWlItSFlwV0RRVnBXWTZSdC1PbU92SFl2LThHalk4cGh5djJqRWdVU1Zyaw?oc=5
 
-- 8日は関東～九州で12月としては異例の暖かさ 東京23℃ 高知は初の25℃以上か(気象予報士 中川 裕美子) - tenki.jp
-  https://news.google.com/rss/articles/CBMibEFVX3lxTE1JRi1nejZuMm50WFI4a0xURVF0TmlhSXJsSjdvbVg5OGhpeGRUakt3RnRweC1pM0hkOFB2c2tQQUtWSEhKWndmeWdNUTVyQ0l5VnM2dmtSZFUxNG5fMVhhZzhLN1FvYk5UX0NINA?oc=5
+- 小池百合子知事「かの国では」発言の撤回応じず 都議会で質問されても答弁回避 「差別的言動」批判高まる - 東京新聞
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VQ1NHRjc2VTF2V3JlRzhreExYM2tOZWU3ZU1hNWYxWTkzNF9ZcWRjRDhYMEhhYVRtVXN0X2NfaFBxSWg1eldjVHZXbU1Fc2RvaklB?oc=5
 
-- 尖閣諸島沖の領海に中国海警局の船２隻が侵入…付近で日本漁船が操業、海保の巡視船が退去求める - 読売新聞
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uek40NnBmWi11ZWY5M2haSW5jU2tkRElPLWJTTVFtaUdGY2ZRUHF3RmdoYWlOeWdDSDhSaFEwWGc3OWpuMHhtZEtzS2ZXbjJublpzODg1RnVLM2JXTUpZZTctU2R4UQ?oc=5
+- 自民党有志7人、防衛費5年で「86兆円」提言 財政事情で圧縮なら「大きな危機感」 - 産経ニュース
+  https://news.google.com/rss/articles/CBMijAFBVV95cUxNYTYwSktfSnpWVUpvUGdZalNLTGRPM2JiTTIzYS12WWZ3U1FSeTBkNUdYZUttQVhHbHpiVFFvSnc1QnBNN1BvTWtyaTc5bURmQkVuZjR6Y0lFdV8za3V4elZ2ZW5MS01TWUNHcnpHbHFTQ1Q1NlY0enEwZEowQUhnRVRTcnhJZnQ4UFBTVA?oc=5
