@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 愛媛県沖の小型機墜落事故、現場付近の海底から機体とみられる物体発見…乗員３人は引き続き捜索 - 読売新聞
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QalI5ckk3ZmI0dnJ6OFk4ZzJjQ2xqRjB5ck9GMldLXy1KdzNLZGFJTzQ0aHBiY3Rxdm1yd0JXdkV4bTdCUXotd2Exb2lwR3JtUldmZTVwZkFWd2kzVlZSTmxnZXVIZw?oc=5
+- セルビアの工場で大規模爆発 11人死亡、1600人以上負傷 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE41ODZRaWktUGdaMFd6R0xNWE5xQ0RUSDJoa2RQYWFyYS1SeXl6ZlgtdUU2aDE4RVRTdVlmQWZxZkFwWjVNTVUteUV1SXRtVEZ3?oc=5
 
-- セルビアの工場で爆発 600人負傷 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kejZpQ1Q5M3BPYXpnbFhpS3VyaUxZWEwyel9GdlVCdEdUbkY3NFVXV3k5d1YxUWZIUkF6LUN2akhMaW5veDhWN1ZFUnZEd1FG?oc=5
+- トランプ氏 ウ大統領に訪露要求か - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xSGNkblVlREhiNnhnU1FaOUczd1RROUdPcXBVeHNQcWl6aUtyWDltQWN3SUpRTU9kYTV2UFNJQjVIZ3VRd3hPelNGYThXQ2tE?oc=5
 
-- 明日12月13日(日)の天気予報 西から天気は下り坂 関東も夜は雨に - ウェザーニュース
-  https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tS2NiNmpObW02NVV0X0RCaThWVnBlT2YxbFFoM2RkbVVITGVwNDBBTDZSNm1feVJiMzBxTFdQUm4yckJXS250eW1BM200X0g3UXVFMQ?oc=5
+- イスラエル 新政権へ大規模デモ - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HcmRSUEpVc2xZM3gxZ1o2R0xWR01nOEhrc1FyV0Foc3QwSTdCbmR5N0FQYjlhQ2UxYjlqREp3LTA1STh3TURXTEx6OTNqU29D?oc=5
 
-- 知事のパリ宿泊費、実際は19万円 視察不正、福岡県の公表額は虚偽 - 朝日新聞
-  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jWTJlRm9SZE5Bc2F2SGczN1FQbS1talh6SzM3Nk9GX0JwUjE0OWtNSlEwZ2dPV3Z1cXdkUWZObnEyQUYwd2FVTmhBSUVCSHJVWFZyTFB4aUhYYUhTUm15RURza2tXTWM?oc=5
+- 産休復帰の川田翔子市長、ボーナス満額受け取り「職責果たした」…「民間ではありえない」「保証あるべき」賛否の声 - 読売新聞
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zQXl4M3JiU3doM2VoZDlpSVhCUjZqR2tGVG9jS2NqREt1NW02QWh1dnVYZHlRQWFNSkhrSjZaajN1TEJtX1VodWR6MVJqaFVYZGY4RjZvYWhibWY3UWd3czhPOWJWZw?oc=5
 
-- 防衛費「66兆円」期待外れ 大半の野党が「消費減税」に反対する理由分からぬ 平井文夫 - 産経ニュース
-  https://news.google.com/rss/articles/CBMinAFBVV95cUxOVUZZZU9FMzRBQmg1ZWpHeF9mYldQal85WlZVNDBlcVFvMDYzR0pjcHRaREs4ZV9QS3lwT0hkeWNYRS1KT3IteXJhX043eUgzSXFWeVdWLUVNYkd0Y3VBSVhNVzU4OWU2Z2dkVDl3U0kwaUh1MlhLWVhsYlpzMFdhNWRxLXlGY09RaDVEUWpPS0tJTGlDQ0s4T1ZZSW0?oc=5
+- クリスマスにかけての天気 晴天続かず 九州～関東で雨、東北で雪の日が多い(気象予報士 吉田 友海) - tenki.jp
+  https://news.google.com/rss/articles/CBMia0FVX3lxTE1sajBrWFpTTDBPaUJYcm16U2dYSEQ1eHVXVjdzNGR5Yi1PV2FmNWw0UTFBeTF4TTVCNXlEVl9jYXhGWUFVVGpzcWtBZ203aVl1VkptUXBLM3ZlRjZqcVpydTdXa0JoMjVvak40?oc=5
 
-- かつて廃止が相次いだ大学の夜間学部に注目…学費は「昼」の半額、私立大の入試難化も影響か - 読売新聞
-  https://news.google.com/rss/articles/CBMic0FVX3lxTFBUNXhGNkV5T2swZFhVankxUXI2Vk9vb1N6NmU1X1pDSldXWVlVQ00zSXFESVNCV2pyeURuaHp1RUJfZXlseXFyMXkxeXB2M3NoOUhxSmVrWHlycEJlNFlWa2IzZnJvbFBJdU1nQ2d4dDRxYzg?oc=5
+- 足立区女性殺害事件 傷は11か所 知人男性死亡との関連捜査 - NHKニュース
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTdS00Y2xHc3VoNWdHdlVjVTROV2Jtb1A5Z3Q2XzhqbFA3U2M0S3pBSzRwQnZPM3RrYXFvN05vb3VmRHMyZGpCaGtxbjNUVHJHNFd5eG1qMFFPdXpSbWJB?oc=5
 
-- 拷問想定した“訓練”か 「いじめのようだった」20代の陸自隊員が死亡 長野・松本市の山中で「私的な訓練」参加 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTFBjSjM3bHktUTNYNzFMcEZ0dkU4WTNSNm45MkNjUzE5TEJmQzBZblRyVG9sTXBaNEwySXNwRDI3cVNJbnd1TjFmQ3V6NzJEYVVuTU9LQlllRmVEWmY2VTBVZGQxQ1l0VlNkZXdwN1Z0R19XYldVYTgwWm1EVWhlckU?oc=5
+- 問われる私的訓練「黙認」姿勢 実態把握遅く・陸自隊員死亡事件―防衛省 - 時事ドットコム
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3X1l4ckxZWXdRV0Q0VHpYUkNqdU53dnE1UHRfM0FfM2JCaWVRRW43UlZ6aFAtbTIzNzVHQ1BJVU9lYXA1RGZDWF91aXh3MERyNWFZUk1Ib0Nkd2xlaUl1cjFZUQ?oc=5
 
-- 東京・足立区の住宅で女性死亡、殺人事件とみて捜査 港区で自殺の知人男性が関与か - 産経ニュース
-  https://news.google.com/rss/articles/CBMidkFVX3lxTE15TjJUVFp4YVpKdER2NERFdnF4LWRvZlBLNFBEaEhxVVRzeXN6cWkwM3ZNV2pkZzY3cEdxTGd0elBfc2JMXzA3RVBtbHJPZGxVbHFwRVlXRGd4OFphdFBfMUxoMVZnNGUtVlNXeTJIeENWcHF6RUE?oc=5
+- 北朝鮮「日本重要標的に」 長射程ミサイル「25式高速滑空弾」の北海道配備で警告 - 産経ニュース
+  https://news.google.com/rss/articles/CBMidkFVX3lxTFBPMW5rZjEtTmRuMmtlM1ZNOGk5QUFiQnNkVHFpeEJsTk1pSUpkZXhLbXVBeVlaQTlYTE5KczJRcGpIVkdHQ3cwcVJjblNKdGhHeDhxMVRGM0tmR2V3Y1dSdVVZX1liSnNXWHhaLVc4Z21ZaWRPQnc?oc=5
 
-- 着衣なくスマホも見つからず 新たに判明の19歳女子大学生 行方不明後まもなく死亡か 宮城山中2遺体事件 - FNNプライムオンライン
-  https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKQS00WTNmVGI2WkUtNjBjNl8xYUhDOUQ5OUdQY3Z1S3RRMG1yY3E3aWxkcTh1N2xzYVEyRkpac0NhNkpPR3JtbVY0S0xudw?oc=5
+- 【速報】車とトラック衝突 6人けが 複数人が逃走後に出頭 - FNNプライムオンライン
+  https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OUEd0c1gzR0FsMnNpVTNzSVFOYkhZLTRtYzQtX1RqQzVQdFozTm1rQnVSajU1T0w1LU4ySHN2aGRndm56ZElIOVJFQnctQQ?oc=5
 
-- 米、日本の防衛費増額方針を評価 ３．５％へ道筋「心強い」 - 時事ドットコム
-  https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nMlM4eFN3MF91Qjh2SkZ2Ql9icGVRYloxamUyNjllaXlXek9jZE9XblNGVHpueFpDRURMVXk1dkNkaGJvMG9ZaTdsTC1KNzNOQmtUT3h5WEJiZjZ3WFRZc0IzTQ?oc=5
+- 中国、南京事件89年に合わせ「歴史歪曲」と日本を非難 原爆資料館の表記や生成AI巡り - 産経ニュース
+  https://news.google.com/rss/articles/CBMidkFVX3lxTE9qMU1aTzN4RkdydEQ3cUZKQ2tRQ3NQaG8wb3FmdzJJZ3Q1VGd5YVhmMjJ1NHdlQkRPbnBHb2JzVTVfelk5UXRRZERrdnRZUk8xSS0zSkdmeF82QUhpam5aLXN3ZUprVkgtR1hNcGNRWFhiN1RiUlE?oc=5
