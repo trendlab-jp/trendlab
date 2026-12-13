@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- セルビアの工場で大規模爆発 11人死亡、1600人以上負傷 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE41ODZRaWktUGdaMFd6R0xNWE5xQ0RUSDJoa2RQYWFyYS1SeXl6ZlgtdUU2aDE4RVRTdVlmQWZxZkFwWjVNTVUteUV1SXRtVEZ3?oc=5
+- 中国の習近平主席がマイアミ到着、今年４回目の米中首脳会談へ…トランプ氏の出迎えなし - 読売新聞
+  https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIRmxxSUVUN2NkczV4Q0RtZWtBZjlQWHB2Zlp2SEV4azlUMU9YVHFwSDh2OVlSdUw5cDdrOFpndGtnc2l4YlhBOWtERWxsVG5zSlFMcnhjS3ZsVlpISjM0a2tR?oc=5
 
-- トランプ氏 ウ大統領に訪露要求か - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xSGNkblVlREhiNnhnU1FaOUczd1RROUdPcXBVeHNQcWl6aUtyWDltQWN3SUpRTU9kYTV2UFNJQjVIZ3VRd3hPelNGYThXQ2tE?oc=5
+- 小型機内で「3人を確認」 愛媛沖墜落 水中を調査（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE01R0FlYUVvaWgtZHJ6VWF5YW9mMjFudVBVZkhqTGNnbUVjd2R1Y2h4dDF2dExOMlViSVVpcXB3ckpvVlVDVm9BaGFXYlc0eGJWSUlZNnZQSmZtSVh3RUJaN0FUZUpNWTdBX1Z3emtfd0F3Y04tSnNZZ3hfdmItZjg?oc=5
 
-- イスラエル 新政権へ大規模デモ - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HcmRSUEpVc2xZM3gxZ1o2R0xWR01nOEhrc1FyV0Foc3QwSTdCbmR5N0FQYjlhQ2UxYjlqREp3LTA1STh3TURXTEx6OTNqU29D?oc=5
+- 茨城県議選、全62議席が確定 来春の統一地方選の前哨戦 投票率39.69％前回上回る - 産経ニュース
+  https://news.google.com/rss/articles/CBMidkFVX3lxTE9fanlvTnF5SlFFQ01ZXzNPT3Q4QnZDdFlnZ0hzTzdmTGY0NlNTeUNaY2NlRnJ1SjByak1vTU9BbklzZXBxLTlZNzJ6NnZtU0JuMDFweWJIQ0E3bGl2LVdsSGRidUR1R2J3elZhdUdOUWMtRnMyWWc?oc=5
 
-- 産休復帰の川田翔子市長、ボーナス満額受け取り「職責果たした」…「民間ではありえない」「保証あるべき」賛否の声 - 読売新聞
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zQXl4M3JiU3doM2VoZDlpSVhCUjZqR2tGVG9jS2NqREt1NW02QWh1dnVYZHlRQWFNSkhrSjZaajN1TEJtX1VodWR6MVJqaFVYZGY4RjZvYWhibWY3UWd3czhPOWJWZw?oc=5
+- 高市首相 米国に出発、G20出席へ トランプ氏と立ち話も調整 - 毎日新聞
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwZzRpTWJWVWNTUWJLQ3ZQSVpzSTFyWXNwSWtWdk5SNGNlWkxGMWV0REl3ejQ2d2VHb3I2eVctQlVLNGlfOXVDU1pCYjBpS3hIcGlDYV9jZ25aTTc4V0txYW1WalU4RXgt?oc=5
 
-- クリスマスにかけての天気 晴天続かず 九州～関東で雨、東北で雪の日が多い(気象予報士 吉田 友海) - tenki.jp
-  https://news.google.com/rss/articles/CBMia0FVX3lxTE1sajBrWFpTTDBPaUJYcm16U2dYSEQ1eHVXVjdzNGR5Yi1PV2FmNWw0UTFBeTF4TTVCNXlEVl9jYXhGWUFVVGpzcWtBZ203aVl1VkptUXBLM3ZlRjZqcVpydTdXa0JoMjVvak40?oc=5
+- 自民 鈴木幹事長 消費税と定数削減 延長国会で成立図る - NHKニュース
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NOEVwdjh5NlZCaWxtdllPSmM1WEhxQlNsZEl3dHR0Rl9oZUE1SWNzZ3BXbkdoVUpRclZPdkhSNEhRa3NkNnpkbDVhT2VPVnNtLVhhd21ORXBXdG1LWG9F?oc=5
 
-- 足立区女性殺害事件 傷は11か所 知人男性死亡との関連捜査 - NHKニュース
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTdS00Y2xHc3VoNWdHdlVjVTROV2Jtb1A5Z3Q2XzhqbFA3U2M0S3pBSzRwQnZPM3RrYXFvN05vb3VmRHMyZGpCaGtxbjNUVHJHNFd5eG1qMFFPdXpSbWJB?oc=5
+- イスラエル新外相「史上最大の外交危機に直面」 国際社会での孤立解消目指す考え示す（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE5rRF9ZUkhuNnFnbDNSaWxMVjJnNjREWGQtZjdDTFBDTXA1cUFaLUdnR2V6aFBzOHJNRTdheXFpb0pWZzNYVEFDa3Q3T2VVN1AtQ3NtYXdfUjdCU3JiSUZwcE91c3loS0FyMWJlWFVRRzhLVDJ0R0NqcGlubVRjUEE?oc=5
 
-- 問われる私的訓練「黙認」姿勢 実態把握遅く・陸自隊員死亡事件―防衛省 - 時事ドットコム
-  https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3X1l4ckxZWXdRV0Q0VHpYUkNqdU53dnE1UHRfM0FfM2JCaWVRRW43UlZ6aFAtbTIzNzVHQ1BJVU9lYXA1RGZDWF91aXh3MERyNWFZUk1Ib0Nkd2xlaUl1cjFZUQ?oc=5
+- 14日(月)は九州～関東で雨 東京都心は9℃と真冬の寒さ 東北は平地でも雪に(気象予報士 吉田 友海) - tenki.jp
+  https://news.google.com/rss/articles/CBMia0FVX3lxTE1qUVQwU2ZIUHFYbnoxbEJNWThjY0dKZjE1X2FUaUwzTFdqVnBlRlUtQVhKTTVoVVYwaThmSm82OEdpZDl4QVJWWk9lU3FSUklJOWpqNU9NSV9aUXdTVmtlRFRzZ2Vqb250MVNF?oc=5
 
-- 北朝鮮「日本重要標的に」 長射程ミサイル「25式高速滑空弾」の北海道配備で警告 - 産経ニュース
-  https://news.google.com/rss/articles/CBMidkFVX3lxTFBPMW5rZjEtTmRuMmtlM1ZNOGk5QUFiQnNkVHFpeEJsTk1pSUpkZXhLbXVBeVlaQTlYTE5KczJRcGpIVkdHQ3cwcVJjblNKdGhHeDhxMVRGM0tmR2V3Y1dSdVVZX1liSnNXWHhaLVc4Z21ZaWRPQnc?oc=5
+- 【速報 三島市長選】確定投票率は前回を７ポイント以上上回る（静岡朝日テレビ） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE9ucTVtODU4aHRGZ3hHZHJfUWVySlFWUU84THdRSTFGajNMSWozRlh1WWdCUS1YTVplWlBDVDlsTDVReGkzRTRRSmJ4OEFKbm9UTENyM3FXcS1rejBqcW9MQTF3Ry1TMnZ4T3B1bEVNcDRxQ09vNENwYnJDajFNbTQ?oc=5
 
-- 【速報】車とトラック衝突 6人けが 複数人が逃走後に出頭 - FNNプライムオンライン
-  https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OUEd0c1gzR0FsMnNpVTNzSVFOYkhZLTRtYzQtX1RqQzVQdFozTm1rQnVSajU1T0w1LU4ySHN2aGRndm56ZElIOVJFQnctQQ?oc=5
+- 【速報】重傷ひき逃げ事件で20歳の男逮捕 定員5人の車に“7人”乗り、トラックと衝突後に逃走 出頭した複数の男ら飲酒か 警視庁 - FNNプライムオンライン
+  https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ycnpDSXNGUEFQMVVLZGZzT2Q5TUozeVVReEYtUlUzMW9OeXFWRWFkYkVwd3FHM2s5S0FhdXVJbTA1ek9rSkR3QkFBNlR4Zw?oc=5
 
-- 中国、南京事件89年に合わせ「歴史歪曲」と日本を非難 原爆資料館の表記や生成AI巡り - 産経ニュース
-  https://news.google.com/rss/articles/CBMidkFVX3lxTE9qMU1aTzN4RkdydEQ3cUZKQ2tRQ3NQaG8wb3FmdzJJZ3Q1VGd5YVhmMjJ1NHdlQkRPbnBHb2JzVTVfelk5UXRRZERrdnRZUk8xSS0zSkdmeF82QUhpam5aLXN3ZUprVkgtR1hNcGNRWFhiN1RiUlE?oc=5
+- 高市首相「防衛費66兆円」は中途半端、保守層「抑止力は高まるのか」と失望 岩田明子 - 産経ニュース
+  https://news.google.com/rss/articles/CBMinAFBVV95cUxOTjNCSjMwNU8xelg2RHl2bTJxR3BJQzVHWU5UdDNZanc3c3RWUnY4Y1BMWWF3c2x3TUFpa3RLb2tUZ3RkZEJPT09pZWRVeWdBelZydjdCSDA2OUU0dk56RVlLdXFmM2xnWC11MTdNMV9XOE1iU1dWMUZGQV9rdlR0QWI5MjJNYVZ4MmRpWENvOTJsSzYwNmZrX0Q0djA?oc=5
