@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 「1週間はすぐに逃げられる態勢を」 後発地震注意情報で気象庁・防災庁 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UeFB3eFl0Wlg4ZE5EcHd6Ri1EVUFkQUtweXFkX3ZNTDJqMGJ1N052T3ZuUFJZdTZqaURvY3B4NURFVHI1ZkFrM3A5bmltMWw4?oc=5
+- 大阪・岸和田の公園で女性が車の下敷き、搬送後に死亡確認…女児は穴に転落 - 読売新聞
+  https://news.google.com/rss/articles/CBMickFVX3lxTE9vY1V3cjhxTjZvUl9PQzdUV24wUlZQUGRxVGg1ZS1LZHJHT2c4RHBmOVdCS3puZmlUdl8zc3JrOXVkM0lFb05TWXplT3JjaXR4RVVmQzl2THB5bThiTjZKNkdMTDhJLTIzZ0t6ZmJBWGpxZw?oc=5
+
+- 松本駐屯地の衛生自衛官が男性の容体を確認か（テレビ朝日系（ANN）） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE9VX1ZoeTkxMTQ3NjdDY3NrY2YzaGVhX1dkdDVlelA4dmpPWlJWN2U5QzdTeUtsNGFoTHR6SnBIbWgxSkFfRzVUblFoMktGaDJwYW43V2lqcTNlSkh5VlA0UmJNZHZXd3ZweC1naHNpRWRBcHJvVFdUN1NoVE53NE0?oc=5
+
+- 明日の夜は東京でも雪に 週明けの朝までに積雪の可能性 - ウェザーニュース
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mcHc0V19DcmpDcmloR3h3VWxjZXJJRlpVRW5HYkZFS3ZpQldiTnNVaGF0d01YT0phS2VIZnJsMEZmWnFqZVFGLU5TTnl1WTQxRTRabA?oc=5
+
+- 安保3文書決定翌日、国会前に5万人 政治に抗議、全国各地でデモ - 朝日新聞
+  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40OU80Q2c2aENVNl81TkNmYXQzQ3VtOS1tZnJaZWRsLVZNOFJ6RnNFT2prN2t0cEdybzdsMklwTHdCejVSOUJUeDRqTjVETlF1dEhIVWgtbnhIV1BiWXRFVG9vaExBZEk?oc=5
+
+- 政府、北海道・三陸沖後発地震注意情報を発表 今後1週間は警戒 [写真特集2/5] - 毎日新聞
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTBicEprbk56VnVYMUpsYWt2RnVIS0RUejhndDN1UjRqaHBxV3hROGRYNzZtQVZvNDVJN0Y5Y3l3aUotM0lLdjV1YzZIS191Sy1yaTBNMElCc3ZoY19tSlVHTDgwMUdSa0VlYzE2MnZ6REZIYlRSbnNOeGg4ekhlVzBXSzVLMGc?oc=5
 
 - 【速報】トランプ氏、貿易赤字巡り在韓米軍撤退警告 - 47NEWS
   https://news.google.com/rss/articles/CBMiS0FVX3lxTE82Z2NtR0RQRmlfQV9qVkZrY2d5NUpZR2hVcDZGeFcwOHc1ZXI0UTdUcFNFbmI4SHloVmZhUEd2Sk9FUWVielBPMzlKSQ?oc=5
 
-- 安保３文書を閣議決定、原潜導入「２７年度中に結論」・「新しい戦い方」対応・非核三原則「例外」明記見送り - 読売新聞
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSVnRHc1JrZ3NJbEJYa1BJNE1uSVFtWVJnajFQb1lyUmpES3JHZW52NExGTG5HcHh6WnJ3ZGM1OFNUcHoxeDQ3ckZZcHJPbXFSNkN5cmtpbmlWMHRFNEdlaEpGdVJJdw?oc=5
-
-- 陸自隊員死亡 スタンガン押しつける動画 警察が押収 - NHKニュース
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FOGx5dHZ0TGtuVDhnVVh4NVFhcXk1YUt0S09KU2hiZEhXamZyZEVqUEtyNnlPVmNnbTRsemNKWFZVZHFYa1p2cGgyc29Hc0pSZk9vSVo1R2RvLVRxa0hV?oc=5
-
-- 国連次期事務総長の年内選出断念 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iQVRxR1RZRTR3WHJEckhrTjQ3enJBWmdUNXV5U0hQVVA1aENiV2ZSRG96ai1IRVQyaU5ZeUdJVkRhS0lmb1loUU0tMEIxR1BU?oc=5
-
-- 週間天気予報 日曜日は関東平野部も雪の可能性 東京都心も段々と雪に - ウェザーニュース
-  https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iZmlSbWUzVEd2TmFhZjZVYTRrV3lSS181bXhzdGNyaktkTUtHMHo4a0dqUGlSTGlTamVRQTBtc255ZDJmZUtlNUZXdkNrQlU0bklFRg?oc=5
-
-- ハワイ視察のゴルフ「自費予定が公費になっていた」、５日間で４回ラウンド…合間に短時間州知事と面会 - 読売新聞
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GMG51cnl4aGtnRk1vOTBpWmRHWmRSemlZbzRPUkgxa3NKbU1KY1lObmJBOFBEUnd1b29qc0drZjdTYkF2WHdLLWktUExjTFRNLVNxSUUxWXpKVVhFcm5QcHVGZ3lUZw?oc=5
-
 - 愛媛県沖の小型機墜落、水深６６ｍの海底に沈んでいた機体を引き揚げ…教官と訓練生の３人が死亡 - 読売新聞
   https://news.google.com/rss/articles/CBMickFVX3lxTE1WeHZRMHZERHBvS1NKVUNxdjhuM2I0TEltZkNVajh1UEE0Yi1BUXNoajVYa0JFaHZSLW01ZXVqYnk1M1BocDNNcHhuMGNxcDhVcmFRSUNuWUVVZ3pJOUlCMExFd2c0ekRhbkh4QU9HejB4Zw?oc=5
 
-- 「平和を脅かす」中国が日本側に抗議 新たな安保3文書の閣議決定うけ ロシアは「日本の軍事化は明らか」 アメリカ政府当局者は「取り組みを支持」（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE9RblpHNG15MFpaQTdTZXc4MDZNNWUwMWdRdVdnMThXd3JrUmVBbExXcHVwYUE2SkliU0EzVzFvaEhRR1VJRGpKWmlaVUJfYW56RmhWWVY4TzdGZzZNRHduOEY4UkRXT1NxNUpnbWhscUZKR3FFMy1xS083Z3VFaG8?oc=5
+- 「蔵内氏は絶大。あしき慣例をやめられなかった」と元局長が告白 福岡県議会百条委 議員に物申せず踏襲 - 西日本新聞me
+  https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVMlhmSzJXWV80OFJ3TThVU25xMTZlMklzV09wQTNDUjJydm15cUNZbW9wTlg5TWViZjdwMG9hR0dCa2lxel8yMjdoTUlqT2VueVRXcmdn?oc=5
 
-- G20で「対中正論」炸裂させた高市首相「消費減税の成功確率」80～90％ 高橋洋一 日本の解き方 - 産経ニュース
-  https://news.google.com/rss/articles/CBMinAFBVV95cUxONEVpWVNiQ2xrZGN6MGQxMktHRTBuRDU0ZHNyOVkwQTZuYnNmWmt4NHEzb0JLemJPTTNmNDJ3V3pIZTUwRzBydFBsZUZ1RVU1VEtoM29UOWJKeFJfTUJrdkdPR3FURnUxQXZNYU9NU2luM0R0V2plMjZWZUVWWXlkLXh2ZmJ1M25HVXk2RWJRZzBpUUwtcFV3aWlILXI?oc=5
+- 住宅で刃物刺さった女性発見 死亡 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Jb2pnSW45dlpTRE9oT2FhMGtIMkRCaDV4eVNZZnRuUk5DNVk4cEZIZDNyZVdvUkVhN2hldUg4WHhqaUxySjByb1BpdG50S2lw?oc=5
+
+- 安保3文書を「強い危機感」から改定 中国は反発（ＡＦＰ＝時事） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE5JYkVWZ0lNWlJKc29hcFV1eG5XSW5wOGFFV1BjTE1ET0xhZG1YYXhkZVJjN3U4SHZncDVhUHVpNjR1ckJZX0dVSU1URUhGcEZFN0paUENLU1FYU0twNWRwX09NeUlnMmh6NFptSkpjMGZYYVBEZWVjR3p3aWhHQ2M?oc=5
