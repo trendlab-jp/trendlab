@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 大阪・岸和田の公園で女性が車の下敷き、搬送後に死亡確認…女児は穴に転落 - 読売新聞
-  https://news.google.com/rss/articles/CBMickFVX3lxTE9vY1V3cjhxTjZvUl9PQzdUV24wUlZQUGRxVGg1ZS1LZHJHT2c4RHBmOVdCS3puZmlUdl8zc3JrOXVkM0lFb05TWXplT3JjaXR4RVVmQzl2THB5bThiTjZKNkdMTDhJLTIzZ0t6ZmJBWGpxZw?oc=5
+- 女性が車の下敷きになり死亡 女児はマンホールに転落か 39歳男を逮捕、大阪・岸和田 - 産経ニュース
+  https://news.google.com/rss/articles/CBMidkFVX3lxTE0tUHVjRGxvaGFCX0ZJUFFTNkNaaUlNRnYwOHFxejVpbDRtVExHdk5GRlh1UjF4SG9wc3VBcWtaYWh0Wktyal9fNlJwQWhzOEtlTUQ3UkZMVi13N1dxdUlaN252Y1cwQTRmdFZyNTU3YzU2bDlDYkE?oc=5
 
 - 松本駐屯地の衛生自衛官が男性の容体を確認か（テレビ朝日系（ANN）） - Yahoo!ニュース
   https://news.google.com/rss/articles/CBMif0FVX3lxTE9VX1ZoeTkxMTQ3NjdDY3NrY2YzaGVhX1dkdDVlelA4dmpPWlJWN2U5QzdTeUtsNGFoTHR6SnBIbWgxSkFfRzVUblFoMktGaDJwYW43V2lqcTNlSkh5VlA0UmJNZHZXd3ZweC1naHNpRWRBcHJvVFdUN1NoVE53NE0?oc=5
 
+- 北海道東方沖でM7の地震 「後発地震注意情報」発表 備え確認を - NHKニュース
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTFAySUp1aEJ6aDdXdVdPb2IwdW5Nek85R3NmcEh0TmRLVlV6Vkp2TDN3RTdrcWVTT3VFbDR6US12cEtjY0hnZ0NONkRMNmoyLWxYSG1VVVk2alpnb2hRWjN3?oc=5
+
 - 明日の夜は東京でも雪に 週明けの朝までに積雪の可能性 - ウェザーニュース
   https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mcHc0V19DcmpDcmloR3h3VWxjZXJJRlpVRW5HYkZFS3ZpQldiTnNVaGF0d01YT0phS2VIZnJsMEZmWnFqZVFGLU5TTnl1WTQxRTRabA?oc=5
 
-- 安保3文書決定翌日、国会前に5万人 政治に抗議、全国各地でデモ - 朝日新聞
-  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40OU80Q2c2aENVNl81TkNmYXQzQ3VtOS1tZnJaZWRsLVZNOFJ6RnNFT2prN2t0cEdybzdsMklwTHdCejVSOUJUeDRqTjVETlF1dEhIVWgtbnhIV1BiWXRFVG9vaExBZEk?oc=5
+- 高市政権に抗議の声 国会前デモに駆けつけた訳は - 毎日新聞
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTE80WHpUV01Nc09nNVNodDNWalpUWEVUVWdaOFhyZXExVlVEelBhYUgxbTk3VmJ4VmlzMXR5c2JzX0dVMlVZd3NxeGJIaUJUQ1YybS1nUTQ5T055QktmbXlXNHdZRDhlWGlW?oc=5
 
-- 政府、北海道・三陸沖後発地震注意情報を発表 今後1週間は警戒 [写真特集2/5] - 毎日新聞
-  https://news.google.com/rss/articles/CBMihwFBVV95cUxPaTBicEprbk56VnVYMUpsYWt2RnVIS0RUejhndDN1UjRqaHBxV3hROGRYNzZtQVZvNDVJN0Y5Y3l3aUotM0lLdjV1YzZIS191Sy1yaTBNMElCc3ZoY19tSlVHTDgwMUdSa0VlYzE2MnZ6REZIYlRSbnNOeGg4ekhlVzBXSzVLMGc?oc=5
+- 国連安保理 暫定的な事務総長を選出する方針を決定 - NHKニュース
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sUU1BQ1ppbnRSLVdqTGFvVXBjWHluZU9EZ1VBWTd1d3UwQXFvVVpnVEdnc1M3M0ZVOUoxRF9lUVkwMHJyYmtXS1NwOGdPWHdULTFDbFNDdzVrdUtMZURR?oc=5
 
-- 【速報】トランプ氏、貿易赤字巡り在韓米軍撤退警告 - 47NEWS
-  https://news.google.com/rss/articles/CBMiS0FVX3lxTE82Z2NtR0RQRmlfQV9qVkZrY2d5NUpZR2hVcDZGeFcwOHc1ZXI0UTdUcFNFbmI4SHloVmZhUEd2Sk9FUWVielBPMzlKSQ?oc=5
+- トランプ氏のサイン入り写真を手に笑顔の高市首相 米が写真公開 - 毎日新聞
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0YmFqVHlydlptWlZGa21xOUNlSkdEZG5wOU5CZkRpVDhvMURQMFBNeTE5QW9LUkM5MDFIOGZBdEpmaFlqSmtsZ01OMHo0N05ZSUlpU0s2OE9mdzdrd1I2SkJadHU2U2pB?oc=5
 
 - 愛媛県沖の小型機墜落、水深６６ｍの海底に沈んでいた機体を引き揚げ…教官と訓練生の３人が死亡 - 読売新聞
   https://news.google.com/rss/articles/CBMickFVX3lxTE1WeHZRMHZERHBvS1NKVUNxdjhuM2I0TEltZkNVajh1UEE0Yi1BUXNoajVYa0JFaHZSLW01ZXVqYnk1M1BocDNNcHhuMGNxcDhVcmFRSUNuWUVVZ3pJOUlCMExFd2c0ekRhbkh4QU9HejB4Zw?oc=5
 
-- 「蔵内氏は絶大。あしき慣例をやめられなかった」と元局長が告白 福岡県議会百条委 議員に物申せず踏襲 - 西日本新聞me
-  https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVMlhmSzJXWV80OFJ3TThVU25xMTZlMklzV09wQTNDUjJydm15cUNZbW9wTlg5TWViZjdwMG9hR0dCa2lxel8yMjdoTUlqT2VueVRXcmdn?oc=5
+- 剣道部主将の優等生が死刑判決「ルフィ」リーダー格の渡辺優樹被告「キャデラック乗ってる」ススキノで変貌か 知人らの証言でつづる転落の軌跡 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE5GVUpuNFFnS3dTYWE5cG1iTVZiZE1tRkg0TUJiMW1MTlA4dFE5NTFxaVgySU94YkRlYXBfalRNank3cV80RjluWHhDQjhvNGRHMGI3Q0NFd3NFTmFiZk9TNlcxSXZfTGpSYVpOdzFrQnVudjYwUXFXVDdod3FPYzA?oc=5
 
-- 住宅で刃物刺さった女性発見 死亡 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Jb2pnSW45dlpTRE9oT2FhMGtIMkRCaDV4eVNZZnRuUk5DNVk4cEZIZDNyZVdvUkVhN2hldUg4WHhqaUxySjByb1BpdG50S2lw?oc=5
-
-- 安保3文書を「強い危機感」から改定 中国は反発（ＡＦＰ＝時事） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE5JYkVWZ0lNWlJKc29hcFV1eG5XSW5wOGFFV1BjTE1ET0xhZG1YYXhkZVJjN3U4SHZncDVhUHVpNjR1ckJZX0dVSU1URUhGcEZFN0paUENLU1FYU0twNWRwX09NeUlnMmh6NFptSkpjMGZYYVBEZWVjR3p3aWhHQ2M?oc=5
+- ゼレンスキー氏、日本の追加支援に謝意 「人命保護に直結」 - 時事ドットコム
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtbEs3YlpueG9GN19UZnEybXc0X0hUR0lXdUpsNlBGNTFwRFpmbzgtbHVBYmFKZFMtcXZ6ejhOcmR2d3NtbFo1VTRPd0xtZjBBQXh5dGZLc200a3RIeE02Ty1PMA?oc=5
