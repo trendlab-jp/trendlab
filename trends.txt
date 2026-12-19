@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 北海道・別海町で震度５強、北海道から千葉県にかけ「後発地震注意情報」…「特別な備え」求める - 読売新聞
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kdzUwdXYzLUtxOVRPcEpKTVdWUXd1aG1fM3BUUU5LSFJvdGhJQjBkZXZGWW10TTZfc0lBRGdNeS0tZ21Haml2Sm1YZUdnM3VrUmF0a2hQVlhmY0g4ZGh0Y09weGdzUQ?oc=5
+- 「1週間はすぐに逃げられる態勢を」 後発地震注意情報で気象庁・防災庁 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UeFB3eFl0Wlg4ZE5EcHd6Ri1EVUFkQUtweXFkX3ZNTDJqMGJ1N052T3ZuUFJZdTZqaURvY3B4NURFVHI1ZkFrM3A5bmltMWw4?oc=5
 
-- 「タトゥーがすごく入っていて目立つ風貌」陸自OBで「私的訓練」主催の阿部亮容疑者 逮捕の5人が昼夜問わず交代で暴行か、動画も押収 - FNNプライムオンライン
-  https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tMkhUUjNLN010cTRGcmxLQjlVNWpGMmR2eXlyRjY3LVEtZDB5Wnd2Q1B3RjRBeDNncWdZU3AwcjVzQldUbUxVcm5XM3lHQQ?oc=5
+- 【速報】トランプ氏、貿易赤字巡り在韓米軍撤退警告 - 47NEWS
+  https://news.google.com/rss/articles/CBMiS0FVX3lxTE82Z2NtR0RQRmlfQV9qVkZrY2d5NUpZR2hVcDZGeFcwOHc1ZXI0UTdUcFNFbmI4SHloVmZhUEd2Sk9FUWVielBPMzlKSQ?oc=5
 
-- トランプ政権「侵略を抑止する高市総理の取り組みを支持」と表明 日本の安保3文書改定 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE0tOWZfVmh1ZHVOb1RxNUxudUlUMkdrcWlsM0VjT2R4Z2NPckdWQzZ6aGhCMmtFdHdkM1VsWThJYUxPUXhjc1JTTDhXd2dKSFNNX1lGaEYyZl9TTkZSMy1mVmtsV1lFclVCbzJHUXhDQk5wUmNyLXRBMjZ5aEJGeWc?oc=5
+- 安保３文書を閣議決定、原潜導入「２７年度中に結論」・「新しい戦い方」対応・非核三原則「例外」明記見送り - 読売新聞
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSVnRHc1JrZ3NJbEJYa1BJNE1uSVFtWVJnajFQb1lyUmpES3JHZW52NExGTG5HcHh6WnJ3ZGM1OFNUcHoxeDQ3ckZZcHJPbXFSNkN5cmtpbmlWMHRFNEdlaEpGdVJJdw?oc=5
 
-- 【速報】安保3文書を閣議決定、防衛費5年66兆円 - 47NEWS
-  https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oQ2xaRnMxTXRJbnhtUzEtRXh3QzZRdndFbXJ4ejU0MzdObjVDLVdhMW8xR05ISnJTRGVHdXNHcUJvanFvUkZ4WHdPbw?oc=5
+- 陸自隊員死亡 スタンガン押しつける動画 警察が押収 - NHKニュース
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FOGx5dHZ0TGtuVDhnVVh4NVFhcXk1YUt0S09KU2hiZEhXamZyZEVqUEtyNnlPVmNnbTRsemNKWFZVZHFYa1p2cGgyc29Hc0pSZk9vSVo1R2RvLVRxa0hV?oc=5
 
-- 【今後の雨と雪】関東甲信は「警報級大雪おそれ」関東甲信以外でも「雪」に変わる所も【雪雨シミュレーション／27日までの天気予報】 - TBS NEWS DIG
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTE1teFVtNDhHZWJGZjRVb2l0X0YxbjdsamNsWVFJZFNQQnpBS0M0S1JQYnZ0b0M5a3djTWM3WHhhT21VSVdUZEdHYVNSamVta0Y3ZlA4b0tUdVV1Q0oxMDZF?oc=5
+- 国連次期事務総長の年内選出断念 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iQVRxR1RZRTR3WHJEckhrTjQ3enJBWmdUNXV5U0hQVVA1aENiV2ZSRG96ai1IRVQyaU5ZeUdJVkRhS0lmb1loUU0tMEIxR1BU?oc=5
 
-- ドブネズミを根絶 小笠原・平島 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fYXRodnozU1BRSkNva1B4eS1LN1VqNnlqVk9IaUhBQlhvZlhBS1JrenFYdU9FVXhrd0hYWlhIYk90T2QwWnRhR3NTeFYtaGF6?oc=5
+- 週間天気予報 日曜日は関東平野部も雪の可能性 東京都心も段々と雪に - ウェザーニュース
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iZmlSbWUzVEd2TmFhZjZVYTRrV3lSS181bXhzdGNyaktkTUtHMHo4a0dqUGlSTGlTamVRQTBtc255ZDJmZUtlNUZXdkNrQlU0bklFRg?oc=5
 
-- 中国外務省「専守防衛の原則から著しく逸脱」新安保3文書の閣議決定受け日本側に抗議（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE9MMzBib1MwRXNFRHNTVzNpYUJSQkVDd21VZUNtc1U2S1UydnpZTlp3M0FKclpqeldDN3dsSlE0d2lmRFJBUXFwNG1tRzdrY2IyZ1FqbVcyX2JsYmlyS0xzcXFTSGJhU3YzTzFtcFVIQmQ4VGZCRnpOOVR0Z3FQbVE?oc=5
+- ハワイ視察のゴルフ「自費予定が公費になっていた」、５日間で４回ラウンド…合間に短時間州知事と面会 - 読売新聞
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GMG51cnl4aGtnRk1vOTBpWmRHWmRSemlZbzRPUkgxa3NKbU1KY1lObmJBOFBEUnd1b29qc0drZjdTYkF2WHdLLWktUExjTFRNLVNxSUUxWXpKVVhFcm5QcHVGZ3lUZw?oc=5
 
-- 蔵内氏の指示「一切ない」と福岡県議会事務局の法務監 不正常態化は平成21年ごろから - 産経ニュース
-  https://news.google.com/rss/articles/CBMidkFVX3lxTE5Lb1E2cG5pc2NCT2dIbkltV1JvMGpwcnllZlRQMlZCdXQxZEdzZkNtRXhZdnd5UjB2MnktSlRJY2VwTzhUb3M5b2JObGxMQTREUzlCRVVTSWRRTGRKTGVoNTZfYnhTWTRwd01CMEUzMVNlYkU5NUE?oc=5
+- 愛媛県沖の小型機墜落、水深６６ｍの海底に沈んでいた機体を引き揚げ…教官と訓練生の３人が死亡 - 読売新聞
+  https://news.google.com/rss/articles/CBMickFVX3lxTE1WeHZRMHZERHBvS1NKVUNxdjhuM2I0TEltZkNVajh1UEE0Yi1BUXNoajVYa0JFaHZSLW01ZXVqYnk1M1BocDNNcHhuMGNxcDhVcmFRSUNuWUVVZ3pJOUlCMExFd2c0ekRhbkh4QU9HejB4Zw?oc=5
 
-- 東京・小岩のゴンドラ落下事故 死亡した2人の身元が判明 - 毎日新聞
-  https://news.google.com/rss/articles/CBMiaEFVX3lxTE00QTdjY1VIVjlFdlNjSk9nNU9FU0ZnTHNkVFktakdxSXg1Rk4wZ2tQZ1diamFFZTFUSFp6cjU5MjRZcDNfLWFjNDJKNm1QY0lscG1MNEF2LWFpaXM2QXZGVTMwOXdFejRl?oc=5
+- 「平和を脅かす」中国が日本側に抗議 新たな安保3文書の閣議決定うけ ロシアは「日本の軍事化は明らか」 アメリカ政府当局者は「取り組みを支持」（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE9RblpHNG15MFpaQTdTZXc4MDZNNWUwMWdRdVdnMThXd3JrUmVBbExXcHVwYUE2SkliU0EzVzFvaEhRR1VJRGpKWmlaVUJfYW56RmhWWVY4TzdGZzZNRHduOEY4UkRXT1NxNUpnbWhscUZKR3FFMy1xS083Z3VFaG8?oc=5
 
-- 愛媛県沖で墜落した小型機 乗員3人の死亡確認 機体の回収作業続く 大分 - FNNプライムオンライン
-  https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xZndQcF9ySW0tVDlwcGV1clYwT2lSZUtJWVJoTkNGTnhjYUtJaHRNUFJiSmtUOURtajU0M3JvcmtxRmNEMm16S0JaVmh2QQ?oc=5
+- G20で「対中正論」炸裂させた高市首相「消費減税の成功確率」80～90％ 高橋洋一 日本の解き方 - 産経ニュース
+  https://news.google.com/rss/articles/CBMinAFBVV95cUxONEVpWVNiQ2xrZGN6MGQxMktHRTBuRDU0ZHNyOVkwQTZuYnNmWmt4NHEzb0JLemJPTTNmNDJ3V3pIZTUwRzBydFBsZUZ1RVU1VEtoM29UOWJKeFJfTUJrdkdPR3FURnUxQXZNYU9NU2luM0R0V2plMjZWZUVWWXlkLXh2ZmJ1M25HVXk2RWJRZzBpUUwtcFV3aWlILXI?oc=5
