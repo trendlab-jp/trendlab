@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 【速報】高市内閣支持率は50％ - 47NEWS
-  https://news.google.com/rss/articles/CBMiS0FVX3lxTE9SN25LRGFrVkdGRGM4cjhJUXM0dm5lNFdJNDE4d2ZCZjZwQ0JaR2t4UUxsUXB4cGJjbUdCSmJSSkk5bXZtbGIzb3plOA?oc=5
+- 【独自】3尉、違約金100万円超支払う 「訓練」主催の陸自OBに（共同通信） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE9LMmhJYnNfUjFMWnVsbExuX0cwMFl4MHU2RjYtbXlDa0xJVGFLZ0VKWWVfbTlvbHExWWk2X1VZOFJfM0l1ZTZnSFQ1UE41OXBwZThrTTZ3RTZTeDkweG03Tlh4T3RkREdsNmpROXcwcElGMFBIOWI2MWl5ajhZV0U?oc=5
 
-- 週刊地震情報 2026.12.20 北海道東方沖でM7.4 3回目の北海道・三陸沖後発地震注意情報 - ウェザーニュース
-  https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwM18wMFNhN09IVElORVNSdXBtNnhkNlZWdFFzMlJGcXF3TS1PV0o2NjdSeFRHMUdZYmxkM0dhcEZoaEJTS3ZQT0Z3M0swRXBNS3I5Mg?oc=5
+- 高市内閣支持率、2ポイント低下の58% 消費税減税「効果ない」64% - 日本経済新聞
+  https://news.google.com/rss/articles/CBMibEFVX3lxTE5pekFVODhkUGxLQkR3THFMT01ZVjVzZE9DSXplMGF2T2p5a3N3eTVJVldfZ014RTN6eGhSVnB2cnRJbF9FYl9XZVVOaXBSbnJjeU1nZDZ0WlJELWk5QTlJSXgwc0pVbEpsZXpwMQ?oc=5
 
-- 東京で初雪 平年より14日早い観測 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zLUNpS0NhdE5sWWVqOUFrRHlQa3F0TzNjS3plOGE4UmFudG5xMy1URHF0SXk4VzlwMDVjNk40OFU3YU5rWTNCMjZPV0MxSG9C?oc=5
+- 非核三原則と原潜で決裂寸前、局面変えた維新「阿部ペーパー」 安保3文書、水面下の攻防 岐路の国防 - 産経ニュース
+  https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVERLZ3NiNDJnd2c0aUFKN3hraGhVRzFpeXp2dmxGVzk3OWdqSi1oR2Jpd1pIeUMwQllseTUtdUl0dUdFd1Z4dkxjWTJod0JOUTFjM2s0N3gyaVYyaEU3VGhURElUV2x4S2VpWWZ4bkpyaXVERlN5VGVnSUVyUjFoMnpTVUY0MDNGNW1tWXRzWlpNSEhiaTVGcVA3a1hsTTVkazE3Mmt4UWM?oc=5
 
-- “私的訓練”隊員死亡事件 元自衛官の男、男性が搬送された青森県の病院に付き添う（2026年12月19日掲載） - 日テレNEWS NNN
-  https://news.google.com/rss/articles/CBMifEFVX3lxTE5zZFZNZ2dpXzJXQ1FOenFTTlBIQkpmaWNxYTRxSG14Y1RaVnJ3U1FHZUpvZzN2aEFrcWx5SkpkYmJNdjk5YlJzSjRXa3daVnR5UVYtT0xTekZvalNYUlFNQjczeFhyRjRZNmJpY3QyWHVFWU43Q3NRbzczWXI?oc=5
+- 関東の雪はピーク越え 東京都心は積雪なし 朝は路面凍結に注意 - ウェザーニュース
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WV0cwRjdXY194UDhjWDgwazJna3JhR3IxR3M2bjYxRGlJUHJueXozVjl1MnBsdkxWckVVSHNmdlV6em15VXlLdmVMeVR0dHFsQ0ltNw?oc=5
 
-- 釣りの父子海に転落 子が心肺停止 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aY2JvZ3owX0tpUC10UmdDelk5R2ZnMkYtc3pjcHkzUVhuWGRIYnR5d3MwcGFFbjA0ZzA0dVZEbENibmdadWJmSTBZZ2pMRlRt?oc=5
+- Ｇ２０の高市首相、トランプ氏執務室での様子や笑顔交え議論の写真をホワイトハウス公開 - 読売新聞
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TWG5PRFZkbHVNVFZnYUg1a1lpcnJIUFNnU1FJZ19hTTkwXzR2RDZNcTFPT1BVeVlQUkt6aHpma0RLWHNhNUYzSkVQaHV0TXFrOTRQYlh1Q1ZWWGtITTJJTU9udEp5Zw?oc=5
 
-- バンス米副大統領が演説中、「お断りだ」「戦争終わらせろ」と激しいやじ…壇上から声荒らげる - 読売新聞
-  https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RckszVlJqeWVpWV9BUkFySVJkc1M0YkhjSlBfWFJSbFpxSDltSmducmRLekZhRkp5MXhiSlJfejRDa2hMLWIzcVFubWtCQUwyZFJOQnpwNzRaMkZ5cVIzOXFB?oc=5
+- 【速報】佐賀県知事選挙 現職・山口祥義氏が当選確実 - FNNプライムオンライン
+  https://news.google.com/rss/articles/CBMiTkFVX3lxTE91a3FVbGQ5bTc5VkpBZ2ljcFpRT2tUSGNueVBGRExSZzR6Z0NxUEUtenNISWZlamVfa3ZwUlZPR3Mzby0zckpyZ0ZtWk1Hdw?oc=5
 
-- ＜佐賀県知事選2026＞データ分析 最終盤3日間、両候補はどこへ… 選挙カーの位置情報から各市町での滞在時間を集計 - 佐賀新聞
-  https://news.google.com/rss/articles/CBMiVkFVX3lxTE11X0k0VG5VM1JlWDUxUVJQRWRNcEhRQlVZSkFUc0d0UHNDMWRvUVZNODhKUXlhS2pnbzlrWV9uSDRJakJzTUFleUE2RFZjQ0V5Wl9RNjdn?oc=5
-
-- 【画像まとめ】福岡県議会“不正支出” 百条委で証人尋問 蔵内勇夫前議長は21日 - テレ朝NEWS
-  https://news.google.com/rss/articles/CBMie0FVX3lxTFBSV2syanpaYTFTeWZNcnhDZ21PRHJ1MzN2Q0IxdlFTckpmVnIzX0d0RjZNaUdfQmRWazhTdEFnQi1lamlnSzRFblJxODNaVW5BVTBaQ2pyU2xlVkRlamFZeEtkMklmb0VnSks5aXZGSHhIalpSTlJhNDRvOA?oc=5
-
-- 車通行禁止の踏切で列車衝突 死亡 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE92R19TTVN1UG41VkNjb1lrRUMxYTBGWFkwYWh6N3JIVF8yeE1QdUV1bGRSSFRGZ0F4eW5Sbm5CelZqb2RwS3RvaXRaTTRDU0VY?oc=5
+- 釣り中に海に転落、小５男児が死亡…救助のため飛び込んだ父親も搬送 - 読売新聞
+  https://news.google.com/rss/articles/CBMickFVX3lxTE1yZ2dYaXBFckJ0d014R1pQdEQzSnA1U09oSFB2TS1jZG5RSW9VN3c5czJodVFUNXVQdDZqcTBnQUJxeDhvek4xSV95aHpQU1U2NTlRRVNmc3FOdGZvXzRTWjlaNXhXWVVDdkVuMkQyYU1zQQ?oc=5
 
 - 東国原氏が一歩リード 現職河野氏が追う 宮崎県知事選情勢 共同通信調査 - 産経ニュース
   https://news.google.com/rss/articles/CBMidkFVX3lxTE1hWFFEM0I2VEdBRUNGRjA4cHVGeUtnVzdibGdfRUJzRlM1dS01em55Qk1PSm1nU0RzdWNISXJ5ZzVTbG1WLVpfSUVvNEhBd0RxVW1wNU9yT21ndGlRU29kWVR4VE9VNHk5UE5HaGxfaDhRVEdRN2c?oc=5
+
+- 安保３文書改定の日本に「防衛費増額」改めて要求、米国防総省が「補足声明」…全面的な肯定から修正 - 読売新聞
+  https://news.google.com/rss/articles/CBMiYkFVX3lxTE15MHBRVzdHLUZGZngyVjJBYkwybjFMeEhoajZnV2daQ2xUczB4azRWQ1dmWWJuMV9Bamw1cDJtQzhjTnJOOUpqcHg5SHREREtuR01fZnBFdFRuMmV3a2ZEcWdn?oc=5
+
+- 【速報】宮城・丸森町長選挙は大槻正儀氏が初当選 - 河北新報オンライン
+  https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0RVMyTE92ekNzZkkwczZtZzM0SDdMc2t3eXlrWWJmZUw2blUySnF5OVVIajEwM0hSbzFMcjFBLV9FcTg5TnhyYmVFT1EyWDZnaHNtZjZtOFBMT00?oc=5
