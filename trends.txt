@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 車の下敷きになり女性死亡 女児はマンホールに転落か 大阪・岸和田の公園 運転の男逮捕 - 産経ニュース
-  https://news.google.com/rss/articles/CBMidkFVX3lxTE8zSUE2RkFzX0VKVU02QkpEX2F0MkZVOXVTZVJ5dFl5Y2VHX1JMNy1leTRhVUtaRXFOUVUyUWV5bmdWd0xvRFV3UVFVNDhfQVVZVDdNRTdJWnBRU0JUamFkanZaZXpDdHNHa2lZa24xa1BFM0JEUGc?oc=5
+- 高速道路の一部で予防的通行止め - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WeVBvWWlkT3RtNXdtN2tLY3RseG9QVXRTN2dsb3V4dDI2bWUtVVRNLVQ1YlpTMU8zV2FpTVQ4bDZCSWRGUWctVU1DM3NTWU5a?oc=5
 
-- 地震続発の恐れ 調査委「注意を」 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UQ3k1UGJ2bXc3WWt0MDJaV2FyX3R5SGQ0S2lFQzU0cDFiMXVsZUpUeEFxalNyQ1VmNWQtSDJCVjZ5MTZWOU94T3JyYi04Vkhx?oc=5
+- 米 セルビア爆発に露関与と分析か - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTFBybmFlR1U1NEdVNllYQVByNmFwdEgxM2hHN1lLbldJQnI3WDRSTUo4SnVvVF9SbE1PTWxQdlRmYjNOQnY4QThjOXNtVll6VDZV?oc=5
 
-- 首都圏など 20日からの雪の見通しに伴う交通機関への影響は | NHKニュース | 交通・インフラ、航空、大雪・寒さ - NHKニュース
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMNTRraUhzTWdrcS1zR0NURkZVNGVjMXd3Rk1LVEdhQUkyQ2dlQkFXVjEyMFdUTS0zOFVHTWgyMU5OZWVHYVBWdV94S25FX0l1bHhVVzNpMHh2OXdHTjFB?oc=5
+- 巨額な防衛予算、効率的な執行へ高市首相「柔軟な対応」「国産化に力」促す…実効性確保へ問われる覚悟 - 読売新聞
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6V1JGeldjSWNRRzVXaHBSZEsxakdwSm5NbnNpUzV5WUFCcHljZWduMHA0YnhLallOeVZWVkdZSVgzaXltSnFFNC05V0RVLWZpdEFEQ3RLYzJLWFRRQTNoSjdzWUZMdw?oc=5
 
-- 陸自3尉死亡、衛生担当者は病院搬送を助言 容疑者ら聞き入れず - 毎日新聞
-  https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsc2d0aGZtVm41TVBQbzM2X0pNUEs3T3dLUWNnR1h1VWItU2piQWpuZ2lRR2pzdTNPUVpUNlNQc2I1eHd3cDZTSzRkUVM5V3JDTVJldDZDNTNNNDBoMFRnYzFKOEpLZkU0?oc=5
+- 陸自トップ、なぜ「沈黙」 小泉防衛相も直接報告求めず―揺らぐ文民統制・３尉死亡事件 - 時事ドットコム
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTcDdnbmZTM0x2QzBERXFSQm92UmFrWjRYSkJrQnkxdUpOdUtNTXpsSWJHYlh6NkI5NnZvYnF2Q09uNTIzaUo5cXEwdENLTllhdkQ0U0FMMGE2S1RIVkRMaGhrbw?oc=5
 
-- 27年度の防衛省予算案 全容が判明 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE80bUhROVJFazZSU0F2Qk9YX3NhU3JRM01ZT0R5c09aQUxhQS1PV2ctbDl4NVQyLUYtSmlmSW1RZ18wRGhOWU1TN1VqUG10TUdi?oc=5
+- 東海や関東甲信 平地も雪の見込み - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTQ0QzTFJPenpKa191SVI5Q3FpSmROcVUwQ0Q4T3VENFpZMFAwZzNRNXUwWjJLSEc5by1LS3ZuX3VKMDlhWmU0M1R5Sm84U0VU?oc=5
 
-- 「エプスティーン資料」追加公開法が成立、トランプ氏の拒否権覆す　米議会 - BBC
-  https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ONjFTb3VRRDRuWnUzZ3o5a1M5UkMxbzJGMmNXVnF2eVR4T3NQM2ZaajZWN2tRZ2U1emt0LVFrNnVjLTlyeE9wRGJ6NHhBZk1CMXhTd1d5ZGlURWZ4aDJFNtIBZkFVX3lxTE9qU0RyM25HNkw1Z09IREtiOTRMOFppV3BpU0VmckJOVU1wa0dNaENvNnRZSjZ5Mm5ZQm5IVlMwZXBXZ0NFMGk3V3FnaHI2cXN2X1UxZHNjckVEcVlpLWYwSFVGUF9uUQ?oc=5
+- サウジ南部攻撃とフーシ派 軍部隊施設、発電所を標的（共同通信） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTFB0VmttdHJYQnlqenlQRy1ZeWlWR0pOV3k3UUlzbC11N0dGUjFDQy1lSHZ4cHRZUVhhaGFjaTdZc19aNkpwVjF0T2lJWWlDMTFWbGlwcFBMaTJUZXlJcmNIejlId21zWUV0RzYxU2E1T3AzQkxoUU53NE1wVmt2azg?oc=5
 
-- 高市政権に抗議の声 国会前デモに駆けつけた訳は - 毎日新聞
-  https://news.google.com/rss/articles/CBMiaEFVX3lxTE80WHpUV01Nc09nNVNodDNWalpUWEVUVWdaOFhyZXExVlVEelBhYUgxbTk3VmJ4VmlzMXR5c2JzX0dVMlVZd3NxeGJIaUJUQ1YybS1nUTQ5T055QktmbXlXNHdZRDhlWGlW?oc=5
+- 生活保護の申請件数 5年で16%増 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VTDNpUDNPRUt0cjJDMzFldElSd2xWdGF4YkJyR1NJdGxMMDlRdWNBUS1SV2FpVkFwYk1FcHdTZWd1aGt2R3N1THJPNDU3WmVy?oc=5
 
-- トランプ氏のサイン入り写真を手に笑顔の高市首相 米が写真公開 - 毎日新聞
-  https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0YmFqVHlydlptWlZGa21xOUNlSkdEZG5wOU5CZkRpVDhvMURQMFBNeTE5QW9LUkM5MDFIOGZBdEpmaFlqSmtsZ01OMHo0N05ZSUlpU0s2OE9mdzdrd1I2SkJadHU2U2pB?oc=5
+- 2人乗りオートバイとワンボックスカーが衝突 バイク運転の14歳男子中学生が意識不明の重体 どちらかが信号無視か 愛知・北名古屋市（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE9uT3B4dlJtTGFEVDNiZHJFTFk1QVVvTEZ0eXBqQlZ1SkpDSUN1R0FBY1RONnhhQ3hTZEVLeWZEUW9KNVRXdm00b0ZEUTdTc01aSEZzc0Z2SnVmRHVINVZ6WGI2MkpMbkVoVXVDbzdBMG1uc1Z0bHJuWjlkUUtmVzg?oc=5
 
-- 住宅で腹部に包丁が刺さった７８歳女性死亡、帰宅した息子が発見…群馬・太田 - 読売新聞
-  https://news.google.com/rss/articles/CBMickFVX3lxTFBEeDBZamhtWXJMRVIwRlMzRUxadG5rQ2NSaThVVlowZ0lEVkR4Q3BmcU1GNC1xWm40NDhzcEU4bjV3eGE0a0ZXdmlUZ0ZDWG5hX3RZZFByRTRHcjNWWVF3UTcyZmhNT2JSVUtUUDZBM1pIdw?oc=5
+- 群馬・太田の住宅で腹部に包丁刺さった女性発見、搬送先で死亡 - 毎日新聞
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sNUU3NXU0ZVBmNmR2cDctWjJYN19rdzN4RjM2NHlIQnNVaXdWSENEaW5uNXg0RG04V3U0VTdTcVY4dTAtc01GT2Qwa3MwUENwUXR0MGZTYkMxUXcwRXQyM3ljT2x3LVRQ?oc=5
 
-- 保護猫 市長が「秘書官」任命意向 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SRHVmS3ZydWkzdzlzZmZWekZQNWhrSjQ5WTR0RTJZeHR4Q2htWmRTbXVMMWN0ZW95UEhpZzhzem1LRHd0czA2RnVOOW1veWxW?oc=5
+- 弟子屈でアパート玄関に出血した男性遺体 なた所持疑いで女逮捕、関連性捜査 - 北海道新聞デジタル
+  https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OTTdtOEJBcW9IVFRMeU93d3I2N2Y5LWlidy02SFc5MVIwZnV4QnExVFJiWUc5LUQyTmhTdFhodXhZdm9xRmNXS3pld3ZseGJuNHBwMmlzT0dzQQ?oc=5
