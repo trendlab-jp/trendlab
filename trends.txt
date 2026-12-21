@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 小泉防衛相へ重大性伝えるメール 3尉死亡の3日後に「特別速報」 - 47NEWS
-  https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxeUFDX09rT0FUclVxdUVZb1E0VlRGTXJHQi10WFp0WS1oRFNGU3c0UjNUQWtRNU1taHBpLWg1eDVBNW9VTTFHRnFMRQ?oc=5
+- 小泉防衛相に「重大事案」報告 「人為的行為」情報も、陸幕が説明―３尉死亡、異常事態早期認識か - 時事ドットコム
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRTHM1WHd1a2RXRGNUSHl2aGl3ZXVHZlpHV3YyWEVIQ25jVUdwWW1OWmFwUkRPU3l4Q0ItcVdWWUtiM1otcTR5SS1mUkY5TU9PeHBnWWlCM1laUHBLX0dOdndERQ?oc=5
 
-- 高額海外視察に「弁解の余地はない」蔵内前議長 「蔵内氏に500万円渡した」元副議長の証言めぐり追及も “県議会のドン”百条委員会に出頭（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE9hczNuSVdzX2NIUUlNdVMza1c1WDZma1I2Wm4tSGxwd1FXWDcwamt0M0VxODYtX096WGxBaWdYczhBQ3UyNnNzekxReHI0Y3EyUnRadWNFZkpacWxaZzAwSkk0eUljX1ljZnpiUzJNQjNBTHdYWFFLbkcyNG9Iekk?oc=5
+- ハワイ視察でゴルフ４回、福岡県議会の秋田章二議員が辞職へ…「大変申し訳ない」 - 読売新聞
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wQU00cjVMbjA0SlhnekJJZnpac196SVdRVGduaHZuaFVsdzlhR3NwNXRIOU5uTlVhLWowR3VxUklWYnFCVjJ6TG1NUlREN3l4eFF5VlB4OXFQM0piV2FDNUF2OXdwUQ?oc=5
 
-- 教員の性暴力などの処分321人 過去最多 - NHKニュース
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTE95UkRXTXladnpObHZhU2Q5S0UxZl9oVmItdFZJd1JXQmh5bDdNZV9zS3FxX0xxNWQ4dVVpaTFjZThhRW11THM0cWNqTkVMakRPaFRsU1lzc0FnMVM2Zko4?oc=5
+- 定数削減22日審議入り合意 予算委集中も開催へ - 47NEWS
+  https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmUXpHR0JCckxSX2xQVFhtZ2FpQndYVEpKLU1mdGxBMDd1ZEZYNXpwazl6MXJYcGxjNXZkbFIyNEVJZmM2WDBHdkQtUQ?oc=5
 
-- 年末にかけて10年に1度レベルの大雪か 27日ごろから冬型強まる 気象台が早期天候情報 - 日テレNEWS NNN
-  https://news.google.com/rss/articles/CBMihwFBVV95cUxQU09uVDNXWENBX2hXaHJ0bHZENUlJb283c2l3VGl2Z2l6SDRQbTZ3T3JYRHBoODJpT2VYRmh1SEhpeTA4TGdQckN4aWtlTVVtdlM2aDJBRHFmeFhHUHlUVFVCTnJZR3Badm5rX1p3amw5dzhwRWdfNGdOMnpsUE5GOVBOZU82enc?oc=5
+- 外国の代理人届け出制度創設へ 有識者会議が提言骨子まとめる - NHKニュース
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yUGk2U2xoNUdRcEdLSVUzQUt6RVV0ZWVRMGZhVHY1cTM3ZnRfNFAxanc4SjFyRjgyZUZmS3NyTzdJdUJSQTZ2QnlzUk1JcmlRZTFPWS0yXy1hdHdkZlVz?oc=5
 
-- 関東甲信は明日朝も路面凍結注意 内陸部は氷点下の冷え込み - ウェザーニュース
-  https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zVzlWNWRqOUlkbE1nRTgzWkh6blpwTmxSOGhFejg1T1ZnTVRJQVo0SDFDTEpMNGRCQ1d2aXdMcG9CSzVzb09ib0I2ZmJ6SmdONUEzTw?oc=5
+- 22日朝 関東内陸部は路面凍結注意 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Ybm5IUTlyZzN0WEhMdzFNb1FQejlNakZPZjFrRGxTZG5QQ2FrQ2w3eDZSckxJZWUxZVYwdExPMURGc2lfWFdlSDF5OFo1LWY2?oc=5
 
-- ウクライナがクリミア橋をさらに攻撃、鉄道輸送が停止と - BBC
-  https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mMjF3MzJUSHZUdHpuRzhPLUMtdFU5N2Fpd1hyV0t2THR5aU9DdDNaNWdrRzBPQmR0S2poNGxJZk9wNlZ3MmpxandVOFpUeGpGUjI0b2YyMEJWa0gzRjVxStIBZkFVX3lxTE1ISEhnX25BZTc0NDVyNW02WlJrZ0pKaURyREprRVBGZ3lnTk9kaUV4TzNhYUFNdTkzTHJfTEN6clF4V2dmREgwTDNFZDZNZlljemtnYkd1TU5UbnI3bkQxaGp2SUl0Zw?oc=5
+- 男性の頭を切りつけ殺害しようとしたか 石川県の女子高校生（18）を現行犯逮捕 名古屋市 容疑を一部否認「殺すつもりではやっていない」（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE5fLUVqcTFJSzgxczZ5Uk5rT2I5T2ZpRi1jcml1RlBTa01uNzBvZ1RHQ3VVR01EdFl2SXBSRUc5T0FDMkZiQXVfUndUVXItRXgxZ1N2ZG5ja0V6Q2dfRGlQYVdTeFVBWXVKdXNrS3gxX3lPSHRkSnlGSktYRVQweTQ?oc=5
 
 - トンネル火災で39人搬送 叫び声も - Yahoo!ニュース
   https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qTVZvX0R0X1VBZ0dnQUFrYXRNb0s1NnhNMXUyVHIxMG9ncnVnLU4ySzhmZ3lmRGVORDFOUGZSb1ZPNlhyVjZHM2RzOS1FYWQw?oc=5
 
-- 【速報】名古屋切り付け、石川の女子高校生逮捕 - 47NEWS
-  https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rX05UendnSzIwYXVKX3NMeW45bzNhbGRieHdQampKdnBOcnpBSzhYb0k5d3B4M0h2SUp1WGpxQlQ5MUw5UjhzTE1QWQ?oc=5
+- 北陸地方、12月27日頃から大雪恐れ 新潟地方気象台が「早期天候情報」発表 - 福井新聞社
+  https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VV1kyOE1GazVqRXREU0ZsamlSSDNsLTBtLUZlaEkwckFsSUhGVkdFZUU2RWxXazJKRi00c25LT1R0TV9uVkMwSVdCTjVITlFldTNtNW8yb0hDejQ2WUE?oc=5
 
-- 横浜市長が家賃42.8万円の住居から退去へ 市の家賃負担37.6万円で問題視 全額市長が家賃負担の住居に引っ越し - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE9FX3JuV19KR0ttUFA3ZDB4NXdRYzRDTkg1VnlsOXFPNHJLZmhfX1lOdUJ2Y0RMYy1USXYwbXhkNElhVVZORHczNUI2TExNU1VrWURUa2hHcWR1YlA2Z29nZnNzMXFHOFAxaVZ5TkF6WjgxeTZWSjhZWXZkS2VzQUU?oc=5
+- 横浜市長、借り上げ住宅を退去へ 家賃・共益費の9割弱、月額約37万円の公費負担に批判 - 産経ニュース
+  https://news.google.com/rss/articles/CBMijAFBVV95cUxPdTRacjJIcVBabTJVYWlmeFRvRWxLOG9fSVVWOTlYci1lUE5oYjNlbFNMZmhrVU9QODRxdnhwdDNQVnRhc2o5VkJYX2o4TXlwdnZUZVJjeUNlZ3hGZFJMX3pfeHR0WHYweU42UHZoUEIzMzlYZ0tTeWJDNDRfMFB3MXBpUDRGSkJ5SzdYdg?oc=5
 
 - 原子力潜水艦の検討急ぐ政府、高い性能「原潜には原潜で対抗しかない」…建造費など「課題」と「切迫感」 - 読売新聞
   https://news.google.com/rss/articles/CBMiZkFVX3lxTE52YUdsU0NNdFFVbVFfMkRpX05BQnRfc2JBV3U4R2gxd0FVSjZzMDJVMEduVTR1ZXo3M0hlbWZ5S01XZ244bHd3NVdTdmtYSFhaaW90R0pKNFVTM0lncE1iNk9DWlprUQ?oc=5
