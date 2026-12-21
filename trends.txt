@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 福岡県議2人の辞職勧告案を提出 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6TDdNb2pnS21oeE9icEpqZWMtNEE1c1p1VXVtc0JQLWg4WllVZU1FTXVkMjBhRGJzdTZBV2I5MjV4TEVWdjlMM0tKWUYxdm5L?oc=5
+- 小泉防衛相へ重大性伝えるメール 3尉死亡の3日後に「特別速報」 - 47NEWS
+  https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxeUFDX09rT0FUclVxdUVZb1E0VlRGTXJHQi10WFp0WS1oRFNGU3c0UjNUQWtRNU1taHBpLWg1eDVBNW9VTTFHRnFMRQ?oc=5
 
-- 「クリミア大橋」鉄道橋、ウクライナ軍が攻撃成功と発表…輸送が完全に停止していると強調 - 読売新聞
-  https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfSEZhV1dPeEtZZTdlcW1wYjB0Z2FpUzJ6VnMwRzUzT3ZFa1dBMk1UUko4eW9sWW5sbzJkeElOOVZrZEFYRnFfSEtDTlhvcjkweFE5R2xtemowYkN1ODd5cThn?oc=5
+- 高額海外視察に「弁解の余地はない」蔵内前議長 「蔵内氏に500万円渡した」元副議長の証言めぐり追及も “県議会のドン”百条委員会に出頭（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE9hczNuSVdzX2NIUUlNdVMza1c1WDZma1I2Wm4tSGxwd1FXWDcwamt0M0VxODYtX096WGxBaWdYczhBQ3UyNnNzekxReHI0Y3EyUnRadWNFZkpacWxaZzAwSkk0eUljX1ljZnpiUzJNQjNBTHdYWFFLbkcyNG9Iekk?oc=5
 
-- 違約金100万円超支払う 死亡の3尉が「訓練」主催OBに 口外禁止の誓約書署名も - 産経ニュース
-  https://news.google.com/rss/articles/CBMidkFVX3lxTFBBaVNrNGJWTUlJS2JLUDRnRnNIQlllcGpxcTdCeGdudzJIUW01QzFxQXRDZ2YxMUxDdGtBYzV4elFtWGJFZzNWVVZlOUNpanJRQUZ4ajlmazFQclVNVFU5M2lkLXdWYlI4T3pkTFJjYXcyc3VYX0E?oc=5
+- 教員の性暴力などの処分321人 過去最多 - NHKニュース
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTE95UkRXTXladnpObHZhU2Q5S0UxZl9oVmItdFZJd1JXQmh5bDdNZV9zS3FxX0xxNWQ4dVVpaTFjZThhRW11THM0cWNqTkVMakRPaFRsU1lzc0FnMVM2Zko4?oc=5
 
-- 特定帰還居住区域、福島県双葉町で初の避難指示解除…１５年９か月ぶりに居住可能に - 読売新聞
-  https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RQjd3SDg3cUlZMDN2OTlOQWpveFdwUFp4aTVBN1cxZlIwSEJHQzlpUFdWZ3Q4dGZvLUMzbVljS2RzVmRRWmVDc0REMkhJTWlOdmNxSkIxX1BxSlIxd21GZ0JFSzA0WVNT?oc=5
+- 年末にかけて10年に1度レベルの大雪か 27日ごろから冬型強まる 気象台が早期天候情報 - 日テレNEWS NNN
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxQU09uVDNXWENBX2hXaHJ0bHZENUlJb283c2l3VGl2Z2l6SDRQbTZ3T3JYRHBoODJpT2VYRmh1SEhpeTA4TGdQckN4aWtlTVVtdlM2aDJBRHFmeFhHUHlUVFVCTnJZR3Badm5rX1p3amw5dzhwRWdfNGdOMnpsUE5GOVBOZU82enc?oc=5
 
-- 関東は宇都宮で最大4cmの積雪 東京都心は積雪観測無し 朝は路面凍結に注意 - ウェザーニュース
-  https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BbVk3UkZWLXlwSUJzZE16bDB6ZWdFMUxxZGxCbnRJN19oVDkzd05nOXZINGUyaGV6Uy03T0Z6bTI5UlI4SGJQdXdzSTVjR19haWtzQQ?oc=5
+- 関東甲信は明日朝も路面凍結注意 内陸部は氷点下の冷え込み - ウェザーニュース
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zVzlWNWRqOUlkbE1nRTgzWkh6blpwTmxSOGhFejg1T1ZnTVRJQVo0SDFDTEpMNGRCQ1d2aXdMcG9CSzVzb09ib0I2ZmJ6SmdONUEzTw?oc=5
 
-- イランでもGTA6禁止 規制の動き - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JOXJralFCdmZMRUQ3SkpFaVR3MHJCYjRSSGJhYTc4SGRpcVU2a0NTZ3hkeGxVck5SbnBKVS1hbGZfcTVQUlVqMEdwTVJUdUo5?oc=5
+- ウクライナがクリミア橋をさらに攻撃、鉄道輸送が停止と - BBC
+  https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mMjF3MzJUSHZUdHpuRzhPLUMtdFU5N2Fpd1hyV0t2THR5aU9DdDNaNWdrRzBPQmR0S2poNGxJZk9wNlZ3MmpxandVOFpUeGpGUjI0b2YyMEJWa0gzRjVxStIBZkFVX3lxTE1ISEhnX25BZTc0NDVyNW02WlJrZ0pKaURyREprRVBGZ3lnTk9kaUV4TzNhYUFNdTkzTHJfTEN6clF4V2dmREgwTDNFZDZNZlljemtnYkd1TU5UbnI3bkQxaGp2SUl0Zw?oc=5
 
-- 関東の週間天気 クリスマスは雨に 26日はまた平地でも雪の可能性(気象予報士 小野 聡子 2026年12月21日) - tenki.jp
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KUmVGWkE4dVlvVkhNSWFRVWl6b1JvWFBkRklVR0ZpVDRfa1BJTTVzdE9KUXZRZFRzS3E1eFFSdUpjWFRoYjBJN2FUVXhrRWdIdFJhMWJhRTJsdG9wa1FPaEJhR1hFUQ?oc=5
+- トンネル火災で39人搬送 叫び声も - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qTVZvX0R0X1VBZ0dnQUFrYXRNb0s1NnhNMXUyVHIxMG9ncnVnLU4ySzhmZ3lmRGVORDFOUGZSb1ZPNlhyVjZHM2RzOS1FYWQw?oc=5
 
-- 約70年前に精子を提供 92歳の訴え - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE56YVowQVBlZnpXMk1OZlM4ZlhBMEN3VDU3TjVBbUdDQ1NUWWRhZE5JYnhnRUxXUVQ5bW1JeUc1Xy1kY0gwSm43aFg3N2RyVG5Z?oc=5
+- 【速報】名古屋切り付け、石川の女子高校生逮捕 - 47NEWS
+  https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rX05UendnSzIwYXVKX3NMeW45bzNhbGRieHdQampKdnBOcnpBSzhYb0k5d3B4M0h2SUp1WGpxQlQ5MUw5UjhzTE1QWQ?oc=5
 
-- 佐賀県知事選、山口祥義氏の4回目当選確実 | 行政・社会 | 佐賀県のニュース - 佐賀新聞
-  https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5ZmU1bTNxeDlWNjVBakMzVVhsUUFSNUFqSjlaSG5mWFRtVEl1bnZUMEk2QVFDRHVJNThPQmNSRG92cFEzWGNyeDliaTZLamgxWVNtRFFB?oc=5
+- 横浜市長が家賃42.8万円の住居から退去へ 市の家賃負担37.6万円で問題視 全額市長が家賃負担の住居に引っ越し - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE9FX3JuV19KR0ttUFA3ZDB4NXdRYzRDTkg1VnlsOXFPNHJLZmhfX1lOdUJ2Y0RMYy1USXYwbXhkNElhVVZORHczNUI2TExNU1VrWURUa2hHcWR1YlA2Z29nZnNzMXFHOFAxaVZ5TkF6WjgxeTZWSjhZWXZkS2VzQUU?oc=5
 
-- 非核三原則と原潜で決裂寸前、局面変えた維新「阿部ペーパー」 安保3文書、水面下の攻防 岐路の国防 - 産経ニュース
-  https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVERLZ3NiNDJnd2c0aUFKN3hraGhVRzFpeXp2dmxGVzk3OWdqSi1oR2Jpd1pIeUMwQllseTUtdUl0dUdFd1Z4dkxjWTJod0JOUTFjM2s0N3gyaVYyaEU3VGhURElUV2x4S2VpWWZ4bkpyaXVERlN5VGVnSUVyUjFoMnpTVUY0MDNGNW1tWXRzWlpNSEhiaTVGcVA3a1hsTTVkazE3Mmt4UWM?oc=5
+- 原子力潜水艦の検討急ぐ政府、高い性能「原潜には原潜で対抗しかない」…建造費など「課題」と「切迫感」 - 読売新聞
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE52YUdsU0NNdFFVbVFfMkRpX05BQnRfc2JBV3U4R2gxd0FVSjZzMDJVMEduVTR1ZXo3M0hlbWZ5S01XZ244bHd3NVdTdmtYSFhaaW90R0pKNFVTM0lncE1iNk9DWlprUQ?oc=5
