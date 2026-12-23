@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 【解説】隊員死亡の「特別速報」は最高位の緊急メール 重要性なぜ届かず 小泉大臣「速報も様々な案件」 特別防衛監察、今週にも初期報告 - FNNプライムオンライン
-  https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVmk4cTdVLXFzOGkta3lXb2xTZmFEd3hEaHBTM0ZTU1duemdrNFc2VUs0azkxVHYxNTAtclFiMFNRYkRBeWQzZlE1dTVwMkt0cVlIVDJhb0s5QVNOR0pmbDQ2bW1LT01UaF9sUmllNWYwYzlOclRxcWpiVUgtSmNtTHI2M2szMFcyRzNwN0NDNVREZi1pa2hpaUw3N0RiR1dOWXBKZGhvdTZnUllyUUJXbzdKQ2MwWlNDa1pKS3lvNm9oRUtxemVTMg?oc=5
+- 衆院議員定数の３１議席削減法案、参院の政治改革特別委員会で可決…自民・維新・国民３党の賛成多数 - 読売新聞
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE43N0RaT1NvRWJCS29nc01xd0d4MnNsSjdPVUpqNjFEQW1JWDBzUkd5VXR5Qi1rckJGbDVBMS00RTdlaGZUZHk5MFJLU1h5TU5CTEVOYXNmMXFJN2xQWmctWVBqUGplQQ?oc=5
 
-- ウクライナが自国開発した弾道ミサイル、ロシア軍の施設に命中成功…ゼレンスキー氏「１００％有効な攻撃」 - 読売新聞
-  https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3YmJWSzlHMHlJWFFrazJqYk5XZ0VnZFZ3NWZoNGRoSDJKOFJhR3BSWTZYbmRQODh6VGRnZEhVMmNpQ0FsVHktM213NDREUVY3OGVXZFNTcXFITUR3a2NTaWNB?oc=5
+- 【速報】滋賀県、週末26日から「雪」の予想 年末にかけ大雪の可能性、交通障害など注意を - 京都新聞デジタル
+  https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VamZjU3RiTGRCVFgzUi0zdGxhWW9DeEZqcGhIQm5BcXk4aEF5b3ZEQlpQU3lxdDI1aDBoc2NpNHpNYkZ4dTI4SS05blIxU21NN1Rmbm81WUQ?oc=5
 
-- 福岡県議会資料紛失は提出漏れか - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NVVBPblc0RjVMM3ozTldhcVgxaUNsa2RoaXhnZTFJV1JGRzdwTkxSUzhLVEFlSUQ4bDB5VjlIeVF6ankwQk9FenphMTRfa1Az?oc=5
+- トランプ氏がアイゼンコット氏と初の対面会談、イラン核武装阻止で一致…再攻撃「直近の計画は一切ない」 - 読売新聞
+  https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvNkxpRUdsRW12V3ZicjF4UU1xOUdxU055SkJ5LV9tZWpqbG5QTE8xRTl2Tlk2UnZsdGNScUhHVm5YREtkakpCQ0lzZGFrNVo2eXBOdE9DTEJ5cHBVQ0FrZlhB?oc=5
 
-- 【速報】定数削減法案、23日成立の公算 - 47NEWS
-  https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pYjZQWjNXS0hPZU14VmFzYTdNTjNMZTRaa1ZMaWJldzZUZ2ZxYzlWUDBNMUNBWDJMSEdzbC0yRk55UTBlV2JURjBBZw?oc=5
+- 立民、羽田氏ら5人除名 小沢G、離党届受理せず - 産経ニュース
+  https://news.google.com/rss/articles/CBMidkFVX3lxTE83ZUlmYTk5SUl4akdUY1BhVGkzN1dySkIwY2hvWU1WaUcwMVBvcFY1TTNWTUxVOE1JU09QMHhMWUNSV2JOc185Zk5hWkZxZFVONEVZNW9hSjgxQ1RwYUxtZl9DYTBwVjhRNzFxcFV3amhpUmg2aEE?oc=5
 
-- 発達特性のある子どもを「ポンコツ」と発言、持田宝塚市議の問責決議可決 「不登校も支援いらない」 - 神戸新聞
-  https://news.google.com/rss/articles/CBMib0FVX3lxTE1ndkFEakYtUjBDUFVCU0JuWFltTEFPUUZiQnd2dkV4a2hOTW44b0VlQ3BVaTJTTXY0WE91UGxoX0EwNG1Ub2NVOWplZFJxZUt5Wjg2aGxhWjVhVW9XejBGQmN0TWZsTklvNjN4T1VfVQ?oc=5
+- エルニーニョ現象のピーク迫る 世界気象機関、来年は一層高温 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUelNmY2xpUWdhN1UzQThsU0xOYVhkaDJiU1dva3htR3RWVldGc2RaVE1XeE5DOUZFUlhvZDlwbjdOWEttNy1mWlh0RklEUzQ0?oc=5
 
-- イスラエルのアイゼンコット首相「主要議題はイラン」…トランプ氏との初会談へ、核武装阻止へ協議 - 読売新聞
-  https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NRE5LbVpsZzdmbUREOWdaaWUwR2lQVWRoOFNXUWFrSncyTXpmbjJQeTBEM0JfMTVodUhNcWdoanJjWkR4NVVDemFDbE9QWG9QLW93ZDVlb2tzUWt4ZWgxb2JB?oc=5
+- 市に通告5回も女児死亡 対応検証 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HMFdnTEZrUGJVYkw2WlYyOEl4UFN0cTJjdXJ2YlJPXzZidkRUZ1lWNTliM00tQ2g0WTVaVGVkQVptYnJtSzhYYmhNUDdlckVy?oc=5
 
-- 気温高く少雪の見込み 北陸地方3か月予報 - 上越タウンジャーナル
-  https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pbDRHNENwYjZzMTBmODljWEFFejFiRkZwNWxtTHVYRmdrdTlVSW5jS2prb2Rmc0FvTWE0dnY4RmhzaDQwUDMwNG8zbUo2bG80VkVwRA?oc=5
+- 福岡県議会で「百条委の資料を紛失」、盗難の可能性ありと委員が１１０番…はじめから資料の提供なし - 読売新聞
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vRTl1XzNaNTh4c0FBMXdDNW9TRlpMLU5BQ29OUE9WMXlBcTl6U0RVeTlnOXc5RTgtVmdvREZMYnVBeWxtQjlJMUhrZnZ1NUNmZ1EycWZqYThDZnVmWlZ4QThZeUxxQQ?oc=5
 
-- 上皇さま93歳の誕生日 歴代天皇で最長寿 上皇后・美智子さまの体調を気遣われる - FNNプライムオンライン
-  https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nYk9rcS1MNWdHU3dPeG1ZNGdKTVNVMW1vVjQwMmMyUXVvRkpzeFhYdHJkV21SWVRoS09XZkx6MkJtRXUwWllHckRfS2FPQQ?oc=5
+- 愛子さまが両陛下とともにお祝いの挨拶 上皇さま93歳の誕生日 来月には和歌の歌集も - FNNプライムオンライン
+  https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUSExOQldRYUc4Y3BxVGFIc0JXRFpSVko3d3FqSzFGZWxNNUNCRmM1WWJlNkY3SW1SNVpVTmM2RTZvXzBZZEpTWndrSUxlUQ?oc=5
 
-- クリスマス後に年末寒波 26日～27日は西日本で警報級の大雪か 帰省に影響も(気象予報士 石榑 亜紀子) - tenki.jp
-  https://news.google.com/rss/articles/CBMibkFVX3lxTE5IOEhEa1UwUWZhWEF3OWdDVnVvN21WQmdsbjBlT3BaMmRXTnAtN3FkaTJILWdzeUNDTFJ0VE4zWmlYUzI1LUM3R09zU3ZCejFCcTRoRVRETjlta2hWYTZqdF9XSEcxa3FCQ0prUXRR?oc=5
+- 「日本列島全体が今後標的に」北朝鮮、日本の安保3文書改定を非難 「自衛の限界はるかに超え戦争国家へ変貌」 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE53U2hrMlhPbmRIYmJNMlIzSmxrNzNIZmlfNy1nRGFRa19hUXVlX1I1d25UU1VKdlQ0YTNrYkFHS1RVbDhoQ2ZIS1hwSExpUlBZMEdVeFJtV0xZYVpfMW1WNzh4b1VTLTM3TXI0YzQ3TTJ1aWozNE5EV1VPWTA2TEU?oc=5
 
-- カズワン船体、桂田被告側が受け取り拒否 知床・観光船事故 - 北海道新聞デジタル
-  https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SUjJDN0hzWW9BeWJCOUJmOWdVcG9oa1hmT1lmUkVnbWJfZVU1aV9lUVQ2dGhoX2pFemlMaDJ6dDljTGhhYjc1OVA5UFgyOVlzZVRlZ3FGa2JsQQ?oc=5
+- 服部知事、パー券「部課長会費で買っていた」 部長時代、福岡県の調査で判明 - 西日本新聞me
+  https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VdzZTVGRMbXhiWmdhNFhQRm9fd0dhaGc0Y1VNR2I4ZDlKLVNSY2FsVWRCRnpwTnR5bkdiWHRyZEJKTGJZajlRNjVwRUVmVzcxLU10WGh3?oc=5
