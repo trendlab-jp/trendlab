@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 衆院議員定数の３１議席削減法案、参院の政治改革特別委員会で可決…自民・維新・国民３党の賛成多数 - 読売新聞
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTE43N0RaT1NvRWJCS29nc01xd0d4MnNsSjdPVUpqNjFEQW1JWDBzUkd5VXR5Qi1rckJGbDVBMS00RTdlaGZUZHk5MFJLU1h5TU5CTEVOYXNmMXFJN2xQWmctWVBqUGplQQ?oc=5
+- 定数削減、維新が答弁を一転 立法事実めぐり説明ゆらぐ、野党は反発 - 朝日新聞
+  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TN1pzX1o2UUFPdXhhY2ozaUdKLVRhV2tNQXdKVDZPaVNLSDZFMzY4SWQyb1J6YzNET0lRMUF3V1d1WEpYRDVYSFNyWWtTaTUyZlNjVXE4Wk5pUkJoTnljNUNzM2dXbjA?oc=5
 
-- 【速報】滋賀県、週末26日から「雪」の予想 年末にかけ大雪の可能性、交通障害など注意を - 京都新聞デジタル
-  https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VamZjU3RiTGRCVFgzUi0zdGxhWW9DeEZqcGhIQm5BcXk4aEF5b3ZEQlpQU3lxdDI1aDBoc2NpNHpNYkZ4dTI4SS05blIxU21NN1Rmbm81WUQ?oc=5
+- 臨時国会 政府提出法案が全て成立 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qZm9LOEFGdF9nZzY2ZmRWNkpvend4RzZOUHVqak5uS3Zzam1KdEk2YlViWFJRSHBJM08yOGE1ckJEdV9pWXRKbkFPNFdaWWt4?oc=5
 
-- トランプ氏がアイゼンコット氏と初の対面会談、イラン核武装阻止で一致…再攻撃「直近の計画は一切ない」 - 読売新聞
-  https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvNkxpRUdsRW12V3ZicjF4UU1xOUdxU055SkJ5LV9tZWpqbG5QTE8xRTl2Tlk2UnZsdGNScUhHVm5YREtkakpCQ0lzZGFrNVo2eXBOdE9DTEJ5cHBVQ0FrZlhB?oc=5
+- 自衛隊員死亡で高市首相「私にもう少し早い報告があれば良かったというのが正直な気持ちだ」 - 読売新聞
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wM1N5Wkp0OWhHMzY3WjhNN24yaFNwVDVoVWQyNUVoSVdLM2lXeTJyeXcyOTR4a1lSVVpFWGtkdkYyOEdzWmZkR1lwN3RUVjJEcGhnXzRtLU0yTzY0RXlmUnVXMFJtQQ?oc=5
 
-- 立民、羽田氏ら5人除名 小沢G、離党届受理せず - 産経ニュース
-  https://news.google.com/rss/articles/CBMidkFVX3lxTE83ZUlmYTk5SUl4akdUY1BhVGkzN1dySkIwY2hvWU1WaUcwMVBvcFY1TTNWTUxVOE1JU09QMHhMWUNSV2JOc185Zk5hWkZxZFVONEVZNW9hSjgxQ1RwYUxtZl9DYTBwVjhRNzFxcFV3amhpUmg2aEE?oc=5
+- フィンランド空軍が異例の撃墜 ロシア側から飛来したドローンかミサイルとみられる物体（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1HSUVzNEF6WnUwcGg1ZWNXM3dLVDkwRWUzZ2RXSEJNR2hDZG84TU9zSEtNdkg0b0hpcWMyX2hVOVJfSm9QVExxOTdJVGV2ZXZ4emVzczBWSDk1dmJteW1XWkZtU2NyMjBUVC1DZGRQWFV0cGVmODZIUERmZEV4LTA?oc=5
 
-- エルニーニョ現象のピーク迫る 世界気象機関、来年は一層高温 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUelNmY2xpUWdhN1UzQThsU0xOYVhkaDJiU1dva3htR3RWVldGc2RaVE1XeE5DOUZFUlhvZDlwbjdOWEttNy1mWlh0RklEUzQ0?oc=5
+- 栃木県上三川町の強盗殺人で益田和彦容疑者の有力情報に懸賞金８００万円…捜査本部に「もう国、出とうけんよく分からんです」と電話 - 読売新聞
+  https://news.google.com/rss/articles/CBMickFVX3lxTE9rSnM5WU1GaEVvRnl0UHZuZmp2NV9KM2p5azRJM2hjLTlsT1JjTk5PVDc1XzVobk1rd3VaTXdxTGxXbzBybkQ4ZEZYNWRiT3FtSXNLNkV3Y3N4b3ZmYy1hTUpnVTYyWHZBNTNZc2xtQXE0QQ?oc=5
 
-- 市に通告5回も女児死亡 対応検証 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HMFdnTEZrUGJVYkw2WlYyOEl4UFN0cTJjdXJ2YlJPXzZidkRUZ1lWNTliM00tQ2g0WTVaVGVkQVptYnJtSzhYYmhNUDdlckVy?oc=5
+- 【全国の雪】「警報級の大雪」か 26日（土）京都・兵庫・新潟など15道府県 4県で暴風や暴風雪 東京都心や大阪・福岡でも雪か 年末に寒波襲来【雪シミュレーション・16日間天気予報】気象庁 - TBS NEWS DIG
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LM0lhbHVvWHplc3lsaXJfUzhPcFFDVGh1SGNHMjY5Y2tyVGh1bFRJWWNLaHpHNW5KU2VjUVo4U2NpdGxSSnVFR2xsWGRwVHZ2R0ZBMmYyOXNaN29JOWlN?oc=5
 
-- 福岡県議会で「百条委の資料を紛失」、盗難の可能性ありと委員が１１０番…はじめから資料の提供なし - 読売新聞
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vRTl1XzNaNTh4c0FBMXdDNW9TRlpMLU5BQ29OUE9WMXlBcTl6U0RVeTlnOXc5RTgtVmdvREZMYnVBeWxtQjlJMUhrZnZ1NUNmZ1EycWZqYThDZnVmWlZ4QThZeUxxQQ?oc=5
+- 名古屋市でまた催涙スプレー強盗、路上で１億２０００万円奪われる…前日にも同じ手口の事件 - 読売新聞
+  https://news.google.com/rss/articles/CBMickFVX3lxTFBUVUJyaUdmdHNrRmVjWGlZWGs0OENGdFNzRVZrTDZHbWs3SFpTaENmVHQtcHlXSmh0b2tzeXJ1ekphVkd3UDRyZllTRmJOUFJPelhMVzBuVTZjdVJhSE8yX1B1QTFXVExhejFrQXc4SlBQZw?oc=5
 
-- 愛子さまが両陛下とともにお祝いの挨拶 上皇さま93歳の誕生日 来月には和歌の歌集も - FNNプライムオンライン
-  https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUSExOQldRYUc4Y3BxVGFIc0JXRFpSVko3d3FqSzFGZWxNNUNCRmM1WWJlNkY3SW1SNVpVTmM2RTZvXzBZZEpTWndrSUxlUQ?oc=5
+- アメリカのグラス駐日大使「日本は侵略を抑止し、この極めて重要な地域の安定を守る中核を担う決意示した」…安保３文書の改定で寄稿（読売新聞オンライン） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1acTJaWElOYmxiM2lvdTFCSzdPdkUyMGRWLUY4WUVIb01DdHh0XzZ3SS1JOVFYYTh5S1VfVHgwZzNmWDBhbzN3dHR1aXE1czdVYmRyMFVqUUNiRmdaVU9LbzJIX3dLekJxR3hVSjNnR2F0V3FwZVBYWUV5c0xUc00?oc=5
 
-- 「日本列島全体が今後標的に」北朝鮮、日本の安保3文書改定を非難 「自衛の限界はるかに超え戦争国家へ変貌」 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE53U2hrMlhPbmRIYmJNMlIzSmxrNzNIZmlfNy1nRGFRa19hUXVlX1I1d25UU1VKdlQ0YTNrYkFHS1RVbDhoQ2ZIS1hwSExpUlBZMEdVeFJtV0xZYVpfMW1WNzh4b1VTLTM3TXI0YzQ3TTJ1aWozNE5EV1VPWTA2TEU?oc=5
+- 自民福岡県議団「5人組」去る 松尾、秋田氏が辞職 原口、松本氏は離団 - 西日本新聞me
+  https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BU2puX0h6VkNtQjdjOWFMdWFXdzdRcHVFcTF0NmxGOHlEaU04YXhsdkxWcnVYM05yRkVjMHJTb3VIM3V0TnEtaU03T1UyazdrTnVHLThB?oc=5
 
-- 服部知事、パー券「部課長会費で買っていた」 部長時代、福岡県の調査で判明 - 西日本新聞me
-  https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VdzZTVGRMbXhiWmdhNFhQRm9fd0dhaGc0Y1VNR2I4ZDlKLVNSY2FsVWRCRnpwTnR5bkdiWHRyZEJKTGJZajlRNjVwRUVmVzcxLU10WGh3?oc=5
+- 【速報】沖縄で180万人がPFAS汚染恐れと米紙 - 47NEWS
+  https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHYUZaNFh6N1FnWmFuUnRONFBOWmV0LXNtb2dMWE4zYlFLcnRwSDlRblZodFRTMEtEdmxNWnA5RU15YUlxOVhvMGdWTQ?oc=5
