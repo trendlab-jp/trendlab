@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 上皇さま 93歳の誕生日 - NHKニュース
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTE96VTI1ZVRDSXpRb0lWSmM3Z1VBRHF5alhPRUsyM25xbDFMeHh2RUpHbXFvRjBwdllLd1pTZXp4cWdVZS1qdF9kWXZpMENZMkY5MEp4b1U4S2YwNnFXSWFB?oc=5
+- 【解説】隊員死亡の「特別速報」は最高位の緊急メール 重要性なぜ届かず 小泉大臣「速報も様々な案件」 特別防衛監察、今週にも初期報告 - FNNプライムオンライン
+  https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVmk4cTdVLXFzOGkta3lXb2xTZmFEd3hEaHBTM0ZTU1duemdrNFc2VUs0azkxVHYxNTAtclFiMFNRYkRBeWQzZlE1dTVwMkt0cVlIVDJhb0s5QVNOR0pmbDQ2bW1LT01UaF9sUmllNWYwYzlOclRxcWpiVUgtSmNtTHI2M2szMFcyRzNwN0NDNVREZi1pa2hpaUw3N0RiR1dOWXBKZGhvdTZnUllyUUJXbzdKQ2MwWlNDa1pKS3lvNm9oRUtxemVTMg?oc=5
 
-- 【独自】関文科相の交代論再浮上 首相、年内にも最終判断 - 47NEWS
-  https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VeDZzbXJVNU5ZQkNTQkVWaHA0MkVvbHhuVXFaVHFnbmVmNHNtUHk5VWRYNk5KOWxPZ0E2ZzVQek1EWWEzS3EyZnREWQ?oc=5
+- ウクライナが自国開発した弾道ミサイル、ロシア軍の施設に命中成功…ゼレンスキー氏「１００％有効な攻撃」 - 読売新聞
+  https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3YmJWSzlHMHlJWFFrazJqYk5XZ0VnZFZ3NWZoNGRoSDJKOFJhR3BSWTZYbmRQODh6VGRnZEhVMmNpQ0FsVHktM213NDREUVY3OGVXZFNTcXFITUR3a2NTaWNB?oc=5
 
-- 福岡県議会の海外視察関連資料が紛失 盗難の可能性 県警が捜査 - 毎日新聞
-  https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnU2dBYXVCN0g2TTI3UVZNVURsVHl6d3JHMG1IM2Z2akJGbHlBRzdRUzZaMEZ3eVp6TmhDalhGLURXMDRNckNtNW1uQ0FVYWZiN3JrLWNmR00yVjVER2xiVzVEUkQ1ZkNU?oc=5
+- 福岡県議会資料紛失は提出漏れか - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NVVBPblc0RjVMM3ozTldhcVgxaUNsa2RoaXhnZTFJV1JGRzdwTkxSUzhLVEFlSUQ4bDB5VjlIeVF6ankwQk9FenphMTRfa1Az?oc=5
 
-- 米が米赤十字本部ビル売却へ 報道 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE42ZDBodF9hLThHc3h5NHUtNEpVWnhXWUlZVm5IRGJvZ2tVVVdFcnlSRE1MdUM0UUkyQllRbEUxVlVKQXJBQVM2RnZ6QTJzQWNB?oc=5
+- 【速報】定数削減法案、23日成立の公算 - 47NEWS
+  https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pYjZQWjNXS0hPZU14VmFzYTdNTjNMZTRaa1ZMaWJldzZUZ2ZxYzlWUDBNMUNBWDJMSEdzbC0yRk55UTBlV2JURjBBZw?oc=5
 
-- 私的訓練死亡、小泉防衛相への「特別速報」今年度３件のみ…「凄惨な事案だと想像つくような情報量なかった」 - 読売新聞
-  https://news.google.com/rss/articles/CBMickFVX3lxTFBNN1pKWTZkQ1JzS1ZxTVgxUWtRZlllYnhsN0JJd1VoRTRxenI1ZGFfMlBUV3R1VzN4eEdsanFJcFhqRDRvY3ljTU9yaVBTQ0t0RkJnWUZCaGdNOTBDNmcwZzY3akJPYnEtVHNBWm10enlSZw?oc=5
+- 発達特性のある子どもを「ポンコツ」と発言、持田宝塚市議の問責決議可決 「不登校も支援いらない」 - 神戸新聞
+  https://news.google.com/rss/articles/CBMib0FVX3lxTE1ndkFEakYtUjBDUFVCU0JuWFltTEFPUUZiQnd2dkV4a2hOTW44b0VlQ3BVaTJTTXY0WE91UGxoX0EwNG1Ub2NVOWplZFJxZUt5Wjg2aGxhWjVhVW9XejBGQmN0TWZsTklvNjN4T1VfVQ?oc=5
 
-- 【警報級大雪のおそれ】気象庁週間天気予報（23⽇～29⽇）西日本では26⽇から27⽇ごろ寒気の程度で「警報級の⼤雪」の可能性...27日（日）にかけて雪と雨のシミュレーション【22日発表】 - TBS NEWS DIG
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wdjRJbWNhc2otYk5Sdi1NTUNXREhyeHU5LWZPbE1aT3BJR3h6MEdLUkRRY0ZfZFY0cWNidUE5YVpHRnY0dHQzX3VtR0hUOHFGN3FkbWtUaXdNLUdRMVFr?oc=5
+- イスラエルのアイゼンコット首相「主要議題はイラン」…トランプ氏との初会談へ、核武装阻止へ協議 - 読売新聞
+  https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NRE5LbVpsZzdmbUREOWdaaWUwR2lQVWRoOFNXUWFrSncyTXpmbjJQeTBEM0JfMTVodUhNcWdoanJjWkR4NVVDemFDbE9QWG9QLW93ZDVlb2tzUWt4ZWgxb2JB?oc=5
 
-- 知床沈没事故、被告がカズワン船体の受け取り拒否…一部の遺族が国に保存支援を要請 - 読売新聞
-  https://news.google.com/rss/articles/CBMickFVX3lxTE1SNjBqbUFaR2owUl90b0FzZU1COWZ2TlJMTWU4Q1B3dC1TVjB1MldhOWFaZ1hIUWhPRnEzQUMzNVBiVVFDT0JCeTZPUFM3QS1LUFhsNVNreWVkbDNTU3RMM1ZSSWRpRGJ5cWh3NndKZ3A3dw?oc=5
+- 気温高く少雪の見込み 北陸地方3か月予報 - 上越タウンジャーナル
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pbDRHNENwYjZzMTBmODljWEFFejFiRkZwNWxtTHVYRmdrdTlVSW5jS2prb2Rmc0FvTWE0dnY4RmhzaDQwUDMwNG8zbUo2bG80VkVwRA?oc=5
 
-- 発達特性ある子ら「ポンコツ」と発言の宝塚市議 「不登校の子も支援はいらない」とも 「特定の人を指したものではない」と反論 - FNNプライムオンライン
-  https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DR2drSDIwbi1jT3BRb2N5QU5wTFZyb3QzcHVPc2R4cXYzZk1KUFlUVmp0cy1ETUpLRzdNcHV4S1pfUmVweUZNbjJXS0xodw?oc=5
+- 上皇さま93歳の誕生日 歴代天皇で最長寿 上皇后・美智子さまの体調を気遣われる - FNNプライムオンライン
+  https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nYk9rcS1MNWdHU3dPeG1ZNGdKTVNVMW1vVjQwMmMyUXVvRkpzeFhYdHJkV21SWVRoS09XZkx6MkJtRXUwWllHckRfS2FPQQ?oc=5
 
-- 愛知県知事選挙、自民党本部が新人の萱野稔人氏を支援へ…県議団は大村秀章知事支援で保守分裂の公算大 - 読売新聞
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwbEVlT05Ka0Z0TzRnaUItUWFXaW5rQ1VmNzUwQlg0bFNsdmdXZmxieUpRdjE1eWxHRzhid1JmX0RPbV9aOXVCbjhhU3kxblI1QXNaMXVGdXZFa3RZSFpmQ3J2R3BXQQ?oc=5
+- クリスマス後に年末寒波 26日～27日は西日本で警報級の大雪か 帰省に影響も(気象予報士 石榑 亜紀子) - tenki.jp
+  https://news.google.com/rss/articles/CBMibkFVX3lxTE5IOEhEa1UwUWZhWEF3OWdDVnVvN21WQmdsbjBlT3BaMmRXTnAtN3FkaTJILWdzeUNDTFJ0VE4zWmlYUzI1LUM3R09zU3ZCejFCcTRoRVRETjlta2hWYTZqdF9XSEcxa3FCQ0prUXRR?oc=5
 
-- 那須塩原市のりんどう大橋で死亡事故 当事者など判明 - 下野新聞社
-  https://news.google.com/rss/articles/CBMiW0FVX3lxTE45Ri1IdVRxb0VpM0NFczNrUU9IdHdyeUFjVHVzc29GN1JrRFdjMUdPeXFxbXdCeUhtUXAwNW44UFNLeWlYLXNfYW8zeWJTaHFKZGJwbEhEbmRPWVU?oc=5
+- カズワン船体、桂田被告側が受け取り拒否 知床・観光船事故 - 北海道新聞デジタル
+  https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SUjJDN0hzWW9BeWJCOUJmOWdVcG9oa1hmT1lmUkVnbWJfZVU1aV9lUVQ2dGhoX2pFemlMaDJ6dDljTGhhYjc1OVA5UFgyOVlzZVRlZ3FGa2JsQQ?oc=5
