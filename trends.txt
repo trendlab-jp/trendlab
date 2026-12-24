@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 民主改革の会 事実上解党へ - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE40bVZoVTZWRmh2T1hLdXhNQjB4em03MUloaTJER3pOSlA3S01PRTVQSlVpMnVrclctTTNNZ3lPeW5fbFJzSl9lUE5nUWJFdmpm?oc=5
+- 民主改革の会、わずか３か月で解党へ…離党者相次ぎ「政党要件」満たせず - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CQ0pEUFFUeFhiUld4VmY3WTNSZ0I1VlZEcHE5dWZ2RWZSeTNyVENaSElqc2l4RWd6YXlGNzVGZmF6ZjRvVzI1VVE4VDNweHRO?oc=5
 
-- 【速報】自衛官死亡事件で松本駐屯地が回答 記者会見開催の再申し入れに「応じられない」 - 47NEWS
-  https://news.google.com/rss/articles/CBMiS0FVX3lxTE51UWtXYXdxMjFJSUdQclljY2E0SjFqMTdVbmRXM2tIbDQ4TkhfVHZQU0l2dF83M0VXTnF6NXctTHBlMVcwa1JvV3loWQ?oc=5
+- 陸自3尉死亡事件 「訓練」主催のOBが松本駐屯地に立ち入り 3尉が運び込まれた際に - 産経ニュース
+  https://news.google.com/rss/articles/CBMidkFVX3lxTE1vOGhGOXgzTTJpV1JQUXpyWFVLWlNfd0JFLXhuODdVVXBZcEJPeEs3TVBuUGU1UENFLXZlblBlaEFHN1VldzhLVGdMSmxaRFZMRHZLUXNfd190RE5ZTFoyMjlVeHNwVTZGZXliMi1vOTRMamJTclE?oc=5
 
-- 今夜は満月 2026年のうち最も大きく見える“スーパームーン” - ウェザーニュース
-  https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oU3l4aEk2a0ZRUDc3YWdYVzI2dFdJeGktNzhoNlpuNEJuUmp3bHR0Rl8xdnc1eTZPWGhiQzBBRmMxNGZzMDVOVFpSa2FrN0JMVVpjYQ?oc=5
+- クリスマスイブに「スーパームーン」、今年一番大きい満月 - 読売新聞
+  https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5NzBDOVlZMnl4Vm10OWp3UnMwWmdxRExXSUJfQm1jUThVVHpnRnNxRlF1QmFHcUlGcThhRy1XY1YtVFFlU1JQbDhHZFQyeGdlOFoyV1ZCakRkRHlGOUZDSXFJekI?oc=5
 
-- 名古屋 路上で約1億2000万円奪われる 22日の事件との関連捜査 - NHKニュース
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tQzluWTlWUDdzZTN4N1ZrOTlVdHlCLVM4UjlwUGpTbXV1UThBX0ZJcWRISXk4Z21EclFHTzZIRjdvZFk5ZHNEZzRSM2dwT1hEbzJzR2ZpSWhqXzNKQkhj?oc=5
+- 北陸地方で大雪予想、どれくらい降る？ 12月26～27日、4県の予想降雪量一覧 - 福井新聞社
+  https://news.google.com/rss/articles/CBMiXkFVX3lxTE9heVRxWEJLZ1VrdWFRSGhXVUpFYUFFTjg0WVdTbzRNa0VabFJDRFpDdFRaSmhGZGlFbFJmYzdIMkliVFhJbENLLU9fZG5sRlB4RlZWWXBmdXh2Y2o1OVE?oc=5
 
-- 【大雪・寒波情報】「警報級の大雪」の恐れも… 平年より5℃～10℃低い強烈な“年末寒波”襲来で北日本～西日本で大雪か 週末26日（土）～27日（日）頃にかけて 気象庁情報／雨・雪・風や寒気のシミュレーションあり - TBS NEWS DIG
-  https://news.google.com/rss/articles/CBMiakFVX3lxTE1QeHNXWmU3cjlfRU1XRW1qNGRvNHU4aWpQSDFUdWtNNGJ0ZHlOZm1TVW9tVHlrM0N2WTY0dzROZnNwdXhHT0xETjZiRlhfbDRzV2tzc1dmSjNXelpjQ05xWGZydUNnU2F2X3c?oc=5
+- 【速報】簗前農相陣営の選挙違反疑惑、関係者捜査へ - 47NEWS
+  https://news.google.com/rss/articles/CBMiS0FVX3lxTE13WnpBa3pFQk5pOV92SWR6YTNOY19teUFRUzNjc3hjLW1nQVhndVoxbXMxRGN1M29fSFozTkY5Sl9zLUFxTVpTSFhxbw?oc=5
 
-- 死刑判決不服 渡辺優樹被告が控訴 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VQ2VwamgyeEI5bU9UQzY5bUlnU2hIeTVTQ1c3c3NOdXFodkR3X3N1R2NCbURjdlVweFZaRGlwNjNTdFBrSjd5ZklKbTZ6YmVM?oc=5
+- 【速報】ロシア国防省は、ウクライナが停戦に違反したと主張した - 時事ドットコム
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pNGV3M1dZS3M4QjdDcmRwWUtZZFF0bm1LYkV2TlJ3TTltU0h5UE1feEU4YWJScE1JbjVyZGdvZ2lCVWZUQUJXQ1RTcktlZ3V5MEk5NzNzYk8zczZ2Rk8zcUlLZjRsUQ?oc=5
 
-- 【速報】ハワイ視察ゴルフ代を「環境調査費」で請求 - 47NEWS
-  https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMNTJGa1ZNd1Y1bFExRHFUUjFCcWhCTkFsU29wS0xPUmIxa05PSG16OGdNSWprQVZHejZydXNhWTltWGtEQ0ZMUUdoaw?oc=5
+- 名古屋の１億２０００万円スプレー強盗に関与か、２３歳男を逮捕…事件で使われたとみられる車運転の疑い - 読売新聞
+  https://news.google.com/rss/articles/CBMickFVX3lxTFBKY2dCOWhPQ1NIU0ZfWklOaWlLWnNKckRLQ1dhVVNuTUJ4RGFDc2NwVzRvOVVNcU1zUTUxNWsxM2hkZDV2dGotV3dkLWVsajBGQzV1NmtsblBsbTV1N25pRUxYb1BZdTFMYnEyd2lrekxOQQ?oc=5
 
-- 市職員21人書類送検 国勢調査巡り - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ldE8xMWY4VXY0MGhkRGlmS1BMYWhzellUdVRCeG9icjJJSkdPbUJWZXZLWXhhUG1NMUgwVml1TVlUQ1V5VXlnQ1BDZUt1dHdG?oc=5
+- 明日12月25日(金)の天気予報 クリスマスは全国的に雨や雪で強まる所も 防寒を - ウェザーニュース
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTE90U042eUN5NzVwN1QtcmxwUkNoZ1ZnUVZtOUlxcVE5TkpoOUZkRnVVa0FLM3hSc3MycmJjeFNZRmdOM2lCUVBwYS1YcWUweEdqLUMzWg?oc=5
 
-- 高齢者医療3割負担、結論先送り 与党が実務者協議で合意 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE85WmpSMUltSXk0S04ybnVDMl9obDNnRENaRlZfVlZfT1RrM3YtTmppMXFxOVJEVGpXVjVIZ05hTGFKRHJSWG01RThkb19MWno5?oc=5
+- 中国が大使館侵入元自衛官への猶予判決に「強い不満」 日本に申し入れ「過激思想を容認」 - 産経ニュース
+  https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFJ3d1Z6enNjc3pvRU4tazRyTmFkaS1NVGpacGZkcVg4dW1CRjIyNEd6Z0RrNnZBbW5XMS1QV0dKclpWYWg1VVllbjRKNVVrMkxPR2tiS182RUs5LVFMUXpuUzFUY0s2Y2Joa1VJRVRraWtsWmhyVzZZZXFVRjNLQnZJWHFhNkNseXZwTg?oc=5
 
-- ロシアでスパイ容疑で拘束、北海道新聞の今井裕紀記者と日本大使館が3回目の領事面会 氏名と所属先を初めて公表 - FNNプライムオンライン
-  https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xYWU3NHJDWVFQaklyQ3hRd2VLOEpRSElPRFh5Uk5Gb0lxcm8zU1o3M1hqTTlTQm5SQ25jVnRDYlBVRFdrX1p0OXJXMHdtQQ?oc=5
+- 京都・教員7人が退職・長期休養の中学校〉「回し蹴りをされ、内出血をつくって帰ってきた」生徒への暴力被害の訴えも…保護者会で噴出した「まともに生活している子たちを守って」の声（集英社オンライン - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1wOWVpV1FrSjJmS3QwX2dUak9mdHBOZjU4OHY0c2R4TjNYTWtaNEZjMHl0N0I4bTUwbms1RHg0UnNuS2lJSlhZMmxSb3VBUGNlQ2E1MTRrYkFMZnJKZ3R3NUxVNl9xSTliR25lLTVMOUF4MXd4RmQ4bmd1TTJvX1k?oc=5
