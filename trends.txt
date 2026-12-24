@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 教師への暴力が問題の中学 説明会 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHaWRpalB3WXd3ak5jazFmaDI5RjIwMi05d20tUWQ2SjlwN1RETS0tM2xfVjZLSUs4VUUtX1ZFcGxWVFdmMVFEaXlGTDh0aFRt?oc=5
+- 民主改革の会 事実上解党へ - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE40bVZoVTZWRmh2T1hLdXhNQjB4em03MUloaTJER3pOSlA3S01PRTVQSlVpMnVrclctTTNNZ3lPeW5fbFJzSl9lUE5nUWJFdmpm?oc=5
 
-- 自衛隊員死亡で高市首相「私にもう少し早い報告があれば良かったというのが正直な気持ちだ」 - 読売新聞
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wM1N5Wkp0OWhHMzY3WjhNN24yaFNwVDVoVWQyNUVoSVdLM2lXeTJyeXcyOTR4a1lSVVpFWGtkdkYyOEdzWmZkR1lwN3RUVjJEcGhnXzRtLU0yTzY0RXlmUnVXMFJtQQ?oc=5
+- 【速報】自衛官死亡事件で松本駐屯地が回答 記者会見開催の再申し入れに「応じられない」 - 47NEWS
+  https://news.google.com/rss/articles/CBMiS0FVX3lxTE51UWtXYXdxMjFJSUdQclljY2E0SjFqMTdVbmRXM2tIbDQ4TkhfVHZQU0l2dF83M0VXTnF6NXctTHBlMVcwa1JvV3loWQ?oc=5
 
-- 露とウでXマス一時停戦が始まる - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmbTZWYVVHbGFHNXViMjFvV2JWV3h0RUpGVDRvSmJSR3FuSkdfRktLcWJNZnU1YXc3ZXJZc2lidnlaZlJtVWpBSlltVjlzSjR4?oc=5
+- 今夜は満月 2026年のうち最も大きく見える“スーパームーン” - ウェザーニュース
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oU3l4aEk2a0ZRUDc3YWdYVzI2dFdJeGktNzhoNlpuNEJuUmp3bHR0Rl8xdnc1eTZPWGhiQzBBRmMxNGZzMDVOVFpSa2FrN0JMVVpjYQ?oc=5
 
-- 定数削減、維新が答弁を一転 立法事実めぐり説明ゆらぐ、野党は反発 - 朝日新聞
-  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TN1pzX1o2UUFPdXhhY2ozaUdKLVRhV2tNQXdKVDZPaVNLSDZFMzY4SWQyb1J6YzNET0lRMUF3V1d1WEpYRDVYSFNyWWtTaTUyZlNjVXE4Wk5pUkJoTnljNUNzM2dXbjA?oc=5
+- 名古屋 路上で約1億2000万円奪われる 22日の事件との関連捜査 - NHKニュース
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tQzluWTlWUDdzZTN4N1ZrOTlVdHlCLVM4UjlwUGpTbXV1UThBX0ZJcWRISXk4Z21EclFHTzZIRjdvZFk5ZHNEZzRSM2dwT1hEbzJzR2ZpSWhqXzNKQkhj?oc=5
 
-- 米中、貿易休戦6カ月延長で合意 来年7月10日まで＝米財務長官 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oSk1pTnZSMEoxMk96cERmY3VLSkI1em4tdXpsMDQ4cjFaSl8yZFMzajJPR3FUdFZJRk15MzJTSmk1QldzVTdySnVMTWs1czFO?oc=5
+- 【大雪・寒波情報】「警報級の大雪」の恐れも… 平年より5℃～10℃低い強烈な“年末寒波”襲来で北日本～西日本で大雪か 週末26日（土）～27日（日）頃にかけて 気象庁情報／雨・雪・風や寒気のシミュレーションあり - TBS NEWS DIG
+  https://news.google.com/rss/articles/CBMiakFVX3lxTE1QeHNXWmU3cjlfRU1XRW1qNGRvNHU4aWpQSDFUdWtNNGJ0ZHlOZm1TVW9tVHlrM0N2WTY0dzROZnNwdXhHT0xETjZiRlhfbDRzV2tzc1dmSjNXelpjQ05xWGZydUNnU2F2X3c?oc=5
 
-- 輪島朝市の露店は市外者に開放、和倉温泉・加賀屋はダウンサイズで高級化…復興のカギ握る観光の顔 - 読売新聞
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WUHNPLTd2SG5zdUVNVmZJUzNhR0x5WU9NelBfNWhFeFh0cFEtc1lVbFE2Yks1YzFTdWdwbnNMVnJrVHozV0FLbkxSa2w0cTRaVFNIc294a0FRUks1YXQ4UVdyNXYwdw?oc=5
+- 死刑判決不服 渡辺優樹被告が控訴 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VQ2VwamgyeEI5bU9UQzY5bUlnU2hIeTVTQ1c3c3NOdXFodkR3X3N1R2NCbURjdlVweFZaRGlwNjNTdFBrSjd5ZklKbTZ6YmVM?oc=5
 
-- 沖縄で180万人にPFAS汚染のおそれ 米軍嘉手納基地の泡消火剤が原因か アメリカ・NYタイムズ - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTFBFcnRqX1I3aVhVaTdMdGVuRG4zT1d3S0RQeURVLURSc0laMU1faXJlc3ppb3ZzVEF6RGFUMmhuVzJlTU1VTkRFa0ZtVm56M20zb3dJaDI1blh2Vi1VWTZvSWpyTGRWTmJVa0dyX1RvdlNpY080blBVOEFwWTZtQWM?oc=5
+- 【速報】ハワイ視察ゴルフ代を「環境調査費」で請求 - 47NEWS
+  https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMNTJGa1ZNd1Y1bFExRHFUUjFCcWhCTkFsU29wS0xPUmIxa05PSG16OGdNSWprQVZHejZydXNhWTltWGtEQ0ZMUUdoaw?oc=5
 
-- ［新潟県の天気・気象情報］26～27日ごろにかけ北陸地方で警報級大雪の恐れ 新潟地方気象台が注意呼びかけ - 新潟日報
-  https://news.google.com/rss/articles/CBMiXkFVX3lxTE80UXVZbGtnMWx6REtLTVM5Q2lqbTBPMEZkekR0d2VGaUtNQ1lyMm1pdTVYYi1pUENPNGVmbWtGeFY1V0hDb1I5c2tDREN6QnkwVDg4V3RoVGZSTUFNd2c?oc=5
+- 市職員21人書類送検 国勢調査巡り - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ldE8xMWY4VXY0MGhkRGlmS1BMYWhzellUdVRCeG9icjJJSkdPbUJWZXZLWXhhUG1NMUgwVml1TVlUQ1V5VXlnQ1BDZUt1dHdG?oc=5
 
-- 名古屋で現金約1億2000万円強奪か 催涙スプレーかけられ男性けが 前日にも類似事件（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTFA0aUlIVXdmWTlsR3Y5dXAwRGc1LWMtY05Xal9zOUhkNnJNZnFvMWhfcmxkQzFVTDBDV1FEbFhvLUNMUHFkM2k2Qm9qdHI3SFV2a0ZLRkdPejRsRWxrRi1YS2Y0WW11OVBzdzFIVlNNV00wUjlUQjRmNXRVdXZxc00?oc=5
+- 高齢者医療3割負担、結論先送り 与党が実務者協議で合意 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE85WmpSMUltSXk0S04ybnVDMl9obDNnRENaRlZfVlZfT1RrM3YtTmppMXFxOVJEVGpXVjVIZ05hTGFKRHJSWG01RThkb19MWno5?oc=5
 
-- 【独自】ハワイゴルフ公費払いか 蔵内氏らプレー、業者「環境調査費」名目請求 福岡県議会の海外活動 - 西日本新聞me
-  https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CVGRLWm1YNl94OUd3TV9kTjJhWlRKYUl6YURKU3dxTGw3RS15NEVoLV9GazZpcFRLWTdSeTVFUHI5V2VBSWowcVdETkNoS1BlQ1pCSHFB?oc=5
+- ロシアでスパイ容疑で拘束、北海道新聞の今井裕紀記者と日本大使館が3回目の領事面会 氏名と所属先を初めて公表 - FNNプライムオンライン
+  https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xYWU3NHJDWVFQaklyQ3hRd2VLOEpRSElPRFh5Uk5Gb0lxcm8zU1o3M1hqTTlTQm5SQ25jVnRDYlBVRFdrX1p0OXJXMHdtQQ?oc=5
