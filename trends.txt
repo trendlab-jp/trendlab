@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 民主改革の会、わずか３か月で解党へ…離党者相次ぎ「政党要件」満たせず - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CQ0pEUFFUeFhiUld4VmY3WTNSZ0I1VlZEcHE5dWZ2RWZSeTNyVENaSElqc2l4RWd6YXlGNzVGZmF6ZjRvVzI1VVE4VDNweHRO?oc=5
+- 陸自3尉死亡事件の特別防衛監察、初期報告で小泉進次郎防衛相が積極的に情報得ずと指摘 - 産経ニュース
+  https://news.google.com/rss/articles/CBMidkFVX3lxTE9iMC0zSUlpU1ZjOVpNdHZtWHF4aWNMRVlHUEl1NHFFRWdwc3JWV3VxOHlJVmwyVUp0ZG40Z3hpaU5aLWotN0Nyd2hvNWpSMzdiRWZUZkdxaFNFTHh6czExVkx6R2cxTG9fX3dqZFlyTXNyZ1g0aWc?oc=5
 
-- 陸自3尉死亡事件 「訓練」主催のOBが松本駐屯地に立ち入り 3尉が運び込まれた際に - 産経ニュース
-  https://news.google.com/rss/articles/CBMidkFVX3lxTE1vOGhGOXgzTTJpV1JQUXpyWFVLWlNfd0JFLXhuODdVVXBZcEJPeEs3TVBuUGU1UENFLXZlblBlaEFHN1VldzhLVGdMSmxaRFZMRHZLUXNfd190RE5ZTFoyMjlVeHNwVTZGZXliMi1vOTRMamJTclE?oc=5
+- 米軍司令部 厚木基地に移転で調整 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvVmV5b2JVM0ZCUFp1ZnpDa2gzYXFCNFFmVG0zR0hlX280bDR0Tzk2LWhmWWtCSEc2MGQ1MVg5UGVJMTFfWnNkWmxrZEI3T1dZ?oc=5
 
-- クリスマスイブに「スーパームーン」、今年一番大きい満月 - 読売新聞
-  https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5NzBDOVlZMnl4Vm10OWp3UnMwWmdxRExXSUJfQm1jUThVVHpnRnNxRlF1QmFHcUlGcThhRy1XY1YtVFFlU1JQbDhHZFQyeGdlOFoyV1ZCakRkRHlGOUZDSXFJekI?oc=5
+- スーパームーン、関東や東海で見えた所多数 西日本は雲に阻まれる - ウェザーニュース
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VaHAzeGs3UGpmcWhJOGRwMGFha0plNldSLWxSS1B6bTlYTjI4dVpwRlZuU2Q2ODBQWjZIQ1MwS2paMG0wRHVSd2dmRzFVcVYwa24xUA?oc=5
 
-- 北陸地方で大雪予想、どれくらい降る？ 12月26～27日、4県の予想降雪量一覧 - 福井新聞社
-  https://news.google.com/rss/articles/CBMiXkFVX3lxTE9heVRxWEJLZ1VrdWFRSGhXVUpFYUFFTjg0WVdTbzRNa0VabFJDRFpDdFRaSmhGZGlFbFJmYzdIMkliVFhJbENLLU9fZG5sRlB4RlZWWXBmdXh2Y2o1OVE?oc=5
+- 車を止めさせられ強盗被害 スプレー噴射 棒で殴られる 名古屋 - NHKニュース
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1b0VJbndWRmhEQ3lXVEgtdk5GU3Q1ZURadEFBTTZuaTZDSnEyVDVhNTNJOUdBWXZZTE9pY1VHNFVWUWJlM0VwY2ZuWnZWZGc2QzJmOXoySUM1YmRFRzNn?oc=5
 
-- 【速報】簗前農相陣営の選挙違反疑惑、関係者捜査へ - 47NEWS
-  https://news.google.com/rss/articles/CBMiS0FVX3lxTE13WnpBa3pFQk5pOV92SWR6YTNOY19teUFRUzNjc3hjLW1nQVhndVoxbXMxRGN1M29fSFozTkY5Sl9zLUFxTVpTSFhxbw?oc=5
+- 民主改革の会解党へ、小川代表表明 8人立民復党・9人は無所属 - 日本経済新聞
+  https://news.google.com/rss/articles/CBMibEFVX3lxTE1vaV9jYzUtSkNxdDhoeXUxV1ZXZlczZjkxNFgtU3FoSFd6dmdnbjQ2d2Q3djBBYnZYYS1aSjZRWU85NmEyZjRtTnQzdUdpTThkOWlPZFJjcjFZUDhFeURKeUZYSkxDWWloYjZYYg?oc=5
 
-- 【速報】ロシア国防省は、ウクライナが停戦に違反したと主張した - 時事ドットコム
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pNGV3M1dZS3M4QjdDcmRwWUtZZFF0bm1LYkV2TlJ3TTltU0h5UE1feEU4YWJScE1JbjVyZGdvZ2lCVWZUQUJXQ1RTcktlZ3V5MEk5NzNzYk8zczZ2Rk8zcUlLZjRsUQ?oc=5
+- 「日本版DBS」性犯罪歴確認、当面書類で こども性暴力防止法施行 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZOEtILUF4b3hOYTc4MFpBQlNYWGRMdkw4a1U4LURwa2RxcFNiME1xZlhscUdHSjA4QzlJRFNveDdYRW12Zjk2QzZRZnJWQ01j?oc=5
 
-- 名古屋の１億２０００万円スプレー強盗に関与か、２３歳男を逮捕…事件で使われたとみられる車運転の疑い - 読売新聞
-  https://news.google.com/rss/articles/CBMickFVX3lxTFBKY2dCOWhPQ1NIU0ZfWklOaWlLWnNKckRLQ1dhVVNuTUJ4RGFDc2NwVzRvOVVNcU1zUTUxNWsxM2hkZDV2dGotV3dkLWVsajBGQzV1NmtsblBsbTV1N25pRUxYb1BZdTFMYnEyd2lrekxOQQ?oc=5
+- 神奈川県東部でM4.3の地震 東京都で震度3を観測 津波の心配なし - ウェザーニュース
+  https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OMDdsbWUzM3FKVmFua3huYThpalEtV2UyVTZYZjI5cTZvV0NKMjIwZHQxRjBGWHhySUVNajFWdFNJTEMxelk5d1U0U2xyNFZzWS1PNTNPa3JjeU0?oc=5
 
-- 明日12月25日(金)の天気予報 クリスマスは全国的に雨や雪で強まる所も 防寒を - ウェザーニュース
-  https://news.google.com/rss/articles/CBMiVEFVX3lxTE90U042eUN5NzVwN1QtcmxwUkNoZ1ZnUVZtOUlxcVE5TkpoOUZkRnVVa0FLM3hSc3MycmJjeFNZRmdOM2lCUVBwYS1YcWUweEdqLUMzWg?oc=5
+- 捜査本部に電話、関与否定 栃木強殺事件主導役の男（共同通信） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTFBaS2U3dEtHYm15U2N5bTlPR3lRYkhCdFotMDAwY1l1RjdaS08yVmlHTERQNjZ1VjJfVzhNb09WY25sV2gtTVdfTUREVjFUUFpST2pCdEhQb3hsSG1pMDFvQ2Z6Mi1yLXMtb1BmY2RTWENmMGFLQUN1RXpnZWJYTDg?oc=5
 
-- 中国が大使館侵入元自衛官への猶予判決に「強い不満」 日本に申し入れ「過激思想を容認」 - 産経ニュース
-  https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFJ3d1Z6enNjc3pvRU4tazRyTmFkaS1NVGpacGZkcVg4dW1CRjIyNEd6Z0RrNnZBbW5XMS1QV0dKclpWYWg1VVllbjRKNVVrMkxPR2tiS182RUs5LVFMUXpuUzFUY0s2Y2Joa1VJRVRraWtsWmhyVzZZZXFVRjNLQnZJWHFhNkNseXZwTg?oc=5
+- ロシア、日本企業幹部１６人の入国を無期限禁止に…ドローンやサイバーセキュリティー関連企業など - 読売新聞
+  https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lSWdtMTdrWDRJb0lUWVdldVZGT0FMdlF2a0R5NjZWRGJ4ekFmZG9ETjhwZ1ViSEF0Yl9MaUdlOG84RDVUZmxOQ0NWUk8zb216TW85eDItSTVnV1otZDhqb2NB?oc=5
 
-- 京都・教員7人が退職・長期休養の中学校〉「回し蹴りをされ、内出血をつくって帰ってきた」生徒への暴力被害の訴えも…保護者会で噴出した「まともに生活している子たちを守って」の声（集英社オンライン - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE1wOWVpV1FrSjJmS3QwX2dUak9mdHBOZjU4OHY0c2R4TjNYTWtaNEZjMHl0N0I4bTUwbms1RHg0UnNuS2lJSlhZMmxSb3VBUGNlQ2E1MTRrYkFMZnJKZ3R3NUxVNl9xSTliR25lLTVMOUF4MXd4RmQ4bmd1TTJvX1k?oc=5
+- インサイド霞が関：官僚は「まな板のコイ」 高齢者の医療費負担、政治決着の舞台裏 - 毎日新聞
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yVGlfbEQ3WlliU1IzY2FBUnVFbWF2MVhWWjhEUmpnOFNKTV9BMEQ4bGJKaTh1WTJRdlJCUEhTdjB0RWRQMTkxYnhyMGNfakZtY0dybGZuQUlXdjNfNUFieE1ZY19uQ0Jf?oc=5
