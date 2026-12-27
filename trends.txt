@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 東国原氏が当選確実 宮崎県知事選 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zbER6dUJNMy14R2R3SU1PT3R6VFJtUHJta2tXT3A0dFNpTDFsZGNYZ2ZkYUlCWEZtTlcyNzF6RzIxaDh4ZkpIS1IwaktHTnpm?oc=5
+- 宮崎知事に東国原氏返り咲き 現職破り、１６年ぶり - 時事ドットコム
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HYWEybXV0Mk11SnhzNUl4X1FlU3BPcHlSSU9zV0NGQkVYU3FxaWVlRFI4QUh2X21tRlI3dThEam5mTF9RbHhraGdxSFZUUms5a2RzNEZMLWhRYjVHQXM5bDRxRQ?oc=5
 
-- 北海道で火事 5人と連絡取れず 現場で2人遺体見つかる 岩内町 - NHKニュース
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YZFVIR0JGQ2xCQmdPcXNnWE1BUmRDQUExWXZKOFpwZjBfUEplT2dpTzZSelRIeFo5bmtaNFYxX1FjQ0VrNEdXUTNUczVsS0RaSy1YaXdZcUlJN2k4WnpR?oc=5
+- 横浜から保育施設の活動に参加していた３歳男児が新潟・湯沢町で死亡、道路脇の側溝で発見…保護者説明会は紛糾 - 読売新聞
+  https://news.google.com/rss/articles/CBMickFVX3lxTE5hVXpHVnFnVGJvdHhqeGpUVVZhLUhuX1NQWW5JQVNFS2lYU0MtdXdXMXFrR1NwdFNTNzZUNVlLUmhJdExJMUdsbGRyZnJibHFQRVdoUnQ1aVNDbjNzT2NseW54WWc1VWxOamxyQ2ZZTzRrUQ?oc=5
+
+- 新聞販売店火災で新たに1人の遺体見つかる 3人死亡2人安否不明に、70代くらいの男性と妻、娘夫婦夫、10歳未満くらいの女児と10代男性の孫2人の6人暮らし 北海道岩内町 - TBS NEWS DIG
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PLWZZV0hoQldhNnlSSkpFZ3FWZUIyOFltUU9CQjFjc3BQZ1hFSnZRVU8yclFZVVR4aHlMS1FxWndKNDdFUEhhZXhTRi1jZ2FtMFhxUDBsUzNxWmxuSUlR?oc=5
 
 - ｢記憶にない｣を連発 県議会百条委員会証人尋問 自民党幹部“5人衆”の県議が出頭 ドバイで豪遊？ シャンパン･ワインに62万円 【福岡発】 - FNNプライムオンライン
   https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFdkFXa3otYmtRdGVFS05CLWVmSTJCOXp5TlJlTVNSbnZYdEVzYTV4eWtyS3EtSUtlS3MyYWNwbWVQVTB2TGMtdlpLdmlTdw?oc=5
 
-- 明日12月28日(月)の天気予報 日本海側は雪や雨 太平洋側は晴れても寒い - ウェザーニュース
-  https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0dm1aLTRub3ZraVBBTGtHTTJlZWczZWFwMTI1Q0xCdl81XzFBZjFKZVBHck5fcllaSy1mLTNHNndnSmQtWUpIem8yVDJhbk5nMG1uVA?oc=5
+- 明日は北日本で湿った雪 北陸〜山陰は雨で路面悪化注意 - ウェザーニュース
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yRkdTbU56Tzd2eHJ0YzlRV3A5WkVIM3VEN1RKZXdZdHFFT1dPbVVfOW5kZllycnR0NXc1RUVrSkVMQmFFQ2pldE1uVWVFUzB1ZzRVRA?oc=5
 
-- 立民・辻元清美氏「半分ぐらい泣いてます」小泉氏追及などで批判浴び…年末にAI断ち誓う - 産経ニュース
-  https://news.google.com/rss/articles/CBMijAFBVV95cUxPdGNfZl9iM1laaFc4bUZEQXFlaW5wX0ZJS242eWwwVy1ncXZrRnVnYV9NT3ZYVlNqTVhLRHVrekltVVZHdXMzaWNwMVZNbTlLQWcxLTZ6R2JWR2FsYUREOTkzQ1FOdTJDSUx3NmFkSDlHYV9ZVWZ5MWlPcHU3MGg4Y0tNQUdxZ1MzXy15ag?oc=5
-
-- 大みそか～元日は全国的に荒天 その後、強い寒気が南下 帰省ラッシュの足に影響か(気象予報士 堂本 幸代) - tenki.jp
-  https://news.google.com/rss/articles/CBMicEFVX3lxTE5kZUxjOUpsWVl2bE5oYk5CMnZfUGI2MVAtMjBFUlZiSXdzVlZDdHRGczloV24xWFZmTU9sZERoS25lbE5iWkVhR0d1cG9PTFVFanZuZnR4ZlNXVkZLWVN1T0xEeTA5UGtaVFkxRmRFV0U?oc=5
+- イスラエルでネタニヤフ前首相支持者のデモが暴徒化、約100人逮捕 警察官少なくとも31人負傷 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wRi1DWVlhZ1BEWi1TVks3bktGcklUczNhbmpxb0NVUmlhRF9pMUsyeXdHc3BVOHdtS0FySUxXbkpRd3hDMVJKM2pnVXpUMlR1?oc=5
 
 - 大雪で…新千歳空港で３９００人が一夜明かす JR北海道は２日間で１８万人の移動に影響 - Yahoo!ニュース
   https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rVElPSXJPZ0hTdlY5bzJYbHNtYU1LYmFmaDQ2TFZvSkc5bWNIdG0wZk4tbE9DMGdsOC05S2FaNDNVaW5sZkVaU3oycGN2UjEy?oc=5
 
-- 側溝で発見された3歳男児が死亡 雪遊びから宿舎に戻る途中で落下したか 横浜から課外活動で新潟・湯沢町へ - FNNプライムオンライン
-  https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iMXJRZXlBVGJZOXJoNTBvWVlxQjVqNzAzV1FjSVcySEFnMGhZdExJejU5SnQtdXBfa29jR1ZZekxhUzNDd0ZrNlhITDNlQQ?oc=5
-
-- 宇都宮市の県道で交通死亡事故 １人逮捕「逆光で気付くのが遅れた」 - 下野新聞社
-  https://news.google.com/rss/articles/CBMiW0FVX3lxTE5McGw5eDZjbElEVlVDNURDUGNMNVlJaGFMNTRwZzdEa0xDRE9USmdiaUlRS0VhYU5Cc2FnMXRfZFZMLUN1bTlfNVl4VkxNdHRRUDU1VHNSSFdxTzg?oc=5
+- 【地震情報】茨城県で震度3 津波の心配なし - NHKニュース
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OZ1BPcnlSZGlwem9NbVViUmVGTllqdWc5VmZUaDZLeUV0NFNUQWlSYm95YXN1Vm1uUmZnOHhyd1pzY09WTXJHbTlYOXJSMEY2SlBRaWZYWGltaE9IQnZn?oc=5
 
 - 金沢で積雪10㌢、スリップ多発 午前９時までに事故27件 交通網乱れ｜社会｜石川のニュース - 北國新聞
   https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zQjNaTVI5ZnhzRnVfc1VrYld6M2E1US01d3BwU0EtVWoxSWl6QzZpalA5ZlVkWnlBcUZkTC1MQW1OdjZ0THFxZ0JUMEd0WU5JQ1dhT2hMUQ?oc=5
+
+- 与党勢力7人当選 過半数／板柳出直し町議選｜速報｜Web東奥 - 東奥日報社
+  https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XU0VEYjZsaW1jUVI1N0tBWEk2SWRoc2UyM2MzRFp0d2wwSU9FX2RkMEUwWEFvOXE4WFJvbWYwMzhmMWRaY282dXFDUEZUWHhsVzI0TTM4N3Q?oc=5
