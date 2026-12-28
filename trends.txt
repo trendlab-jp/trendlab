@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 宮崎知事に東国原氏返り咲き 現職破り、１６年ぶり - 時事ドットコム
-  https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HYWEybXV0Mk11SnhzNUl4X1FlU3BPcHlSSU9zV0NGQkVYU3FxaWVlRFI4QUh2X21tRlI3dThEam5mTF9RbHhraGdxSFZUUms5a2RzNEZMLWhRYjVHQXM5bDRxRQ?oc=5
+- 宮崎を再び「どげんかせんといかん」、県知事返り咲きの東国原さん「もう一回日本一の自治体にしていく」 - 読売新聞
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSbFFob2FQTmd1QlBncEtOaXZKelpnRk05U0JpLVVOaUZuQXl6WUVrNU1XZXhmOEt1OXBSQ1ZLMEJtZDZfS2V0VjAyblg2bVdWLVlpRUY0NFJVTjhKRVF1cVhQNnlzUQ?oc=5
 
-- 横浜から保育施設の活動に参加していた３歳男児が新潟・湯沢町で死亡、道路脇の側溝で発見…保護者説明会は紛糾 - 読売新聞
-  https://news.google.com/rss/articles/CBMickFVX3lxTE5hVXpHVnFnVGJvdHhqeGpUVVZhLUhuX1NQWW5JQVNFS2lYU0MtdXdXMXFrR1NwdFNTNzZUNVlLUmhJdExJMUdsbGRyZnJibHFQRVdoUnQ1aVNDbjNzT2NseW54WWc1VWxOamxyQ2ZZTzRrUQ?oc=5
+- 週間天気予報 年越しは雨風強まる 2日(土)から真冬の寒さ - ウェザーニュース
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJQnJOb08wNDlJdFNycXM0NmpCTlFlZTNNM1doZUNEdUhXV2JwOWl6S21rM2N1dTFSUUl4aG5wc0lZQ05mdFlrOXdKdmFaSkNXNUxoTw?oc=5
 
-- 新聞販売店火災で新たに1人の遺体見つかる 3人死亡2人安否不明に、70代くらいの男性と妻、娘夫婦夫、10歳未満くらいの女児と10代男性の孫2人の6人暮らし 北海道岩内町 - TBS NEWS DIG
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PLWZZV0hoQldhNnlSSkpFZ3FWZUIyOFltUU9CQjFjc3BQZ1hFSnZRVU8yclFZVVR4aHlMS1FxWndKNDdFUEhhZXhTRi1jZ2FtMFhxUDBsUzNxWmxuSUlR?oc=5
+- 「鼻毛凍り大変」北海道で-32.1 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2VGQxNktLM1RWZXd3X0lUdzFRODdjUGkzQkswY2VCVDI4bmFucVFyamJQaURWRWtaRGw1VHh1eEhndDMzQjM3Y3k0WndTdzVV?oc=5
 
-- ｢記憶にない｣を連発 県議会百条委員会証人尋問 自民党幹部“5人衆”の県議が出頭 ドバイで豪遊？ シャンパン･ワインに62万円 【福岡発】 - FNNプライムオンライン
-  https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFdkFXa3otYmtRdGVFS05CLWVmSTJCOXp5TlJlTVNSbnZYdEVzYTV4eWtyS3EtSUtlS3MyYWNwbWVQVTB2TGMtdlpLdmlTdw?oc=5
+- スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会 - NHKニュース
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRbTBOeGFObUR6RjJfVmlrSDRaUU1kdktobEI0SDJ6Y2FWMmFycnBfTzMyZFBUN2toQmprU0M5UGJyZDJkdldXVlcybWJEdFJWUDkzV2RCSHJqMzlZd3Y4?oc=5
 
-- 明日は北日本で湿った雪 北陸〜山陰は雨で路面悪化注意 - ウェザーニュース
-  https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yRkdTbU56Tzd2eHJ0YzlRV3A5WkVIM3VEN1RKZXdZdHFFT1dPbVVfOW5kZllycnR0NXc1RUVrSkVMQmFFQ2pldE1uVWVFUzB1ZzRVRA?oc=5
+- ゼレンスキー大統領“国産ミサイルだけでロシア工場攻撃成功” - NHKニュース
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2OTh0b2RPSEI0NnpWNVZVdzA2UC16U3c5dTV6R2ROalJUQkdSY2h4bWJFeXhTdTlXbk1CdDBnQUVsTjR2MXUwUGN3bTctNE1KSnk1VldVWVlOQkR1M2I0?oc=5
 
-- イスラエルでネタニヤフ前首相支持者のデモが暴徒化、約100人逮捕 警察官少なくとも31人負傷 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wRi1DWVlhZ1BEWi1TVks3bktGcklUczNhbmpxb0NVUmlhRF9pMUsyeXdHc3BVOHdtS0FySUxXbkpRd3hDMVJKM2pnVXpUMlR1?oc=5
+- 暴風雪、新千歳に想定以上の滞留者 HAP、JRに非常時の体制強化求める - 北海道新聞デジタル
+  https://news.google.com/rss/articles/CBMiWkFVX3lxTE00dXhTT3NhaDl0YU9aQkhJU1dsZXJWaktoakJ3dFp6T2h4a3lwcWlCajFUQ2JabXpHVnktOUVPYUUzcEdoeFY0d2ItUUZEWkg1U3QyQTZsRFRrdw?oc=5
 
-- 大雪で…新千歳空港で３９００人が一夜明かす JR北海道は２日間で１８万人の移動に影響 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rVElPSXJPZ0hTdlY5bzJYbHNtYU1LYmFmaDQ2TFZvSkc5bWNIdG0wZk4tbE9DMGdsOC05S2FaNDNVaW5sZkVaU3oycGN2UjEy?oc=5
+- ６棟火災で４人死亡 新聞販売店から出火か―北海道岩内町 - 時事ドットコム
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wN0N5TUZjZm43VGVPM1ZLS2tkM0JnX3hKcTdlYld6OTZRMUJXZDdqel9ubm5UZ3RlZXg3VDVQNU1DdjB6Q2tiRHdpWmREeU1pVlZjTXNSZ095UzhWcFZoU2ZKOA?oc=5
 
 - 【地震情報】茨城県で震度3 津波の心配なし - NHKニュース
   https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OZ1BPcnlSZGlwem9NbVViUmVGTllqdWc5VmZUaDZLeUV0NFNUQWlSYm95YXN1Vm1uUmZnOHhyd1pzY09WTXJHbTlYOXJSMEY2SlBRaWZYWGltaE9IQnZn?oc=5
 
-- 金沢で積雪10㌢、スリップ多発 午前９時までに事故27件 交通網乱れ｜社会｜石川のニュース - 北國新聞
-  https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zQjNaTVI5ZnhzRnVfc1VrYld6M2E1US01d3BwU0EtVWoxSWl6QzZpalA5ZlVkWnlBcUZkTC1MQW1OdjZ0THFxZ0JUMEd0WU5JQ1dhT2hMUQ?oc=5
+- 海外視察の業者選定、蔵内氏ら複数議員が関与か 福岡県議会 - 毎日新聞
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OTzhuUXZHU3pNYzF0VEtrVmFMUVBTajRIWkxvN2dPUUJCNk0tajIzYzl1T0FYQzl5TFN1SVZISEU4eVJ2dG1tOFN4SUZacFRQd0dlUkQxQVB1aDdWMDU1d3NibzlUbTZY?oc=5
 
-- 与党勢力7人当選 過半数／板柳出直し町議選｜速報｜Web東奥 - 東奥日報社
-  https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XU0VEYjZsaW1jUVI1N0tBWEk2SWRoc2UyM2MzRFp0d2wwSU9FX2RkMEUwWEFvOXE4WFJvbWYwMzhmMWRaY282dXFDUEZUWHhsVzI0TTM4N3Q?oc=5
+- 勢力逆転 与党過半数、野党は半減／板柳町議選｜青森ニュース｜Web東奥 - 東奥日報社
+  https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xODF1MTUxR19rWmktMU5uRFNDVVZtT09ydHF1bV9KWGw5ZmNzUVJnb1lTbDJ2TWxBdXlfNnpvWGJBS1pKLU84QWFoWTV3eHVocEEtNmNTano?oc=5
