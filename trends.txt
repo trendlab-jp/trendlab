@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 米がキューバに追加攻撃警告 報道 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE93WVhaWHMtVEV3bmJ3TXlqZ2daRnRQbEVqY3drMXBla293WkRkQ2hXMDg4YkNuRWUxQTRwVzFsVWNxcDlIbkNxV25qbFpMc01I?oc=5
+- 「私的訓練」陸自ＯＢが違法発砲か、散弾銃でシカ撃った疑い…現役隊員が私物持参（読売新聞オンライン） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1yVm13a2h2MU1wU3A1aHZicVZfYVcxd2dlZDJLRmZ5U2tpRjdzeGhoSGdZbVNmUEdHUHlOdHBmN2xqTzFWdHlFaHdUT2tud1JSZ2VrTGNuM2JqOGNURXpBVnZfS2ZZY2ZOZjZ1RnQ1YmlKOHhSbFJNZnFxZmRhdmM?oc=5
 
-- 「いじめやリンチのようだった」 3尉死亡事件で衛生科隊員が長野県警に説明 - 産経ニュース
-  https://news.google.com/rss/articles/CBMidkFVX3lxTE5QamNObEV3VV9qRUhWM0I2SU1wR3YtTi1TVFJyZkpJTVFQaUFObnE5SHhyYXY2c3BXcm1vbHpLRUtSc2paQ2Q1cUhSY2htcnRrY1lWY2FGeTFBS2o0MFpWMEhBVzR4b0w0cHBVVzhCSng5SEI3UlE?oc=5
+- 【専門家QA】元日以降 寒波で大雪や猛吹雪のおそれ 警戒点は？ - NHKニュース
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HTjdaZU5zNGN2ZHJxT0VVR1B0b2hVRXNLcEwzazcxNzE4Y0FfZDZEWUc2YmZpOGQtR0pVNjJfM19CeEVQNlZ4Zkt2aWN1NWVwMTF6MFZUUzdwaXV6NkRv?oc=5
 
-- 北海道・弟子屈の男性遺体、隣室の女を再逮捕…頭や両腕など１０回以上切りつけ殺し車奪った疑い - 読売新聞
-  https://news.google.com/rss/articles/CBMickFVX3lxTE5mNk9nb3c1bG53dFVwM1pHM05penVSOUl2OFkwVlVwYUZzS3J3MjhnLXpwdjhHZkN0bTl0aWlJcWUyS1kwWURFTlJXOHhOSmNzZ0dfLXNZV1VYbmltX3BtNUhsdjByYVo1UXRwNTNDUVNEUQ?oc=5
+- GMO攻撃 北朝鮮系の痕跡を確認 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQbHc2UVZCdzVyMkN6UUVJb3diZDFBVXpSejBkeU1HZWpMdWNyajZjSE5ZMlM3LUgycEszcWVfdkNtLTQwdlhCT3o1ZXZ2N3Vf?oc=5
 
-- 金正恩氏、日本は「最も重大な脅威」 米軍のキューバ攻撃「一線越えた」 - 時事ドットコム
-  https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZTzhUUWkxdXZuVWxmbDhqcjlVNmk1eUd3SnF6amRnZ2tmNkNUS1NzZmNSQVJwNzc5eURrakRjUlpDTVkybG0xS2pMYW1WeWZNbDc5dDlxcnhZekE4SWJ4bm1MYw?oc=5
+- トランプ大統領 ウクライナ情勢めぐりプーチン大統領と電話協議「戦争を終わらせたがっている」 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTFBpSUJNZ2c3dVBBVVo3a3B6czMwMEVWNE1nMGp6R1ZQT0pwVWpEOVk3QTUzN3JDbmMxWUhZbm5XcVZYR0lvaDRJNjBDdUxTTmtPMlBuUjRDSzVvdTNwRFp6cHJUbDNubEpBNnJaSjBBaUk3NEl1V0pDaUthNXZwZGM?oc=5
 
-- 明日12月31日(木)の天気予報 大晦日は広く本降りの雨 北海道は湿った雪に注意 - ウェザーニュース
-  https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hdndpbVpZd3kwVXR3eTlwdVRvR2ZPZTk1dmpiRC0ycmpjMTIyY0xzR2FQUHVJMmlWelF6VVczZWRySVhpcWUtMWpBekFqREF5WU5ocA?oc=5
+- トランプ氏、ルビオ米国務長官がキューバ側と「日々協議」…カストロ氏の孫と電話会談か - 読売新聞
+  https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtdlpuSFM0WFZYcm9yNUFKeURObjFSOFM4TTcxYjNZa1Z2enlqcVZEUGhjZmpGdkpVeU5BOXpqaGdRUU9XeF9mcHJJcjRBVlhnS2NTTXprVzBxS0dMQlMyMGhR?oc=5
 
-- 【訃報】神奈川県大井町、熊沢清治町長が死去、５９歳 大動脈解離のため、１２月２２日に就任 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HazN2SkJUUDA5WDgwZDVtdlRPaHJTbGVhQzFodXZHUTgxOW50cUliMTRKS1JybUV1UEU0UDZxaTR4VG8wNm16WnVwMmtqMUpx?oc=5
+- 【スクープ】実名告発「藏内勇夫前議長と地元産廃業者の不適切な関係すべて話します」 - FRIDAYデジタル
+  https://news.google.com/rss/articles/CBMiV0FVX3lxTE55YTd6dGFSX1NqZEpiTFNVRnVUTlZFRXQzcXd2TUhqU2gyUWdmUG9YUGFXVk9tenhJOGh3VlBybzR4eGhwemRtaVgxUy1ad1BPck55M1JBaw?oc=5
 
-- 東国原氏、外国人政策は喫緊の課題 中国は「厄介な隣人」も「宮崎牛を中国に売りたい」 - 産経ニュース
-  https://news.google.com/rss/articles/CBMijAFBVV95cUxNZGxZNW05Z0RXQkZiY1p4U295M2loX1Q2eV8xdm9XY0ZaTUw2QlhseFJXdmVuR2xvMTg4dGIzQ1BpT2FORlZ2MVVHSUM2OEJxWWdTcUxIU252c2E0QUttemxhdkN4NF9uRTBhX1lmcmE4cHgxSWFLZnZJREdnbGFZcjduNFZsY2JKSW1kag?oc=5
+- 新潟市の県道で３台が絡む事故、４歳女児含む３人死亡１人重傷 - 読売新聞
+  https://news.google.com/rss/articles/CBMickFVX3lxTE1MNFdidlNhQmRiRGtBcU9QOFlQMGFIM0dEUFZ3MnhGYnFLRkpMczltNjJDTkxFV0VSbFg3ZnVnblNNa1lUTHBGYUliMFFqcTJ5NVlNNFZONEVLZFBXdUp3UjVhVnY1ZkRtRVFiY2ROd2tGQQ?oc=5
 
-- 【速報】京都府、1月1日午後～大雪・暴風雪・波浪の警報恐れ JPCZ通過へ、京都市も積雪の可能性 - 京都新聞デジタル
-  https://news.google.com/rss/articles/CBMiWEFVX3lxTE54dXE2UGthWHVScy1SOXdZQ2FYQzVVeWdRczAyRkFyb3VNemViUGNQWHZwdERSTHJZbGg3V0owRXhQWVVOd0I0WHA1RURHSDF5cjBMeDF4TEE?oc=5
+- 草津白根山で火山性地震・微動が増加、気象庁が噴火警戒レベルを「２」へ引き上げ - 読売新聞
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xLU5hV2QxYUcwRkJpV19OSWdCXzBPMjNrRXBfQXZnRHIyNHdOeVhpUHRSRXM2SndUWDdzQWRqVjBjWGdBZUE4N1NRbUszZkJJUWFEWmh1MnUybVQ4TkxTeGg4SDZzQQ?oc=5
 
-- 【速報】大分の路上ではねられ男女2人死亡 - 47NEWS
-  https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRV0NSS3prLW9nczRaRGhLVGYzSXpHcnBSRUxvdGVzLXhDLUU2UG5FN0UxOVJmMmJOdndIQ2FyQ3NfT1BEMHg4R091Yw?oc=5
+- 金正恩総書記「日本は平和をむしばむ存在」 防衛力強化政策に「最も重大な安全保障上の脅威だ」と批判 核兵器を手放さない姿勢を強調（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE5NeGZuVjBtYUlWbVpMTk9VbnN4ZnRjdlRXaERPNWt3Z3ZOMGhEM3dlRDM2X3h5U1p5amFNd1FkNFA4Wm45bGRZV1BBblRTOHJiUzItcWxsRGNHcEE3Y1NLb19tYnJMLUZENlZMQm1iNjdnc29IN1VjT0JMRDFROWM?oc=5
 
-- 仙台の脱線貨物車両を移動 宮城県警が交通規制解除（共同通信） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE5XOVhubFdKcmJqbHBCQ1Uyd181N2k0VVI4RDhQRXVsMnNzaXJWeEFMNHBybEpnVUMxU1pHekpkOVdsQXJMU1RfbDhMSFVUNVhGSzJISHB0VWVJeVNHVm0yZXlLSG9XOTBJeUJRN1kzRG1mWW1xb0lwN0c3WjlBcjA?oc=5
+- 「犯人の心に手錠を」元署長の決意と 宮澤みきおさんの父・良行さんと交わした言葉 世田谷一家殺人事件から26年 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMif0FVX3lxTFBxVFU4cVhxU1V6cFBUcFJWbFk4MU8zSlU0VlRiTEFIVjJyTkpFa1NBSUc4NkpqckpMWHJLOGlVUDIwZFZJNndpNU9XRkFFZkxXWndRZzFpdFAzTVlTQkVSajdjUUY2S0JwZmRQZmdpX3hjOVNJV2ZBczhuVE1kUVE?oc=5
