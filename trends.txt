@@ -1,31 +1,31 @@
 TRENDLAB 自動取得ニュース
 
-- 能登半島地震からあすで3年 インフラ復旧進む一方…1万2000人以上がいまも仮設住宅などで生活（日テレNEWS NNN） - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE5lZGVJZFNFTUQ2NWk4YlQ0ODhrc24tZ3U0QkZveGc0R0MtS3dvOG8yZlEwQTU3VVVCZUdpQlpmYVd5WFhvNDNCcGgxeW0zRzJLcGRLN29jeGpyeTB3bVQ2QjI1amYyVmpBNU0yTVQzZlNjX0pFbU1HdktJV3N5cFU?oc=5
+- 日本海側は荒天の年明け 明日にかけて大雪に警戒 - ウェザーニュース
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ydGZsWVpnQjNFMzZMV3pZNUxkMVY5RkhZcmJLYUtGVWJjQlJHM3F6RjNudVNkN05UdEx3bXp3NDY5V0dyeS1CLTZwUnRvSDI2SUlFYg?oc=5
 
-- トランプ大統領、キューバ攻撃を連邦議会へ正式通知…無人機拠点の海軍造船所を標的と説明 - 読売新聞
-  https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EMzBvU19xNlpkZUNXT3ZyZjBGLVFGamh2d2VRVFJ6bnVPdi03VHBaTUVkUHpTVER3enBjLVNzMEZtYlJBWDlOb05BWDdORnBEM0N2LXYzd3dvM1daNS1zeUxB?oc=5
+- 米の再攻撃浮上に警告 イラン高官 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zZjNHWm1vWGZqQ014VFdXWGN1enlSQ2p1MUlOYzN1OVYxT0tZNUVVdXFEZ042RGI3QmVrcUtoR3ZDN1BYcmhzVnRsVFFaR2hv?oc=5
 
-- 天皇皇后両陛下 ことしも被災地を訪問へ - NHKニュース
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lRExieW16X0NGUHJWcXNudzN5cjl0aF9mYUlGRTZoMEJONXdKdkprRmFjdUZlY29VaDcyNHEtd094Tzk0TkxoME5qMk9qbUhtZkRLcWkwb3prbVdjbFdr?oc=5
+- 能登半島地震から３年、店舗再建進み仮設商店街も開業予定…災害関連死は７２人増の５４２人 - 読売新聞
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yd2hZMTdaMmlaRjRzSlBEY2t2Z3l1c0pqMHBqWGotT0lnYWZiTkNxS0ZpekgwR0RUNHhiOE5ub2ZBRmdlNWRDTHExamprZlRqMVB4RHMwNEtEd3Y4YnVWaDZWMm1Fdw?oc=5
 
-- 【大雪情報】関東甲信 元日から「警報級」の恐れ 3日頃にかけて長野県と関東地方北部では大雪となる所がある見込み 24時間予想降雪量は関東地方北部・甲信50センチ（1日午後6時から2日午後6時まで 多い所で） - FNNプライムオンライン
-  https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sMElhRmV2UVdQRmNfYVVzZWJSUkdRMzlfTnM1c0tybHR4U2VJb0pQdXh3Wk1ZLVVBN2dROTlURnpQMVJmdVhvOVBGVWJSQQ?oc=5
+- キューバが米大統領の私邸標的に トランプ氏「われわれは知っていた」と米メディアに説明 - 産経ニュース
+  https://news.google.com/rss/articles/CBMijAFBVV95cUxQRVBfZXFjZzh3bEVuYVMyXzJnQ3BpTVkyMTZZM0d3VUJYMkcyVFJHWXVtclVSbVJmdjZLc0xRbTFzY1lPZFdvbjM0QzRxYTBOSDh1eEV4S1ZTNjNQZFR1SkFWbFllRmkzaDJWOFQ4Smg0MDZFc2g5Q2Y1OWtjQUhkUnpYOGxWYXdCN2dubg?oc=5
 
-- 首相が年頭所感 不安を希望に変え - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CazFlbHgzVGdUUE0xRXZ3MzFkZlp1My1sejBncWFSbE1WSXhxeDFMVUJld3lwMll5RjJtTWdDendBYW9iRnFuSFdrLTZnTU1H?oc=5
+- 【速報】徳島市のラウンドワン 客12人が「喉の痛み」など訴え搬送【徳島】（2026年12月31日掲載）｜JRT NEWS NNN - 日テレNEWS NNN
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ2xNLXpHSWdTaEJqX2hpN0txenZCRDg1dFR5c2x4dWp4NzdSTTRkOXZ1RDlfQjllVWlFbmVFSVd3dXVDa3Y5Q3dvTW52RWRTRTdGLVFzaWRoU1UxVm5uNjFBc2c2Z1NTalB3R0MyVkkxZUU2NHpTQl8tazNOaEVPSDRpdkR4Zm8?oc=5
 
-- 2027年「初日の出」 各地の時刻は?(気象予報士 日直主任) - tenki.jp
-  https://news.google.com/rss/articles/CBMiakFVX3lxTE5CMmNycHFDSWU0dFdqRG1nLUxYZnlIeVBoWi10TnoxeTg2blB5eHBXVWdsR0tkUG51UTljaG9GSkU2c1dobElFdFg0WnRFMEhvbkEzVnh1TDdObjdlSkM4bmFqSENLTlgzUnc?oc=5
+- 神社で倒木と通報 初詣客3人けが - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvM1pkUV82M25BMUszazRvU2dJR0g0YzNZaG1CdVRhblBPbDZkX0ExazVoUnJNTFNkM0VOVW1aREd1bmtVeFZMWk1oUWtlTWlz?oc=5
 
-- 【速報】2歳娘を殺害疑いで母逮捕、静岡 - 47NEWS
-  https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QN2g2ZWxwakZCT25KSWdZRTNaZjV3c2dQazNJeW5ycW5qZko1cmQ2ZWx3UWU0NDBUR0Q3VHZkNnhVam5EYnhSeGVXWQ?oc=5
+- 横浜市南区で住宅火災 3人死亡 京急本線弘明寺駅近く - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrN05aTlBfdXliU2hHME5iZWdldGl1ZTg3ZkdIaUZ3R1dGTHZ4ZFBwNGxBWnoyREExT08teUdMNXB0ek9ZMUxsOGhKaFRZbmZF?oc=5
 
-- 福井県は1月2日から大雪おそれ…Uターン直撃可能性 列車運休、高速道路で通行止めも - 福井新聞社
-  https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCQllzZjVsVFc1VDQyUDlvVVhvUFZKMUNJdEJyLWtVVVJGaGtSejRESXFZUzFtRi14Ti0ydW1ycXlESmY2Q0VvRjMzdWxMS0NxTmxWWEtNSHhHQnByMEE?oc=5
+- 【速報】近畿地方、1日昼頃から大雪の見通し 京都・兵庫は警報級の可能性、交通障害に警戒を - 京都新聞デジタル
+  https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtSC1xRUVMN1FvamdkRFlFZURmRDVDcExqOURiaUZORk5wOGlVWlVIUjBZWnVfZmE3MzlmWkhHay1nTWN5bnVXVzFVOFNRMkVRYUt4R0Y0dUw?oc=5
 
-- 総裁選 対立候補現れるかが焦点 - Yahoo!ニュース
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZS0RkTk9WWHZtTno1WUctNWxfNmFoTmZ1dndXM2FSbTdSdVpUSTZXcFE0SHlUanRzRS1NRG84WWN5NGN5LXZyMnJzRDlySjZo?oc=5
+- 突風で発着点は一時騒然、救急車など出動 ニューイヤー駅伝 - Yahoo!ニュース
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoSWdaYkRRV1BqZHozS3lzNnpaVUZOREJ4YWs5ckxhWkY5a2czM3d3LW9uVXotZnZsTUw3VmhCQ0lVMHRDRHNrODNlZDNQczla?oc=5
 
-- 【暴風雪情報】九州北部はホワイトアウトに注意 最大瞬間風速30メートルで海上大荒れのおそれも…（最新の雨と雪のシミュレーション～1月5日） | 長崎のニュース | 天気 | NBC長崎放送 - TBS NEWS DIG
-  https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aVDhETFFXa0NwaUM4TWE2WXhTUEVaQlR2elZhQ3RBT05XMEU1Vk5USkZnZXhpQ3VzOGYyaFh2TzRZcDd0dkptYUpEMUpsN3ZwZ0tDdkduT0VIdw?oc=5
+- 【更新】暴風雪見通し、JR北海道300本運休 新千歳39便欠航 バス一部運休 - 北海道新聞デジタル
+  https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKTTQyckJORXlaUnh1bEVEUk42UjJQcUJaaloyYmVZYndTRHFjcHhLcDVSQjlKdVFjYURBNDdIZGNNUmhuTm5iQU9vRmtFLUJpVGpSN0xRWmE2QQ?oc=5
